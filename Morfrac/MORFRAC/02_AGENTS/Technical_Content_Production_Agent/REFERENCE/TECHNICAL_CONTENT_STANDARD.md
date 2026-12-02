@@ -1000,7 +1000,7 @@ The current agent uses generic `org_scoped` persistence.
 
 Controlled internal review records may be stored under:
 
-`06_MARKETING/Content/Draft_Reviews/`
+`06_MARKETING/SEO_Content_Drafts/`
 
 when permitted by the active task and connector.
 
@@ -1017,48 +1017,32 @@ Do not:
 
 # 44. Authority Ecosystem Draft Location
 
-Where an authorised workflow provides the appropriate persistent capability, SEO authority drafts should remain logically grouped by issue/topic rather than scattered.
+Keep the master draft and requested derivatives logically grouped by issue/topic inside the existing 06_MARKETING/SEO_Content_Drafts folder. The current record connector writes new versioned Markdown files directly in that root:
 
-Conceptual structure:
+`06_MARKETING/SEO_Content_Drafts/<Issue-ID>_vNN_<ShortTopic>.md`
 
-`06_MARKETING/SEO_Content_Drafts/<Issue-ID>_<ShortTopic>/`
-
-Possible contents:
-
-- master article;
-- LinkedIn derivative;
-- FAQ;
-- AI-answer summary;
-- production notes;
-- additional requested derivatives.
-
-Do not create this structure if the active connector only permits the controlled review root.
-
-The runtime permission takes precedence over historical folder conventions.
+One internal review package may contain the master article, requested derivatives, source/claim notes and verification items. The connector supports one to four files per record plan; it does not create topic subfolders. Preserve existing topic directories and historical drafts. Do not scatter one requested package across unrelated departments or claim to have saved a folder structure the connector cannot create.
 
 ---
 
 # 45. Metadata
 
-Content assets should use appropriate content-asset metadata when persisted.
-
-Recommended concept:
+The current org_scoped plan_record tool saves internal review records, including packages whose body contains public-facing draft copy. Use the complete report standard with the exact configured author name:
 
 ```yaml
 ---
-type: content_asset
-source_agent: Technical_Content_Production
-created:
+type: report
+source_agent: Technical_Content_Production_Agent
+created: YYYY-MM-DD
+audience: internal
+related_findings: []
+related_concepts: []
 related_projects: []
-related_topics: []
+related_reports: []
 ---
 ```
 
-Internal reports should follow:
-
-`00_SYSTEM/OBSIDIAN_REPORT_STANDARD.md`
-
-Do not force Business Intelligence metadata into ordinary public-content drafts.
+Use the real date and actual relevant references, and include exactly one `## Related Links` section. See `00_SYSTEM/OBSIDIAN_REPORT_STANDARD.md`. A shorter standalone content_asset example is not a valid plan_record submission. Keep internal review metadata and QA notes separate from any later approved publication payload. This storage format does not authorise publishing, technical claims or changes to existing assets.
 
 ---
 
@@ -1076,7 +1060,7 @@ Current source roots:
 - `06_MARKETING/`
 - `08_PROJECTS/`
 - `10_REFERENCE/`
-- `06_MARKETING/Content/Draft_Reviews/`
+- `06_MARKETING/SEO_Content_Drafts/`
 
 Current record root:
 

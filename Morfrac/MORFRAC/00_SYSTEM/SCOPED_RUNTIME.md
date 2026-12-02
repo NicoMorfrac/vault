@@ -1,3 +1,13 @@
+## MarketingAnalyticsFlow-v1 — Marketing-only analytics scope
+
+For Marketing only, the analytics declaration requirement below accepts top-level plain declarations and their Markdown-escaped underscore/equal-sign equivalents. It also accepts the exact source/report/date declaration frozen in Marketing's current explicitly human-approved workplan handoff, after revalidating its approval, dispatch, task identity and project link. A second human copy-paste declaration is not required for that same scope. The planner prepares the complete scope for one plan approval.
+
+This does not grant analytics authority to an unsigned delegation, quoted evidence, a superseded plan or an unbounded approved-project continuation. A later human comment on the origin pauses inherited reads for authority review; direct matching human scope on the assigned task remains separately valid. Preserve the requested periods and report combinations. This exception is Marketing-only; SEO and all other roles retain their current rules.
+
+The existing fixed sources, read-only endpoints and 100-row response limits are unchanged. Report missing metrics and incomplete results honestly. Existing file-save and external-action approvals remain separate; this change does not add natural-language scope inference, expand the report API, modify scripts or credentials, or create schedules. Marketing's current procedure is in 02_AGENTS/Marketing/AGENTS.md. All original guidance below remains in place subject to this narrow exception.
+
+---
+
 ## ProjectManagerFlow-v1 — current PM connector split
 
 Project Manager uses pm_scoped for filesystem operations and org_scoped for Paperclip coordination, including verified folder-task result/callback/closeout. This replaces the legacy requirement to perform PM_TASK Paperclip mutations through pm_scoped. The exact PM-only authority and report destination are defined in GENERAL_AGENT_RULES.md; the operating procedure is in 02_AGENTS/Project_Manager/AGENTS.md. Other roles retain their current connector contracts.
