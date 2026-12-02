@@ -1,3 +1,9 @@
+## ProjectManagerFlow-v1 — PM report destination
+
+For Project Manager only, the ProjectManagerFlow-v1 exception in GENERAL_AGENT_RULES.md replaces the older departmental review-root restriction with the existing named project's 05_Decisions folder. Use a new <Issue-ID>_<vNN>_<ReportName>.md internal report, with the normal frontmatter and Related Links. No directory creation, index editing or overwrite is authorised by this report-save exception. All other roles and file rules are unchanged.
+
+---
+
 ## Approved-project internal draft exception — 2026-09-06
 
 `ApprovedProjectContinuation-v1` in `GENERAL_AGENT_RULES.md` supersedes repeated save-approval clauses below for governed project-internal outputs. After the initial project brief and complete standard folder structure are both verified as human-approved, agents may create new immutable/versioned internal analysis records, costing reports, internal review packs and the first client-draft files without asking for another save approval. Verified same-project sibling results need no separate `SOURCE_ISSUE` declaration.

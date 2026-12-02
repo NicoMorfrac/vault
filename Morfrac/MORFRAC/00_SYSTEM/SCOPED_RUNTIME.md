@@ -1,3 +1,9 @@
+## ProjectManagerFlow-v1 — current PM connector split
+
+Project Manager uses pm_scoped for filesystem operations and org_scoped for Paperclip coordination, including verified folder-task result/callback/closeout. This replaces the legacy requirement to perform PM_TASK Paperclip mutations through pm_scoped. The exact PM-only authority and report destination are defined in GENERAL_AGENT_RULES.md; the operating procedure is in 02_AGENTS/Project_Manager/AGENTS.md. Other roles retain their current connector contracts.
+
+---
+
 # Scoped runtime — organisation rollout
 
 ## KnowledgeRetention-v1 — durable company knowledge

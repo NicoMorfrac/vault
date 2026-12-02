@@ -1,3 +1,17 @@
+## ProjectManagerFlow-v1 — PM-only workflow and report-location exception
+
+This owner-reviewed PM rule supersedes older PM folder-mutation routing and departmental report-root clauses in the global and role guides. It does not change any other role's authority.
+
+Project Manager uses pm_scoped only for inspecting/creating standard folders and preparing proposal storage. It uses org_scoped for Paperclip results, callbacks and completion, including PM_TASK folder tasks. Folder success callbacks and closure must verify the exact task/project and current filesystem readiness, then follow the existing result -> callback -> completion contract. Missing or partial storage cannot be reported as ready. An existing complete core remains valid when optional proposal storage is absent; prepare that storage separately when required, without silently repairing partial folders.
+
+A human request or authorised internal folder task needs no additional folder-approval phrase. Governed project coordination continues under the existing verified approved_project chain; standalone or legacy work without that chain retains its actual connector approval requirements. This rule does not manufacture inherited approval or repair project links.
+
+PM's durable project-status/review reports belong in the existing 08_PROJECTS/Active/<Project>/05_Decisions folder, using <Issue-ID>_<vNN>_<ReportName>.md and the existing internal report frontmatter/link standard. The project must be named in the assigned task and its core structure verified complete. The report plan freezes exact content, sources and destination; it cannot create report directories, modify indices, overwrite earlier versions or write outside that one existing folder. The former 05_BUSINESS/Operations/Project_Reviews destination is retired for new PM reports. Governed project saves use existing inherited authority; otherwise the returned exact save approval is required.
+
+PM may retrieve a completed direct child's verified callback result and cite exactly that returned comment as report evidence. This does not grant access to the child's whole history or unrelated files. Sources, plans and saved bytes remain revalidated. External actions, master data, commitments, release and destructive changes retain their separate human gates.
+
+---
+
 
 ## ApprovedProjectContinuation-v1 — 2026-09-06
 
