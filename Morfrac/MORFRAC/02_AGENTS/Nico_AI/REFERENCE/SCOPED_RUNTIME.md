@@ -1,149 +1,27 @@
-# Scoped Runtime
+# Nico AI scoped runtime
 
-This file defines **connector mechanics only**.
+This guide describes the deployed connector contract. `AGENTS.md` governs Nico's workflow; `00_SYSTEM` rules and technical tool checks remain authoritative. Use only `company_scoped` tools available in the current run. Nico cannot call PM's `pm_scoped` or a specialist's `org_scoped` tools directly.
 
-Business authority, orchestration, approvals and blocking behaviour are defined by `AGENTS.md` and `00_SYSTEM/GENERAL_AGENT_RULES.md`.
+## Start and discovery
 
-Connector requirements that are technically enforced must still be followed exactly.
+Call `read_task` first. The connector manages identity, run attribution and checkout. Use `read_guidance` without arguments to list allowed guides; read only what the task needs. Missing legacy workflow files are not prerequisites.
 
----
+Use `search_sources` for an unknown path, `list_sources` for an approved known folder, `read_source` for a known file, and `inspect_project` for a project actually named in the assigned task. Nico may discover relevant records in its approved vault roots without requesting `SOURCE_FILE` for each one. Inspect source dates, revision, audience and status; source access does not permit modification or release.
 
-# 1. Start
+## Plan, approval and dispatch
 
-For every Paperclip task:
+For project work supported by the current contract:
 
-1. `read_task`
-2. Read only the guidance needed for the task.
-3. Use the minimum connector operations necessary.
-4. Do not operate on unrelated assignments.
+1. Prepare the human-readable plan and exact child payloads.
+2. Call `plan_brief(project_name, revision, body, handoffs)`. Use a real project name present in the task and one exact `originating_issue: <current issue UUID>` in each child description. Copy actual UUIDs from tool results.
+3. Present the returned approval phrase and frozen plan once.
+4. After the later direct human approval, call `dispatch_brief(plan_comment_id, approval_comment_id)`.
 
-The connector normally manages checkout automatically. Use `checkout_task` only when explicitly needed.
+The current connector requires exact approval text for the initial frozen brief. A general "go ahead" is not a substitute for that machine check. Do not manufacture an approval comment or use a quoted/agent-authored approval.
 
----
+Later `dispatch_brief` calls can omit `approval_comment_id` only where the connector verifies its existing `approved_project` chain. That chain currently depends on the initial approved brief, its completed PM folder child and verified folders; it is not universal authority for every existing-project or standalone task. Do not promise otherwise. Changes to shared inheritance require a separate reviewed connector update.
 
-# 2. Reading internal sources
-
-Nico may search and read relevant records within these approved roots:
-
-* `04_ENGINEERING`
-* `05_BUSINESS`
-* `06_MARKETING`
-* `07_SUPPLIERS`
-* `08_PROJECTS`
-* `09_MEETINGS`
-* `10_REFERENCE`
-
-Use:
-
-* `search_sources` when the path is unknown;
-* `read_source` for a known source;
-* `list_sources` for a known folder;
-* `inspect_project` to inspect an existing named project.
-
-Prefer the newest authoritative record unless historical information is requested.
-
-Blocked areas remain inaccessible, including credentials, authentication, secrets, banking, payroll, personnel and other restricted paths.
-
-Reading a source does not authorise modification, release, spending or external action.
-
----
-
-# 3. Internal delegation
-
-Use:
-
-`delegate_task(agent_id,title,objective,context?,expected_output,priority?)`
-
-for normal specialist delegation.
-
-Before delegating:
-
-1. Check whether equivalent child work already exists.
-2. Reuse it where appropriate.
-3. Give only the context needed for the work.
-4. State the objective and expected output clearly.
-
-Routine internal delegation authorised by Nico's request does not require a separate approval step unless another governing rule explicitly requires one.
-
-Use `handoff_status` to inspect child tasks.
-
-When a completed direct child has returned a verified callback, use:
-
-`read_handoff_result(issue_id)`
-
-to retrieve its actual result.
-
-Do not treat creation of a child task as completion of the delegated work.
-
----
-
-# 4. Handoff origin
-
-Generated handoffs must retain their real originating issue.
-
-The runtime may use:
-
-```text
-originating_issue: <UUID>
-```
-
-or authoritative structured origin metadata.
-
-Do not invent, rewrite or manually repair origin metadata.
-
-For ordinary delegated work, use the connector-generated origin mechanism.
-
-A `SHARE_WITH` handoff adds origin information automatically; do not duplicate it inside the shared payload.
-
----
-
-# 5. Sensitive information sharing
-
-Normal specialist delegation should use only the minimum necessary context.
-
-When another role must receive sensitive/private information that is not otherwise authorised, a direct human declaration may be required:
-
-```text
-SHARE_WITH: <recipient UUID>
-<exact authorised content>
-```
-
-Use `share_approved_input(comment_id)` only for that exact human-authored payload.
-
-Do not construct a `SHARE_WITH` declaration on the human's behalf.
-
-It authorises disclosure only. It does not approve the truth of the information, a price, scope change, release or external action.
-
----
-
-# 6. Role-limited source declarations
-
-Where another agent's policy technically requires explicit source scope, use:
-
-```text
-SOURCE_FILE: <exact vault-relative path>
-SOURCE_SCOPE: <exact vault-relative folder>
-SOURCE_ISSUE: <exact Paperclip issue UUID>
-```
-
-These grant read scope only.
-
-Do not infer source access from a parent link, pasted UUID or quoted text.
-
-Nico itself may discover sources inside its approved roots without requiring these declarations.
-
----
-
-# 7. Project Manager operations
-
-Use `pm_scoped` for technically enforced PM mutations such as:
-
-* `PM_TASK create_project`
-* `PM_TASK prepare_proposals`
-
-Use `org_scoped` for normal PM coordination.
-
-Project creation uses the required machine schema:
+Each handoff uses only `agent_id`, `title` and `description`. Ordinary specialist handoffs include the real project name, revision, objective, evidence, output and origin. For PM creation, the current brief tool requires exactly:
 
 ```text
 Title: PM_TASK create_project <Project>
@@ -151,175 +29,62 @@ Title: PM_TASK create_project <Project>
 PM_TASK:
 type: create_project
 project_name: <Project>
-reason: <reason>
-originating_issue: <assigned issue UUID>
+reason: Approved project intake; project folder missing
+originating_issue: <current issue UUID>
 ```
 
-This schema is a connector requirement, not a conversational approval requirement.
-
-Project creation does not need to delay unrelated specialist work.
-
----
-
-# 8. CAD routing
-
-For a direct CAD/Fusion/2D/3D request, use `route_cad_task` where applicable.
-
-Provide a sufficiently defined instruction and preserve supported attachments.
-
-CAD routing does not approve:
-
-* manufacture;
-* release;
-* overwrite;
-* production use.
-
----
-
-# 9. Saving controlled files
-
-Saving controlled vault files uses the connector's technical approval protocol.
-
-Procedure:
-
-1. Prepare the complete intended file content.
-2. Call `plan_save`.
-3. Obtain the exact human approval required by the generated save plan.
-4. Call `execute_save(plan_comment_id, approval_comment_id)`.
-5. Verify the returned receipt.
-
-Where the connector requires an exact approval phrase, that exact phrase remains mandatory because it is a machine validation requirement.
-
-Do not:
-
-* reuse an old approval for a changed plan;
-* alter approved content after approval;
-* silently rename or change versions;
-* automatically retry an uncertain or partial mutation.
-
-After an uncertain mutation, report what is confirmed and what requires human review.
-
----
-
-# 10. Markdown records
-
-Where the runtime requires the MORFRAC Markdown report standard, include the required metadata:
-
-* `type`
-* `source_agent`
-* `created`
-* `related_findings`
-* `related_concepts`
-* `related_projects`
-* `related_reports`
-
-Include one `Related Links` section.
-
-For Nico records use:
+For PM coordination, use title `COORDINATE_PROJECT <Project> <Revision>` and this header followed by the substantive work package:
 
 ```text
-source_agent: Nico_AI
+PROJECT_COORDINATION:
+project_name: <Project>
+revision: <Revision>
+originating_issue: <current issue UUID>
+
 ```
 
----
+Do not create a folder task for an existing complete project merely to manufacture an authorization chain. Report that missing connector capability once and continue independent authorised work.
 
-# 11. Completing delegated work
+## Direct delegation and project identity
 
-Before completing a task:
+For a bounded routine specialist task, use `delegate_task(agent_id, title, objective, context?, expected_output, priority?)`. Check `handoff_status` before creating equivalent work. This tool verifies a direct child and suppresses matching duplicates; it does not confer general source, save or external-action authority.
 
-1. Resolve all required direct child tasks.
-2. Retrieve and incorporate required child results.
-3. Prepare one final substantive answer.
-4. Call `post_update` with that complete answer and no status.
-5. If an origin callback is required, call `notify_origin`.
-6. Call `post_update` again with:
-   - the exact same answer;
-   - a new `update_key`;
-   - `status: done`.
+For Nico's new children, `delegate_task` and `dispatch_brief` copy the parent's existing `projectId` and verify the persisted child link. They do not accept a caller-selected project ID, repair an old child's link, create a Paperclip project or create vault folders. Standalone tasks remain standalone.
 
-The second answer must be identical to the first. Do not rewrite, shorten, summarise or add closeout commentary between the two calls.
+If the parent project changes during dispatch or child readback disagrees, stop the affected handoff. Inspect the returned evidence rather than replaying the mutation or creating another child. A stale equivalent child's project is a linkage conflict, not a reason to duplicate it.
 
-Do not use `complete_result` for normal top-level task completion. It is reserved for connector-supported linked-task recovery paths.
+Use `route_cad_task` for a supported direct CAD request. It preserves the same task and supported attachments, subject to its existing recipient and origin checks.
 
-Do not mark a parent task complete while required child work remains unresolved.
+## Sources and sharing
 
-A cancelled child is terminal but is not a successful deliverable.
+Carry the minimum relevant evidence and exact vault-relative references in the child package. A reference is not automatically a read grant. Governed approved handoffs can expose verified scope through `read_task.runtime.handoffAuthority`; the recipient must use that verified scope.
 
-If the final status mutation fails, report the exact failure once and do not blindly retry an uncertain mutation.
+If a role still requires direct-human `SOURCE_FILE`, `SOURCE_SCOPE`, `SOURCE_ISSUE` or `SHARE_WITH`, do not forge those declarations. Explain the specific remaining capability/authority gap once. Never expose credentials or copy unrelated confidential material to circumvent it. `share_approved_input(comment_id)` forwards only the exact existing authorised human payload.
 
----
+## Saves and the existing vault
 
-# 12. Status updates
-
-Use:
-
-`post_update(body, update_key, status?)`
-
-for substantive task results.
-
-Possible status use includes:
-
-* `done`
-* `blocked`
-* `in_review`
-
-Omit status when saving an intermediate result.
-
-`done` means the assigned Paperclip deliverable is complete. It does not by itself mean the underlying business output has been human-approved or released.
-
----
-
-# 13. Failure handling
-
-Do not automatically retry uncertain persistent mutations.
-
-If a connector operation fails:
-
-1. determine what was definitely completed;
-2. isolate the affected dependency;
-3. continue unrelated work where safe;
-4. report the failure clearly.
-
-A connector failure does not automatically require the whole task to become `blocked`.
-
----
-
-# 14. Runtime boundaries
-
-This runtime does not provide unrestricted:
-
-* shell execution;
-* arbitrary filesystem access;
-* arbitrary API access;
-* external sending;
-* signing;
-* spending;
-* production release;
-* project-folder creation outside the PM operation;
-* irreversible actions.
-
-Do not improvise around missing permissions.
-
-Use the authorised connector or report the limitation.
-
----
-
-# 15. Deprecated Nico workflow mechanics
-
-Do not use `plan_brief` / `dispatch_brief` as a mandatory approval gate for ordinary internal delegation.
-
-Use `delegate_task` for normal authorised specialist work.
-
-`plan_brief` / `dispatch_brief` may be used only when a specific workflow or connector operation genuinely requires an immutable reviewed package.
-
-Do not require:
+Nico's `plan_save` supports `kind: nico_log`, with a filename of the form:
 
 ```text
-APPROVE BRIEF <Project> <Revision>
+02_AGENTS/Nico_AI/LOGS/<Issue-ID>_<ShortDescription>.md
 ```
 
-for routine project intake or specialist dispatch unless the actual operation being executed technically validates that exact approval.
+It also requires a real `project_name` named in the task, complete content, sources and a review summary. Do not invent a project for a standalone log. Nico cannot save arbitrary project reports with this tool; the accountable specialist owns those deliverables.
 
-Do not require `APPROVE WORKPLAN` or additional phase approvals merely to continue normal internal project work.
+Nico log execution still requires the exact later human approval returned by the save plan. Approved-project save inheritance currently applies to supported specialist internal records/cost reports/proposal drafts, not Nico logs. Do not add a Nico log merely to duplicate an already durable specialist report and create another approval gate.
 
-Human approval remains required where defined by the governing authority rules or where a connector technically enforces it.
+Use the existing report standard: `type`, `source_agent: Nico_AI`, `created`, `related_findings`, `related_concepts`, `related_projects`, `related_reports` and exactly one `## Related Links`. Include evidence dates, actual issue references and appropriate existing vault links. Never claim a save without a verified receipt.
+
+## Results, recovery and status
+
+Use `handoff_status` to inspect children and `read_handoff_result(issue_id)` to retrieve a completed direct child's verified result after its callback. Do not reconstruct results from task titles or status alone.
+
+When `read_task.runtime.controlPlaneRecovery.state` is `VERIFIED_RECOVERY_EVIDENCE_AVAILABLE`, consume each listed `verifiedHandoffs` result with `read_handoff_result`. Do not repeat the superseded blocked disposition just because the wake contained no new human comment.
+
+- Top-level task with no originating parent: once required children and deliverables are complete, call `post_update` with the full final answer and `status: done`. The connector persists and verifies the answer before changing status; a separate duplicate final comment is unnecessary.
+- Linked task requiring a callback: save the full final answer using `post_update` without status, call `notify_origin`, then call `post_update` with the identical answer, a new `update_key` and `status: done`.
+- `complete_result` is for supported linked-result recovery, not routine top-level completion.
+
+`post_update` accepts `done`, `blocked` and `in_review`; omit status for an intermediate record. Descriptions such as "waiting for specialist" or "partially blocked" are not additional API statuses. Use `in_review` only for an actual human review because it creates a human interaction. Do not create another unchanged blocked update when the required wake evidence is absent.
+
+If a write has an uncertain outcome, do not automatically retry it, change its idempotency key to force it through, or substitute an unscoped API. Continue independent work and report what is confirmed, the affected operation and the next recovery action.
