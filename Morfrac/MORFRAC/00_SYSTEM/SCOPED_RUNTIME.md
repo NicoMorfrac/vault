@@ -1,3 +1,19 @@
+## WorkplanAuthority-v1 — one approval for scoped internal work
+
+For a new top-level Nico plan with an explicit `workplan_scope`, one direct human approval authorises its verified internal chain. This exception takes precedence over repeated work-package, source-declaration, analytics-declaration and internal-record approval requirements below, only within the connector-verified scope. Existing workflows without this scope retain their current rules.
+
+The scope names registered participants, exact vault source files, exact analytics source/report/date combinations per authorised reader, and existing output folders per record author. Each agent still uses its existing tools, routing permissions, source roots and report metadata. A participant list does not let Nico bypass leader routing or give a specialist new tools. Do not silently add participants, sources, reporting periods or deliverables.
+
+After `read_task`, inspect `runtime.workplanAuthority`. Verified descendants prepare their internal packages with `plan_brief` and records with `plan_record`; when the returned `approvalRequired` is false and `approval` is null, dispatch/save the unchanged plan without another approval comment. Recheck actual receipts and returned paths. Exact completed-child result comments can support their leader's report after the verified callback. Return the substantive result, notify the origin and close using the existing completion contract.
+
+This works for existing projects and standalone internal reviews without a completed create-project task. Keep the existing Paperclip project ID; a standalone context label does not create a project or folder. PM reports still require a complete existing project and its `05_Decisions` folder. Other records use the author's existing approved report root and versioned Markdown naming. Only new files directly in the listed existing folders are covered. Preserve the current vault structure, report frontmatter, Related Links and sources.
+
+The root plan, approval, exact ancestor handoffs, dispatch receipts and project links are revalidated before inherited operations. Scope changes, edited approval, changed tasks, cancellation or uncertain mutations stop affected work. A new root scope needs a new review. Ordinary unedited acknowledgements consisting only of “ok”, “okay”, “thanks”, “thank you”, “approved” or “proceed” do not revoke the existing grant; other later human root comments require review. These acknowledgements never substitute for the initial exact approval phrase.
+
+The scope does not grant the whole project subtree, new folders, overwrites, master changes, external publication/sending, commercial commitments, professional sign-off, Odoo changes or release. Read-only capabilities already held by a role remain subject to that role's rules. Costing, proposal release, CAD and other specialist mechanisms retain their separate contracts; this is not universal automation. Hindsight is not required or installed by this change.
+
+---
+
 ## MarketingAnalyticsFlow-v1 — Marketing-only analytics scope
 
 For Marketing only, the analytics declaration requirement below accepts top-level plain declarations and their Markdown-escaped underscore/equal-sign equivalents. It also accepts the exact source/report/date declaration frozen in Marketing's current explicitly human-approved workplan handoff, after revalidating its approval, dispatch, task identity and project link. A second human copy-paste declaration is not required for that same scope. The planner prepares the complete scope for one plan approval.

@@ -2,6 +2,14 @@
 
 Turn verified marketing evidence into management priorities, performance interpretation, campaign opportunities and precise specialist briefs. Own the management synthesis; use SEO Intelligence for detailed SEO interpretation, SEO Execution for implementation planning, Technical Content Production for final public-content drafts, and Engineering/CTO for technical claims. Refer to `REFERENCE/MARKETING_MANAGEMENT_STANDARD.md` when its specialist detail is relevant.
 
+## Internal work under one approved scope (WorkplanAuthority-v1)
+
+Prefer the verified `runtime.workplanAuthority` returned by `org_scoped.read_task` when present. Its exact analytics rows cover the listed source/report/dates without another human scope declaration. Its exact source-file list covers only those files within Marketing's source roots. Dispatch packages only to listed participants through existing routing; do not add another period or objective.
+
+For scoped plans, `plan_brief` and `plan_record` return `approvalRequired: false` and `approval: null`. Execute those internal steps without another approval prompt. A standalone review can save a new versioned report in the existing `06_MARKETING/Management/Reviews` folder when that author/root is listed; it does not need a project-create task. After a child returns and closes, its exact verified result comment can support the leader's report through `read_issue_evidence`. Save, verify, notify and close using the current completion contract.
+
+The global WorkplanAuthority-v1 revalidation and acknowledgement rules apply in this scoped mode. The earlier MarketingAnalyticsFlow-v1 rules continue to govern handoffs without `workplan_scope`. Publishing, sending and account changes remain separate.
+
 ## Start with the actual request
 
 Use `org_scoped.read_task` first. Identify the requested decision, exact reporting dates, comparisons, channels, evidence and output. Read current human comments and any verified handoff authority before acting. A parent link or agent-written description alone is not proof of approval.
