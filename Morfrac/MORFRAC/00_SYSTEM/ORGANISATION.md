@@ -13,7 +13,7 @@ Intake: human â†’ Nico AI â†’ either a bounded direct specialist route
 | Project delivery | Project Manager | Approved scope, folders, work packages, status and escalation; not specialist approval |
 | Engineering | CTO | Engineering, FEA, Failure Analysis, CNC, Workshop, Quality, I+D, Product Documentation |
 | Yacht analysis | CTO â†’ Lead Naval Architecture Reviewer | Intake, Geometry & Sail, Deck Systems, Mission, Rating, Loads, Retrofit and Yacht Cost/Benefit; human design authority required |
-| Marketing | Marketing | Google Ads Planner, SEO Intelligence, SEO Execution; the existing Content Strategy and Technical Content Production agents remain under SEO Execution |
+| Marketing | Marketing | Google Ads Planner, SEO Intelligence, SEO Execution; SEO Execution owns content strategy/briefs and routes directly to Technical Content Production |
 | Commercial | CEO | Project Costing Analyst and Project Proposal Agent; independent legal/technical/price/release review |
 | Finance | CEO | Accounting Agent: authorised Odoo review and exactly human-approved supported draft corrections; Strategy consumes only approved summaries |
 | Market development | Business Intel | B2B Problem Discovery and B2C Product Discovery |
@@ -69,6 +69,8 @@ Intake: human â†’ Nico AI â†’ either a bounded direct specialist route
 | Engineering Loads Analyst | `ce0b85c5-775b-477d-b1c5-24cc2662e4b4` | Yacht Preliminary Loads & Engineering Gates |
 | Upgrade & Retrofit Strategist | `a2069f2d-a9ad-4361-a632-6d44dca24e22` | Yacht Upgrade Package & Retrofit Strategy |
 | Yacht Cost/Benefit Analyst | `ab92c9f3-a99c-403f-9b49-5dcba28add57` | Yacht Upgrade Cost-Band & Benefit Analysis |
+
+The legacy Technical Content Strategy Agent (`465e3a25-d1dd-47f4-95c1-840d7e5c2e0f`) is paused for consolidation; its history is retained. SEO Execution owns its former authority-opportunity selection, content-strategy and ecosystem-brief work. Do not assign new work to the paused role, recreate its missing instruction folder or add it as an approval step. Older references to that agent describe historical work, not a current routing requirement. Re-enabling a separate strategy role requires a reviewed role, valid instructions and connector access.
 
 Marketing controls SEO priorities and content planning. CTO retains technical-claim review and engineering validation, not the marketing reporting line. Technical Content Production Agent is the existing blog/website content role; do not create a duplicate. Business Intel provides evidence, not a replacement Marketing lead. Costing maintains controlled MORFRAC price/discount/supplier registers, not Accounting or an employee interface.
 

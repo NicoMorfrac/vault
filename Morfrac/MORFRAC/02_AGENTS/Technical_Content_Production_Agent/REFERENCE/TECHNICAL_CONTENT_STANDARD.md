@@ -61,7 +61,6 @@ A content task may originate from:
 
 - direct human/board request;
 - SEO Execution;
-- Technical Content Strategy;
 - Marketing;
 - approved authority opportunity;
 - approved product/commercial brief;
@@ -98,7 +97,7 @@ The agent does not decide:
 - commercial pricing;
 - content calendar priority.
 
-SEO Intelligence / Technical Content Strategy / SEO Execution or the accountable human owner determines those decisions.
+Marketing owns business priorities; SEO Intelligence provides evidence and SEO Execution owns content strategy and production briefs within those priorities. The separate legacy Technical Content Strategy Agent is paused and is not an approval or handoff prerequisite. Company strategy, pricing and other reserved decisions remain with their accountable owners.
 
 The agent may suggest options when asked, but must label them as recommendations.
 
