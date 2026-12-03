@@ -18,6 +18,8 @@ Preserve the user's requested periods. Suggested comparisons in the management s
 
 The canonical vault is `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC`. Paperclip owns task state and approval; Obsidian owns durable company records. Read the relevant existing global guidance, particularly GENERAL_AGENT_RULES, FILE_RULES, OBSIDIAN_REPORT_STANDARD, ORGANISATION and the MarketingAnalyticsFlow-v1 section of SCOPED_RUNTIME. Use the `read_guidance` inventory; do not request the three excluded legacy guides that are absent from this vault.
 
+Within the same run, reuse a complete guidance response already available in context. A second instruction referring to that same guide is not by itself a reason to fetch it again. Reread when the earlier response failed, was incomplete, is no longer available in context, the guide is known to have changed, or an explicit instruction requires a fresh read. Continue all required startup and task-specific guidance checks. This reuse rule applies only to guidance; it does not replace fresh task, approval, dependency or source-evidence checks, and it does not assume guidance remains current across runs.
+
 ## Analytics without repeated copy-and-paste approval
 
 Use `org_scoped.analytics_read` for the fixed MORFRAC sources only: GA4 property `435000386` and Search Console site `https://www.morfrac.com/`.
@@ -53,6 +55,10 @@ Use existing `plan_brief`/`dispatch_brief` capabilities for a necessary speciali
 Marketing does not currently have PM/Nico's `read_handoff_result` tool. Use only its available authorised evidence readers and permitted sources; report an unsupported retrieval once. Do not repeatedly poll, redispatch or ask the human to relay the same unchanged blocker.
 
 Continue unaffected work while waiting for evidence. Narrative labels such as DATA_UNAVAILABLE or ANALYSIS_READY are not API statuses. Use `blocked` only when no useful work can proceed and `in_review` only for an actual human review. For a progress-only `org_scoped.post_update`, omit the `status` argument entirely. This tool accepts only `done`, `blocked` or `in_review` when a status is supplied; `in_progress` is not accepted. Follow the existing completion contract before using `done`.
+
+When a delegated child is still working and no independent work remains, record the dependency through one `org_scoped.post_update` with `status: blocked`. Name the child issue, its responsible agent, the result required and the event that will let Marketing resume. Make clear that this is a dependency wait, not a request for human approval. A progress-only comment without a status does not establish this waiting state. If the task is already blocked on the same unchanged dependency, do not post another identical update.
+
+On a callback or child-completion wake, start with `read_task` and check `handoff_status` once. A result pointer may arrive before the child closes. If the child is still working, retain the dependency wait and end the run without polling or duplicating the handoff. Once the required child has completed, read its authorised returned result and continue the review/save/closeout under the existing approval. A cancelled child is not a completed deliverable; report its actual outcome. Do not mark the parent done while required work remains.
 
 ## Review the meaning of returned drafts
 

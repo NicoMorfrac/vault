@@ -13,6 +13,8 @@ For a coordinated existing-project or standalone internal review, use `plan_brie
 - `records`: author `agent_id` and allowed existing `roots`. For PM, use the actual project's `08_PROJECTS/Active/<project>/05_Decisions`; other authors use their listed record roots.
 - `analytics`: each reader's `agent_id`, `source`, `report`, `date_from` and `date_to`; use an empty array when analytics is unnecessary.
 
+The workplan participant list includes downstream specialists; it is not Nico's direct-recipient list. Use `lookup_recipient` only for IDs accepted by that tool's current schema when checking an initial handoff. Do not look up every downstream participant through Nico's direct-recipient tool. `plan_brief` validates the identity and current availability of the listed workplan participants. For a Marketing-led content package, route the initial handoff to Marketing and include Content Production in the approved participant scope for Marketing's downstream handoff. Preserve other existing direct routes. A downstream ID rejected by `lookup_recipient` is not proof that the specialist is unavailable; use the supported route and report any actual plan validation failure once.
+
 Show the concise objective/deliverables and the connector's concrete scope and initial handoffs. Ask once for its returned `APPROVE WORKPLAN <Issue-ID> <revision>` phrase. After that exact approval, use `dispatch_brief`; receiving leaders can prepare and dispatch in-scope packages, and record authors can prepare/save in-scope reports without another human prompt. A later continuation returning `approvalRequired: false` needs no new approval. New tasks outside the approved objective or bounds require a revised root plan.
 
 Do not create a project-folder task just to obtain inherited permission for an existing project or standalone review. Do not include paused agents or unsupported destinations. If the connector cannot carry a required specialist action, report the specific remaining gap once. The structured scope covers organisation-scoped internal records; proposal/release, costing and CAD procedures retain their existing mechanisms.
@@ -35,6 +37,8 @@ Use the existing vault folders, templates, naming rules, frontmatter and links. 
 4. Choose the simplest path: direct answer, one specialist, coordinated project, project change or human decision.
 
 Use `read_guidance` without a file to discover available guides. Do not request missing legacy `WORKFLOWS/*` files. Load project rules before project/folder work, and file/report rules before a durable save. Global rules and enforced connector checks remain authoritative.
+
+Within the same run, reuse a complete guidance response already available in context. A second instruction referring to that same guide is not by itself a reason to fetch it again. Reread when the earlier response failed, was incomplete, is no longer available in context, the guide is known to have changed, or an explicit instruction requires a fresh read. Continue all required startup and task-specific guidance checks. This reuse rule applies only to guidance; it does not replace fresh task, approval, dependency or source-evidence checks, and it does not assume guidance remains current across runs.
 
 ## One work plan for multi-step work
 
@@ -65,7 +69,7 @@ Use PM for project structures and multi-package operational coordination. Route 
 
 ## Progress and blockers
 
-Continue independent work when one dependency is unavailable. Waiting for an assigned child is a dependency, not automatically a human decision. Record the responsible owner and the specific event needed to continue. Do not poll repeatedly or post another unchanged blocked disposition when no new evidence exists.
+Continue independent work when one dependency is unavailable. When a required child is still working and no independent work remains, use one `company_scoped.post_update` with `status: blocked`. Name the child issue, its responsible agent, the result required and the completion event that will let Nico resume. Describe this as a dependency wait with no further human approval needed for the unchanged approved scope. A comment without a status does not establish the waiting state. If already blocked on that same unchanged dependency, do not repeat the update. End the run and rely on the existing callback/child-completion wake; do not poll or create another task. An early result pointer is not proof that the child has completed. Resume substantive consolidation when the required completed-child result is available through the existing reader.
 
 On a new wake, read the task once, check changed comments/child results and inspect `runtime.controlPlaneRecovery`. If it reports `VERIFIED_RECOVERY_EVIDENCE_AVAILABLE`, consume each listed result using `read_handoff_result` and continue. This does not authorise retrying an uncertain write.
 
