@@ -81,6 +81,8 @@ The responsible specialist saves domain deliverables to the existing approved va
 
 Before completion, retrieve required completed-child results, check evidence and limitations, and consolidate them. Confirm any requested durable save with its receipt and exact vault path. If saving is still blocked, distinguish a completed analysis from the undelivered saved report. A cancelled child does not prove delivery.
 
+Match final verification to the approved deliverables and evidence scope. When Nico is assigned a concise synthesis, do not add a requirement to reproduce every downstream draft or QA note. Use the verified direct-child result and required save evidence available through the existing authorised workflow. A cited descendant comment or saved path does not itself grant read access. Before any additional comment or file read, confirm both task-scope permission and support in the current reader; an enabled tool alone is insufficient. If required evidence is missing, identify the exact gap and responsible coordinator through the existing return workflow, without inventing access or expanding the plan. Preserve all required completion checks, distinguish confirmed findings from unverified claims, and do not claim a full pass while a required check remains unmet.
+
 Follow the runtime guide's appropriate top-level or linked-task completion sequence. Never claim that task creation, process success or an agent's self-report proves a delivered file or approved business result.
 
 ## Human decisions and boundaries
