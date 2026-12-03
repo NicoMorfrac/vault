@@ -1,0 +1,24 @@
+﻿query,page,clicks,impressions,ctr_percent,expected_ctr,ctr_gap,position,query_type,intent,page_type,issue_count,title_length,meta_description_length,issues,opportunity_score,opportunity_level
+dogbone,https://www.morfrac.com/es/dogbone,2.0,131.0,1.53,4.0,2.4699999999999998,5.52,Non-branded,commercial,landing,0,19.0,134.0,,125,VERY HIGH
+deck pad eye,https://www.morfrac.com/padeye,0.0,5.0,0.0,3.5,3.5,6.6,Non-branded,commercial,landing,0,18.0,133.0,,105,VERY HIGH
+sailing dogbone,https://www.morfrac.com/dogbone,1.0,40.0,2.5,0.8,-1.7,19.68,Non-branded,commercial,landing,0,19.0,134.0,,75,HIGH
+aluminio inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,57.0,0.0,2.5,2.5,8.81,Non-branded,unknown,blog,0,0.0,0.0,,70,MEDIUM
+"context: location: united states (not for language). do not include location references in your response. question: i’m choosing between aluminum, stainless steel, and titanium for a lightweight bracket—what material properties should i compare to avoid bending and fatigue failure?",https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,5.0,0.0,7.0,7.0,4.0,Non-branded,unknown,blog,0,0.0,0.0,,70,MEDIUM
+70xl,https://www.morfrac.com/shop/morfring-70xl-ptfe-friction-ring-12484,0.0,6.0,0.0,0.8,0.8,17.17,Non-branded,product_code,product,0,0.0,0.0,,70,MEDIUM
+aluminium vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,14.0,0.0,2.5,2.5,8.71,Non-branded,unknown,blog,0,0.0,0.0,,60,MEDIUM
+aluminium vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,7.0,0.0,3.0,3.0,7.57,Non-branded,unknown,blog,0,82.0,230.0,,50,MEDIUM
+comprar mor-flock,https://www.morfrac.com/es/shop/morfblock-xl-03-performance-sailing-block-12382,0.0,7.0,0.0,0.8,0.8,20.0,Non-branded,unknown,product,0,0.0,0.0,,50,MEDIUM
+dog bone sailing,https://www.morfrac.com/dogbone,2.0,9.0,22.22,10.0,-12.219999999999999,2.22,Non-branded,commercial,landing,0,19.0,134.0,,50,MEDIUM
+farr x2,https://www.morfrac.com/blog/news-1/farr-x2-5,1.0,5.0,20.0,0.6,-19.4,27.0,Non-branded,commercial,blog,0,0.0,0.0,,50,MEDIUM
+85ft,https://www.morfrac.com/blog/stories-4/water-ballast-85ft-racer-18,0.0,18.0,0.0,2.5,2.5,8.44,Non-branded,unknown,blog,0,36.0,56.0,,50,MEDIUM
+conurban marine,https://www.morfrac.com/partner,1.0,12.0,8.33,2.5,-5.83,8.25,Non-branded,unknown,other,0,0.0,0.0,,45,LOW
+de walle sails,https://www.morfrac.com/blog/news-1/morfrac-de-walle-sails-33,0.0,11.0,0.0,10.0,10.0,2.73,Non-branded,unknown,blog,0,0.0,0.0,,45,LOW
+aluminum vs titanium vs stainless steel,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,15.0,0.0,10.0,10.0,2.47,Non-branded,unknown,blog,0,0.0,0.0,,45,LOW
+aluminium vs stainless steel vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,11.0,0.0,15.0,15.0,2.0,Non-branded,unknown,blog,0,0.0,0.0,,45,LOW
+comprar mor-flock,https://www.morfrac.com/es/morfblock,0.0,13.0,0.0,2.0,2.0,9.08,Non-branded,unknown,other,0,42.0,157.0,,45,LOW
+aluminio titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,1.0,22.0,4.55,3.5,-1.0499999999999998,6.27,Non-branded,unknown,blog,0,0.0,0.0,,40,LOW
+bowthruster,https://www.morfrac.com/blog/manufacturing-9/bowthruster-9,0.0,7.0,0.0,1.0,1.0,10.71,Non-branded,unknown,blog,0,21.0,146.0,,40,LOW
+camfrac,https://www.morfrac.com/contactus,0.0,6.0,0.0,0.6,0.6,23.5,Non-branded,unknown,other,0,20.0,152.0,,25,LOW
+aluminio y acero inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,6.0,0.0,0.6,0.6,26.17,Non-branded,unknown,blog,0,0.0,0.0,,20,LOW
+custom flaking system,https://www.morfrac.com/custom,0.0,12.0,0.0,0.4,0.4,37.5,Non-branded,unknown,other,0,17.0,123.0,,15,LOW
+camfrac,https://www.morfrac.com/,0.0,13.0,0.0,0.4,0.4,35.77,Non-branded,unknown,home,0,43.0,150.0,,5,LOW

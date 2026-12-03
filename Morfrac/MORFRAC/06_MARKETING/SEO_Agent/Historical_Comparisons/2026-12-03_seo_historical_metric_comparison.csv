@@ -1,0 +1,14 @@
+﻿metric,previous,latest,delta,direction,interpretation
+total_pages,500.0,500.0,0.0,NO CHANGE,neutral
+indexable_pages,471.0,472.0,1.0,UP,better
+high_priority_pages,393.0,382.0,-11.0,DOWN,worse
+ignored_pages,20.0,16.0,-4.0,DOWN,better
+pages_with_issues,0.0,0.0,0.0,NO CHANGE,neutral
+avg_word_count,541.2,455.8,-85.40000000000003,DOWN,worse
+avg_internal_links,36.4,37.5,1.1000000000000014,UP,better
+avg_commercial_seo_score,0.0,0.0,0.0,NO CHANGE,neutral
+missing_meta_pages,0.0,0.0,0.0,NO CHANGE,neutral
+short_title_pages,0.0,0.0,0.0,NO CHANGE,neutral
+multiple_h1_pages,0.0,0.0,0.0,NO CHANGE,neutral
+thin_content_pages,0.0,0.0,0.0,NO CHANGE,neutral
+weak_internal_linking_pages,0.0,0.0,0.0,NO CHANGE,neutral

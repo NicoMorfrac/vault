@@ -1,0 +1,6 @@
+authority_cluster,supporting_urls,total_impressions,total_clicks,avg_opportunity_score,page_types,intents,example_queries,example_pages,hub_strength
+dogbone,2,180.0,5.0,83.33333333333333,landing,commercial,dog bone sailing | dogbone | sailing dogbone,https://www.morfrac.com/dogbone | https://www.morfrac.com/es/dogbone,MEDIUM
+morfring,3,20.0,0.0,53.333333333333336,blog | product,product_code | unknown,70xl | aluminium vs titanium | bowthruster,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39 | https://www.morfrac.com/blog/manufacturing-9/bowthruster-9 | https://www.morfrac.com/shop/morfring-70xl-ptfe-friction-ring-12484,WEAK
+morfblock,2,20.0,0.0,47.5,other | product,unknown,comprar mor-flock,https://www.morfrac.com/es/morfblock | https://www.morfrac.com/es/shop/morfblock-xl-03-performance-sailing-block-12382,WEAK
+custom_engineering,1,12.0,0.0,15.0,other,unknown,custom flaking system,https://www.morfrac.com/custom,WEAK
+padeye,1,5.0,0.0,105.0,landing,commercial,deck pad eye,https://www.morfrac.com/padeye,MEDIUM

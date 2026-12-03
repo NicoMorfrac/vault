@@ -1,28 +1,28 @@
 ---
 type: seo_search_console_merge
 source_agent: SEO_Agent
-created: 2026-10-16
+created: 2026-12-03
 related_findings: []
 related_concepts: []
 related_projects:
   - Search Console
 related_reports:
-  - 2026-10-16_SEO_Query_Analysis
+  - 2026-12-03_SEO_Query_Analysis
 ---
 
 # Search Console Merge Analysis
 
     ## Generated
 
-    2026-10-16
+    2026-12-03
 
     ---
 
     # Summary
 
     - Crawl pages: 500
-    - Search Console URLs parsed: 44
-    - Opportunity pages: 3
+    - Search Console URLs parsed: 45
+    - Opportunity pages: 2
 
     ---
 
@@ -30,9 +30,8 @@ related_reports:
 
     | Opportunity | Priority Score | Impressions | CTR % | Position | URL |
 |---|---:|---:|---:|---:|---|
-| Low CTR Opportunity | 95.4 | 204 | 0.0 | 12.2 | https://www.morfrac.com/dogbone |
-| Low CTR Opportunity | 78.0 | 178 | 0.22 | 8.9 | https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39 |
-| Low CTR Opportunity | 61.9 | 115 | 0.54 | 4.5 | https://www.morfrac.com/es/dogbone |
+| Low CTR Opportunity | 88.6 | 132 | 0.77 | 7.8 | https://www.morfrac.com/es/dogbone |
+| Ranking Improvement Opportunity | 65.1 | 171 | 13.11 | 11.1 | https://www.morfrac.com/ |
 
 
     ---
@@ -49,8 +48,8 @@ related_reports:
 
     # Source Files
 
-    - Crawl file: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-10-16_site_crawl.csv`
-    - Search Console markdown: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO\Query_Analysis\2026-10-16_SEO_Query_Analysis.md`
+    - Crawl file: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-03_site_crawl.csv`
+    - Search Console markdown: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO\Query_Analysis\2026-12-03_SEO_Query_Analysis.md`
 
     ---
 
@@ -66,4 +65,4 @@ related_reports:
 - [[Search Console]]
 
 ### Reports
-- [[2026-10-16_SEO_Query_Analysis]]
+- [[2026-12-03_SEO_Query_Analysis]]

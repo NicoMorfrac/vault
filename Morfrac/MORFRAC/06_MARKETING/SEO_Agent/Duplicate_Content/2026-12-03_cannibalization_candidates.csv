@@ -1,0 +1,4 @@
+query,ranking_pages,page_count,total_impressions,total_clicks,best_position,intents,page_types,severity
+aluminium vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39 | https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,2,21.0,0.0,7.57,unknown,blog,LOW
+comprar mor-flock,https://www.morfrac.com/es/morfblock | https://www.morfrac.com/es/shop/morfblock-xl-03-performance-sailing-block-12382,2,20.0,0.0,9.08,unknown,other | product,LOW
+camfrac,https://www.morfrac.com/ | https://www.morfrac.com/contactus,2,19.0,0.0,23.5,unknown,home | other,LOW
