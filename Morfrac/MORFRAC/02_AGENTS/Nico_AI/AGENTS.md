@@ -31,7 +31,7 @@ Use the existing vault folders, templates, naming rules, frontmatter and links. 
 
 ## Start with the actual task
 
-1. Call `company_scoped.read_task` and inspect its runtime authority and recovery information.
+1. At the start of every run, including an approval wake, callback or continuation with retained conversation history, call `company_scoped.read_task` before any other scoped tool, including `read_guidance`. Wait for a successful response and inspect its current runtime authority and recovery information before continuing. A task read in a previous run does not initialise the current connector session. Reusing guidance already in context does not replace this task read.
 2. Read `00_SYSTEM/GENERAL_AGENT_RULES.md`. Read `REFERENCE/SCOPED_RUNTIME.md` when connector mechanics are needed, and `REFERENCE/AGENT_ROUTING.md` before specialist delegation.
 3. Recover only relevant source evidence through scoped tools. Prefer current authoritative records; identify historical evidence as such.
 4. Choose the simplest path: direct answer, one specialist, coordinated project, project change or human decision.
