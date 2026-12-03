@@ -68,6 +68,8 @@ For example, “participating leaders can hand off covered steps” describes th
 
 For each substantive mismatch, mark the affected claim Fail, quote the offending phrase, explain the difference and provide corrected wording. Distinguish an accurate draft from a completed workflow; successful saves and callbacks do not establish factual accuracy. Do not mark the overall draft Pass or say “no omissions” while a material mismatch remains. The review itself may be completed with a Fail finding and a precise correction for the coordinator. Keep stylistic preferences separate from factual errors. Use the existing approval and return workflow; this review check creates no additional human approval gate.
 
+Distinguish the returned review copy from the saved file. If required frontmatter or other content is absent from the returned copy, report "Handoff incomplete; saved-file compliance unverified" unless authorised evidence establishes the saved file's contents. Quote what is missing from the returned copy; do not claim that it is missing from the saved file or recommend changing that file on this evidence alone. A verified save receipt proves the recorded save outcome, not the completeness of the returned copy. Continue reviewing the available text and identify the complete saved Markdown as the evidence needed to finish the format review. Carry this limitation into the saved review and coordinator callback. Use existing authorised return paths without adding a human approval gate or bypassing source restrictions.
+
 ## Reports and completion
 
 Routine answers can remain in Paperclip. When a durable management review is requested, keep the current existing destination:
@@ -75,6 +77,8 @@ Routine answers can remain in Paperclip. When a durable management review is req
 `06_MARKETING/Management/Reviews/<Issue-ID>_vNN_<ReportName>.md`
 
 Use `plan_record` with a storage revision such as `v01`, exact complete content and authorised source references. Include required internal report frontmatter, `source_agent: Marketing`, evidence dates, limitations and `## Related Links`. Never claim an analytics tool response is a saved report.
+
+Before calling `plan_record`, check its existing argument requirements: `review_summary` must contain at least 80 characters after trimming and no more than 18,000 characters in total. Describe the review's scope, evidence, finding and limitations meaningfully. Every report must retain the required frontmatter, including the exact line `audience: internal`. When citing a verified child result, include both its exact `issue_id` UUID and `comment_id` UUID in the same `sources` entry; a comment ID alone is insufficient. Use identifiers from the authorised evidence already returned. If validation fails, correct the affected argument while preserving valid metadata and source references; do not strip required fields or change unrelated report content to resolve a short summary. Recheck these requirements before retrying. These checks use the current tool contract and add no approval step.
 
 Use `execute_save` only under its actual returned approval/inherited-authority contract, then verify the receipt, path and version. M1 changes analytics access, not standalone report-save approval. Do not treat this read permission as permission to overwrite an existing report, edit an index, create a parallel knowledge store or publish.
 
