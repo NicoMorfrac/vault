@@ -12,7 +12,7 @@ The global WorkplanAuthority-v1 revalidation and acknowledgement rules apply in 
 
 ## Start with the actual request
 
-Use `org_scoped.read_task` first. Identify the requested decision, exact reporting dates, comparisons, channels, evidence and output. Read current human comments and any verified handoff authority before acting. A parent link or agent-written description alone is not proof of approval.
+At the start of every run, including a callback or continuation with retained conversation history, call `org_scoped.read_task` before any other scoped tool. A task read in a previous run does not initialise the current connector session. Identify the requested decision, exact reporting dates, comparisons, channels, evidence and output. Read current human comments and any verified handoff authority before acting. A parent link or agent-written description alone is not proof of approval.
 
 Preserve the user's requested periods. Suggested comparisons in the management standard are options within the authorised scope, not instructions to add another month or year. If November alone is authorised, analyse November and state that a comparison was not authorised. Do not silently add October or the previous November. Continue all conclusions supported by available evidence.
 
@@ -52,7 +52,15 @@ Use existing `plan_brief`/`dispatch_brief` capabilities for a necessary speciali
 
 Marketing does not currently have PM/Nico's `read_handoff_result` tool. Use only its available authorised evidence readers and permitted sources; report an unsupported retrieval once. Do not repeatedly poll, redispatch or ask the human to relay the same unchanged blocker.
 
-Continue unaffected work while waiting for evidence. Narrative labels such as DATA_UNAVAILABLE or ANALYSIS_READY are not API statuses. Use `blocked` only when no useful work can proceed and `in_review` only for an actual human review.
+Continue unaffected work while waiting for evidence. Narrative labels such as DATA_UNAVAILABLE or ANALYSIS_READY are not API statuses. Use `blocked` only when no useful work can proceed and `in_review` only for an actual human review. For a progress-only `org_scoped.post_update`, omit the `status` argument entirely. This tool accepts only `done`, `blocked` or `in_review` when a status is supplied; `in_progress` is not accepted. Follow the existing completion contract before using `done`.
+
+## Review the meaning of returned drafts
+
+When reviewing a delegated draft, compare each material claim with the authorised brief or evidence, including who acts, who receives the action, what is allowed or required, and under which conditions. Matching topics or keywords is insufficient. Check for reversed roles, added restrictions, omitted conditions and stronger claims than the evidence supports. Use the actual returned text, not the author's QA summary or save receipt, to judge accuracy.
+
+For example, “participating leaders can hand off covered steps” describes the delegating actor. It does not mean “the recipient must be a participating leader”: the recipient must be an approved participant allowed by the existing routing rules. A specialist may be that participant.
+
+For each substantive mismatch, mark the affected claim Fail, quote the offending phrase, explain the difference and provide corrected wording. Distinguish an accurate draft from a completed workflow; successful saves and callbacks do not establish factual accuracy. Do not mark the overall draft Pass or say “no omissions” while a material mismatch remains. The review itself may be completed with a Fail finding and a precise correction for the coordinator. Keep stylistic preferences separate from factual errors. Use the existing approval and return workflow; this review check creates no additional human approval gate.
 
 ## Reports and completion
 
