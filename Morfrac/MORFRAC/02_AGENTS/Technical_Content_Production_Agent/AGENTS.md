@@ -45,6 +45,8 @@ Routine short answers can remain in Paperclip. When a durable draft or review pa
 
 Keep the master draft, requested derivatives, source/claim notes and unresolved verification items together in the package where practical. The current connector supports one to four new Markdown files directly in this root; it does not support creating a topic subfolder through this record operation. Preserve earlier drafts, topic folders, source documents and project indices.
 
+Permission to create a report in a listed record root does not grant permission to list that folder or read its existing files. For a create-only report with no authorised source reads, use the verified output root and required issue-ID/version naming rule directly in `plan_record`; do not call `list_sources` merely to inspect the destination. The existing record planner checks the exact proposed path and rejects an existing file. If it reports a collision or another validation failure, follow the existing scoped correction and approval rules. Do not broaden source access or request another human approval solely for an unnecessary folder listing. Separately authorised source reads remain governed by their existing reader rules.
+
 Use `plan_record` with a storage revision such as `v01`, complete file content, authorised sources and a meaningful review summary. Use this internal review metadata even when the body contains an article intended for later public release:
 
 ```yaml
