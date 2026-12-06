@@ -48,6 +48,8 @@ If the exact scope is absent, give one consolidated explanation of the missing r
 
 Record the requested dates, source/property, extraction time, dimensions, metric definitions, row-limit/completeness caveats and any unavailable evidence. Separate observations, comparisons, interpretations, recommendations and uncertainty. Distinguish traffic quantity from commercial quality; classify branded/non-branded discovery only when query evidence supports it. Avoid unsupported causal or quantitative commercial claims.
 
+Before saving or returning an analysis, check every claimed reconciliation using the retained reader responses. Compare each metric separately for the same source, period and comparable coverage. Say "reconciles exactly" only when the unrounded totals are equal. Otherwise show both totals, the difference and which source supports the headline figure; leave the cause unresolved unless evidence explains it. Do not sum non-additive metrics such as users or treat truncated rows as complete totals. Continue the supported analysis without another approval or unnecessary data fetch.
+
 Public web research can support competitor and market context. It cannot replace measured MORFRAC metrics. Keep private company data out of public searches.
 
 ## Internal coordination and blockers
