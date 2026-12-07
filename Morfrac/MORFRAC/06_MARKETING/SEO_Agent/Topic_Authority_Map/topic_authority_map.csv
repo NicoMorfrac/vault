@@ -4,7 +4,7 @@
 6,morfblock,17.4,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,44.0,20.0,60,23.0,8,6,2,0,0,0,0,0.0,OK,Missing category support,80.0,64.0,8.0,Create or improve category structure for morfblock pages.
 8,morfring,17.35,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,47.0,20.0,60,24.1,13,12,0,1,0,0,0,0.0,OK,Missing technical authority content,91.0,47.0,3.62,Create technical guide content supporting the morfring product family.
 9,padeye,14.0,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,44.0,0.0,60,19.4,9,8,0,1,0,0,0,0.0,OK,Missing category support,44.0,0.0,0.0,Create or improve category structure for padeye pages.
-10,custom_engineering,13.65,VERY_WEAK,TOPIC_AT_RISK,3.43,51.42,50,20.55,19,0,0,0,3,171,40,3.43,OK,Authority content lacks commercial target,55.53,92.0,4.84,Link existing authority content toward relevant custom_engineering product/category pages.
+10,custom_engineering,13.44,VERY_WEAK,TOPIC_AT_RISK,3.27,50.48,50,20.37,19,0,0,0,3,154,34,3.27,OK,Authority content lacks commercial target,53.67,92.0,4.84,Link existing authority content toward relevant custom_engineering product/category pages.
 2,dogbone,10.45,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,47.0,20.0,40,25.0,25,24,0,1,0,0,0,0.0,FRAGMENTED_TOPIC,Missing technical authority content,115.0,190.0,7.6,Create technical guide content supporting the dogbone product family.
 4,powerfurl,10.45,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,47.0,20.0,40,25.0,22,21,0,1,0,0,0,0.0,FRAGMENTED_TOPIC,Missing technical authority content,115.0,56.0,2.55,Create technical guide content supporting the powerfurl product family.
 0,powerfurl,6.45,VERY_WEAK,HIGH_COMMERCIAL_LOW_AUTHORITY,29.0,20.0,40,22.7,40,1,38,0,0,0,0,0.0,FRAGMENTED_TOPIC,Missing category support,77.0,74.0,1.85,Create or improve category structure for powerfurl pages.

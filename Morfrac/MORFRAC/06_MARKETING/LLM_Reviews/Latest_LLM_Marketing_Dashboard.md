@@ -1,7 +1,7 @@
 ---
 type: llm_marketing_dashboard
 source_agent: Marketing
-created: 2026-12-03
+created: 2026-12-07
 related_findings: []
 related_concepts: []
 related_projects:
@@ -11,9 +11,9 @@ related_reports: []
 
 # Latest LLM Marketing Review Dashboard
 
-Generated: 2026-12-03
+Generated: 2026-12-07
 
-Source review: [[2026-12-03_LLM_Marketing_Review]]
+Source review: [[2026-12-07_LLM_Marketing_Review]]
 
 ```dashboard
 title: LLM Review Overview
@@ -23,44 +23,44 @@ rows:
         widget:
           type: stat
           label: 7-day sessions
-          value: "45.1%"
-          trend: "+45.1%"
+          value: "48.1%"
+          trend: "+48.1%"
           icon: activity
       - width: 3
         widget:
           type: stat
           label: 28-day sessions
-          value: "208.4%"
-          trend: "+208.4%"
+          value: "86.5%"
+          trend: "+86.5%"
           icon: line-chart
       - width: 3
         widget:
           type: stat
           label: Organic clicks
-          value: "72.1%"
-          trend: "+72.1%"
+          value: "16.7%"
+          trend: "+16.7%"
           icon: mouse-pointer-click
       - width: 3
         widget:
           type: stat
           label: Organic CTR
-          value: "49.9%"
-          trend: "+49.9%"
+          value: "-0.2%"
+          trend: "-0.2% risk"
           icon: gauge
   - columns:
       - width: 4
         widget:
           type: stat
           label: Impressions
-          value: "14.8%"
-          trend: "+14.8%"
+          value: "16.9%"
+          trend: "+16.9%"
           icon: eye
       - width: 4
         widget:
           type: stat
           label: Position change
-          value: "1.33"
-          trend: "+1.33 risk"
+          value: "2.76"
+          trend: "+2.76 risk"
           icon: move-vertical
       - width: 4
         widget:
@@ -70,7 +70,7 @@ rows:
       - width: 6
         widget:
           type: link
-          target: "[[2026-12-03_LLM_Marketing_Review]]"
+          target: "[[2026-12-07_LLM_Marketing_Review]]"
           description: Full generated LLM review
       - width: 6
         widget:
@@ -80,85 +80,70 @@ rows:
 ```
 
 > [!summary] Executive Summary
-> In the last 7 days, MORFRAC has experienced significant growth in sessions, with a 45.1% increase. Over the last 28 days, there was an even more substantial 208.4% growth in sessions. SEO efforts have yielded positive results, with a 49.9% improvement in organic CTR and a 72.1% increase in organic clicks. The detected SEO topics such as "dogbone," "soft pad eye," and "mreel" show strong potential for further optimization. Despite these positive trends, several risks exist, including potential dependency on branded traffic and the need to address weak channels.
+> In the 2026 Q4 period, MORFRAC experienced a significant increase in organic traffic, with a 48.1% increase over 7 days and an 86.5% increase over 28 days. Key SEO topics such as "dogbone," "soft pad eye," and "mreel" have shown promising visibility. However, there is a decline in organic CTR by 0.2%, and ranking losses have been observed. The marketing strategy should focus on leveraging rising search topics and optimizing content for non-branded searches.
 
 > [!danger] Key Risks
-> 1. **Traffic Drops**: A 208.4% increase in 28-day sessions is a positive sign, but any significant drop could severely impact growth.
-> 2. **CTR Deterioration**: While the CTR has improved, any decline in click-through rates could indicate issues with content relevance or user engagement.
-> 3. **Ranking Losses**: A 1.33 decrease in position suggests some organic ranking challenges.
-> 4. **Weak Channels**: Certain channels may not be performing as expected, leading to suboptimal traffic distribution.
-> 5. **Dependency on Branded Traffic**: A high reliance on branded searches could indicate a lack of visibility for non-branded terms.
+> 1. **Traffic Deterioration**: The 7-day session change of -73.3% and 28-day session change of 48.5% indicate potential issues that need immediate investigation.
+> 2. **CTR Deterioration**: A -0.2% decrease in organic CTR suggests a decline in click-through rates, which could impact conversion rates.
+> 3. **Ranking Losses**: Position changes of -2.64 to -3.7 indicate that some keywords have lost rankings, which could reduce visibility.
+> 4. **Dependency on Branded Traffic**: A significant portion of traffic still relies on branded searches, which may not be sustainable long-term.
 
 > [!success] Key Opportunities
-> 1. **Low CTR + High Impressions**: There are several queries with high impressions but low CTR, suggesting potential for optimization.
-> 2. **Ranking Opportunities**: The "dogbone," "soft pad eye," and "mreel" keywords present opportunities to improve rankings and organic visibility.
-> 3. **Growing Topics**: Continued focus on rising search topics like "dogbone" and "soft pad eye" could lead to increased organic traffic.
-> 4. **Strong-Performing Pages**: Some pages have shown strong performance, indicating areas for further investment.
+> 1. **SEO Growth Opportunities**: "Dogbone," "soft pad eye," "mreel," and "Farr X2" show potential for increased visibility and traffic.
+> 2. **Non-Branded Acquisition**: Strong SEO trends indicate that non-branded searches are gaining traction, offering a new avenue for traffic acquisition.
+> 3. **Conversion Opportunities**: High impressions for low CTR queries present opportunities to improve content and drive more clicks.
+> 4. **Content Ideas**: Creating educational content around rising topics like soft pad eyes and mreel can help capture non-branded traffic and improve SEO performance.
 
 > [!todo] Strategic Priorities
-> 1. **High Priority**
->    - **Action**: Investigate and address any significant drops in traffic or SEO metrics.
->    - **Reason**: Ensures the sustainability of current growth.
->    - **Expected Impact**: Prevents potential crises and maintains positive momentum.
->    - **Priority**: High
-> 
-> 2. **Medium Priority**
->    - **Action**: Optimize non-branded SEO visibility by creating content around "dogbone," "soft pad eye," and "mreel."
->    - **Reason**: Leverages detected keywords for higher visibility.
->    - **Expected Impact**: Increases organic traffic and reduces reliance on branded terms.
->    - **Priority**: Medium
-> 
-> 3. **Low Priority**
->    - **Action**: Monitor current trends and maintain reporting cadence.
->    - **Reason**: Ensures continuous assessment of performance.
->    - **Expected Impact**: Helps in identifying new opportunities and risks.
->    - **Priority**: Low
+> 1. **High Priority (Immediate Action Required)**
+>    - **Investigate Traffic Downturns**: Analyze the 7-day and 28-day session changes to identify underlying causes.
+>    - **Optimize Content for Rising Keywords**: Develop SEO strategies for "dogbone," "soft pad eye," "mreel," and "Farr X2."
+>    - **Improve CTR for High Impressions**: Focus on content optimization and ad copy to increase click-through rates.
+> 2. **Medium Priority (Next Steps)**
+>    - **Expand Non-Branded SEO Content**: Create and publish content targeting non-branded search queries.
+>    - **Maintain Trend Monitoring**: Continue to monitor and analyze key metrics to ensure long-term growth.
+> 3. **Low Priority (Ongoing Efforts)**
+>    - **Sustainable Brand Building**: Develop a balanced strategy that reduces dependency on branded searches.
 
 > [!tip] Recommended Actions
-> ### High Priority
+> ### Action: Investigate Traffic Downturns
+> - **Reason**: A -73.3% change in 7-day sessions and a -28.0% change in organic CTR indicate a significant issue that needs urgent attention.
+> - **Expected Impact**: Identifying and addressing the cause can prevent further traffic loss and stabilize traffic levels.
+> - **Priority**: High
 > 
-> 1. **Action**: Investigate and address any significant drops in traffic or SEO metrics.
->    - **Reason**: Ensures the sustainability of current growth.
->    - **Expected Impact**: Prevents potential crises and maintains positive momentum.
->    - **Priority**: High
+> ### Action: Optimize Content for Rising Keywords
+> - **Reason**: "Dogbone," "soft pad eye," "mreel," and "Farr X2" are showing strong visibility, indicating potential for increased traffic and conversions.
+> - **Expected Impact**: Optimizing these topics will improve SEO performance and drive more organic traffic.
+> - **Priority**: High
 > 
-> 2. **Action**: Review ranking losses and CTR deterioration.
->    - **Reason**: Identifies underlying issues and takes corrective action.
->    - **Expected Impact**: Improves organic visibility and user engagement.
->    - **Priority**: High
+> ### Action: Improve CTR for High Impressions
+> - **Reason**: High impressions for low CTR queries suggest that the content or ad copy may need improvement.
+> - **Expected Impact**: Optimizing content to better match user intent can significantly increase click-through rates.
+> - **Priority**: Medium
 > 
-> ### Medium Priority
+> ### Action: Expand Non-Branded SEO Content
+> - **Reason**: Non-branded searches are gaining traction, and expanding content can capture this traffic.
+> - **Expected Impact**: Developing new content can improve non-branded SEO and increase overall traffic.
+> - **Priority**: Medium
 > 
-> 1. **Action**: Optimize non-branded SEO visibility by creating content around "dogbone," "soft pad eye," and "mreel."
->    - **Reason**: Leverages detected keywords for higher visibility.
->    - **Expected Impact**: Increases organic traffic and reduces reliance on branded terms.
->    - **Priority**: Medium
-> 
-> 2. **Action**: Strengthen non-branded SEO content and product explanation pages for mreel.
->    - **Reason**: Enhances visibility for key product terms.
->    - **Expected Impact**: Increases traffic from non-branded searches.
->    - **Priority**: Medium
-> 
-> ### Low Priority
-> 
-> 1. **Action**: Continue monitoring current trends.
->    - **Reason**: Ensures continuous assessment of performance.
->    - **Expected Impact**: Helps in identifying new opportunities and risks.
->    - **Priority**: Low
+> ### Action: Maintain Trend Monitoring
+> - **Reason**: Continuously monitoring key metrics will ensure that any issues are identified and addressed proactively.
+> - **Expected Impact**: Regular analysis will help maintain positive trends and prevent any negative shifts.
+> - **Priority**: Low
 
 > [!quote] Final Assessment
-> Overall, the situation is **Positive**. The significant growth in sessions and the positive SEO trends indicate a successful marketing strategy. However, addressing the key risks and optimizing non-branded SEO visibility will ensure sustained growth and reduce dependency on branded traffic.
+> **Overall: Neutral**
 > 
-> The data-driven approach in this report provides a clear path forward, focusing on specific, actionable recommendations to capitalize on opportunities and mitigate risks.
+> The recent trend memory shows positive growth in traffic and organic clicks, but there are also critical issues such as traffic drops and CTR deterioration. Addressing these risks through strategic content optimization and trend monitoring can maintain the positive trajectory and enhance long-term performance.
 
 ## Review Inputs
 
 | Source | File |
 | --- | --- |
-| GA4 report | [[2026-12-03_Weekly_Marketing_Report]] |
-| SEO report | [[2026-12-03_SEO_Query_Analysis]] |
-| Marketing review | [[2026-12-03_Marketing_Review]] |
-| Full LLM review | [[2026-12-03_LLM_Marketing_Review]] |
+| GA4 report | [[2026-12-07_Weekly_Marketing_Report]] |
+| SEO report | [[2026-12-07_SEO_Query_Analysis]] |
+| Marketing review | [[2026-12-07_Marketing_Review]] |
+| Full LLM review | [[2026-12-07_LLM_Marketing_Review]] |
 
 ## LLM Review History
 

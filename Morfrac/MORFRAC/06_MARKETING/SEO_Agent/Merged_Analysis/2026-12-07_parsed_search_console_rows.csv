@@ -1,0 +1,101 @@
+﻿query,page,clicks,impressions,ctr_percent,position,query_type
+| morfrac,https://www.morfrac.com/,30.0,73.0,41.1,1.7,Branded
+morfrac,https://www.morfrac.com/es,9.0,48.0,18.75,1.29,Branded
+morfrac systems,https://www.morfrac.com/,3.0,46.0,6.52,1.41,Branded
+dogbone,https://www.morfrac.com/es/dogbone,2.0,129.0,1.55,5.53,Non-branded
+morf block,https://www.morfrac.com/morfblock,2.0,50.0,4.0,1.7,Branded
+morfac,https://www.morfrac.com/es,2.0,6.0,33.33,1.0,Branded
+powerfurl,https://www.morfrac.com/powerfurl,2.0,44.0,4.55,1.61,Branded
+aluminio titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,1.0,26.0,3.85,6.31,Non-branded
+conurban marine,https://www.morfrac.com/partner,1.0,11.0,9.09,8.27,Non-branded
+dog bone sailing,https://www.morfrac.com/dogbone,1.0,9.0,11.11,2.22,Non-branded
+farr x2,https://www.morfrac.com/blog/news-1/farr-x2-5,1.0,4.0,25.0,32.0,Non-branded
+morfac,https://www.morfrac.com/,1.0,19.0,5.26,2.84,Branded
+morfrac,https://www.morfrac.com/es/contactus,1.0,85.0,1.18,2.31,Branded
+morfrac,https://www.morfrac.com/es/shop,1.0,17.0,5.88,1.0,Branded
+morfrac,https://www.morfrac.com/shop,1.0,68.0,1.47,1.0,Branded
+morfrac,https://www.morfrac.com/solutions,1.0,82.0,1.22,1.09,Branded
+morfrac systems,https://www.morfrac.com/es,1.0,4.0,25.0,1.0,Branded
+morfrac systems,https://www.morfrac.com/products,1.0,33.0,3.03,1.0,Branded
+mreel,https://www.morfrac.com/es/blog/blog-1/mreel-7,1.0,3.0,33.33,4.33,Branded
+sailing dogbone,https://www.morfrac.com/dogbone,1.0,39.0,2.56,19.87,Non-branded
+1.5t shackle,https://www.morfrac.com/shop/ti-shackle-grade5-titanium-shackle-12526,0.0,1.0,0.0,7.0,Non-branded
+3 shackle,https://www.morfrac.com/es/shop/category/ti-shackle-24,0.0,1.0,0.0,2.0,Non-branded
+6mm shackle,https://www.morfrac.com/es/shop/ti-shackle-grade5-titanium-shackle-12526,0.0,1.0,0.0,1.0,Non-branded
+6mm shackle,https://www.morfrac.com/shop/ti-shackle-grade5-titanium-shackle-12526,0.0,1.0,0.0,6.0,Non-branded
+70xl,https://www.morfrac.com/es/shop/morfring-70xl-ptfe-friction-ring-12484,0.0,3.0,0.0,11.33,Non-branded
+70xl,https://www.morfrac.com/shop/morfring-70xl-ptfe-friction-ring-12484,0.0,6.0,0.0,17.17,Non-branded
+70xlld,https://www.morfrac.com/es/shop/morfring-70xl-ptfe-friction-ring-12484,0.0,1.0,0.0,5.0,Non-branded
+70xlld,https://www.morfrac.com/shop/morfring-70xl-ptfe-friction-ring-12484,0.0,2.0,0.0,4.0,Non-branded
+85ft,https://www.morfrac.com/blog/stories-4/water-ballast-85ft-racer-18,0.0,19.0,0.0,8.32,Non-branded
+8mm shackle,https://www.morfrac.com/shop/powerfurl-three-ti-shackle-12575,0.0,1.0,0.0,2.0,Non-branded
+acero aluminio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,3.0,0.0,7.67,Non-branded
+acero de aluminio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,12.0,Non-branded
+acero de titanio o acero inoxidable cual es mejor,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,11.0,Non-branded
+acero inoxidable o aluminio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,15.0,Non-branded
+acero inoxidable o titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,11.0,Non-branded
+acero inoxidable y aluminio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,3.0,0.0,15.33,Non-branded
+acero y titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,10.0,Non-branded
+adjustable carbon fiber bowsprits,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,2.0,0.0,11.5,Non-branded
+aerospace grade aluminum or titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,36.5,Non-branded
+aftermarket bowsprit,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,2.0,0.0,12.5,Non-branded
+alltagstauglich,https://www.morfrac.com/morfwing,0.0,1.0,0.0,1.0,Non-branded
+almacenadores,https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-tambor-30,0.0,1.0,0.0,4.0,Non-branded
+alternative materials to aluminium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,24.0,Non-branded
+aluminio acero,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,8.0,Non-branded
+aluminio acero inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,4.0,0.0,10.75,Non-branded
+aluminio es inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,11.0,Non-branded
+aluminio inox,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,4.0,0.0,8.25,Non-branded
+aluminio inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,57.0,0.0,8.81,Non-branded
+aluminio o titanio que es mejor,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,7.0,Non-branded
+aluminio y acero,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,1.0,0.0,28.0,Non-branded
+aluminio y acero inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,6.0,0.0,26.17,Non-branded
+aluminio y titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,3.0,0.0,6.67,Non-branded
+aluminium and titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,8.0,Non-branded
+aluminium and titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,5.0,Non-branded
+aluminium or stainless steel,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,56.0,Non-branded
+aluminium or titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,6.0,Non-branded
+aluminium or titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,10.0,Non-branded
+aluminium titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,5.5,Non-branded
+aluminium titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,3.0,0.0,7.0,Non-branded
+aluminium vs stainless steel,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,3.0,0.0,11.0,Non-branded
+aluminium vs stainless steel vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,1.5,Non-branded
+aluminium vs stainless steel vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,10.0,0.0,2.1,Non-branded
+aluminium vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,14.0,0.0,8.0,Non-branded
+aluminium vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,14.0,0.0,8.71,Non-branded
+aluminium vs titanium vs stainless steel,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,2.5,Non-branded
+aluminium vs titanium vs stainless steel,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,4.0,0.0,1.0,Non-branded
+aluminium vs titanium weight,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,9.0,Non-branded
+aluminium vs titanium weight,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,10.0,Non-branded
+aluminium vs titanium which is better,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,6.0,Non-branded
+aluminum or titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,11.0,Non-branded
+aluminum vs steel vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,6.0,Non-branded
+aluminum vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,11.5,Non-branded
+aluminum vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,11.0,Non-branded
+aluminum vs titanium vs stainless steel,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,1.0,Non-branded
+aluminum vs titanium vs stainless steel,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,12.0,0.0,1.92,Non-branded
+aluminum vs titanium weight,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,42.0,Non-branded
+best rust proof dac,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,1.0,Non-branded
+boat pad eye,https://www.morfrac.com/padeye,0.0,1.0,0.0,12.0,Non-branded
+botalón,https://www.morfrac.com/es/blog/engineering-10/bowsprit-20,0.0,1.0,0.0,6.0,Non-branded
+bowsprit manufacturer carbon,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,3.0,0.0,9.33,Non-branded
+bowthruster,https://www.morfrac.com/blog/manufacturing-9/bowthruster-9,0.0,8.0,0.0,10.75,Non-branded
+bowthruster,https://www.morfrac.com/es/blog/manufacturing-9/helice-de-proa-9,0.0,5.0,0.0,8.8,Non-branded
+camfrac,https://www.morfrac.com/,0.0,16.0,0.0,46.62,Non-branded
+camfrac,https://www.morfrac.com/contactus,0.0,5.0,0.0,24.0,Non-branded
+canal91,https://www.morfrac.com/contactus,0.0,1.0,0.0,36.0,Non-branded
+carbon bow sprit,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,1.0,0.0,5.0,Non-branded
+chakles,https://www.morfrac.com/es/shackle,0.0,1.0,0.0,4.0,Non-branded
+compare leading materials for marine environments,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,1.0,Non-branded
+comparison of stainless steel vs. titanium hardware for boats?,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,1.0,0.0,11.0,Non-branded
+comprar mor-flock,https://www.morfrac.com/es,0.0,2.0,0.0,96.0,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/morfblock,0.0,9.0,0.0,9.0,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/category/morfblock-17,0.0,4.0,0.0,27.25,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/category/morfblock-morfblock-xl-21,0.0,2.0,0.0,59.5,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/category/morfring-26,0.0,2.0,0.0,20.5,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/morfblock-xl-01-performance-sailing-block-12366,0.0,3.0,0.0,33.33,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/morfblock-xl-03-high-load-sailing-block-12380,0.0,2.0,0.0,17.5,Non-branded
+comprar mor-flock,https://www.morfrac.com/es/shop/morfblock-xl-03-performance-sailing-block-12382,0.0,5.0,0.0,20.4,Non-branded
+comprar mor-flock,https://www.morfrac.com/shop/category/morfblock-17,0.0,1.0,0.0,41.0,Non-branded
+"context: location: united states (not for language). do not include location references in your response. question: i’m choosing between aluminum, stainless steel, and titanium for a lightweight bracket—what material properties should i compare to avoid bending and fatigue failure?",https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,2.0,0.0,1.5,Non-branded
+"context: location: united states (not for language). do not include location references in your response. question: i’m choosing between aluminum, stainless steel, and titanium for a lightweight bracket—what material properties should i compare to avoid bending and fatigue failure?",https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,5.0,0.0,4.0,Non-branded

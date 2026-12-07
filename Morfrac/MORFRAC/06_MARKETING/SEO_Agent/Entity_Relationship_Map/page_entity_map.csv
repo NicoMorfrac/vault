@@ -1,12 +1,12 @@
 ﻿url,normalized_url,page_role,page_type,business_priority,commercial_relevance,authority_value,manual_topic_label,semantic_cluster_id,impressions,clicks,seo_priority_score,entity_type,entity_name,matched_keyword
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,application,low_friction_rigging,ring
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,application,custom_engineering,engineering
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,application,sail_handling,sail
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,material,titanium,ti
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,engineering_concept,marine_hardware,sailing hardware
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,intent,commercial,product
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,intent,technical,engineering
-https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,171.0,40.0,65.1,intent,brand,morfrac
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,application,low_friction_rigging,ring
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,application,custom_engineering,engineering
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,application,sail_handling,sail
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,material,titanium,ti
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,engineering_concept,marine_hardware,sailing hardware
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,intent,commercial,product
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,intent,technical,engineering
+https://www.morfrac.com/,/,general,general,medium,medium,medium,custom_engineering,10.0,154.0,34.0,62.2,intent,brand,morfrac
 https://www.morfrac.com/shop/mloop-dyneema-loop-12675,/shop/mloop-dyneema-loop-12675,product,product,high,high,high,mloop,1.0,0.0,0.0,0.0,product_family,mloop,mloop
 https://www.morfrac.com/shop/mloop-dyneema-loop-12675,/shop/mloop-dyneema-loop-12675,product,product,high,high,high,mloop,1.0,0.0,0.0,0.0,application,deck_attachment,deck
 https://www.morfrac.com/shop/mloop-dyneema-loop-12675,/shop/mloop-dyneema-loop-12675,product,product,high,high,high,mloop,1.0,0.0,0.0,0.0,application,soft_connection,dyneema
