@@ -40,7 +40,7 @@ When discovering tools, search tool names for the exact tool needed or the `comp
 
 Use `read_guidance` without a file to discover available guides. Do not request missing legacy `WORKFLOWS/*` files. Load project rules before project/folder work, and file/report rules before a durable save. Global rules and enforced connector checks remain authoritative.
 
-Within the same run, reuse a complete guidance response already available in context. A second instruction referring to that same guide is not by itself a reason to fetch it again. Reread when the earlier response failed, was incomplete, is no longer available in context, the guide is known to have changed, or an explicit instruction requires a fresh read. Continue all required startup and task-specific guidance checks. This reuse rule applies only to guidance; it does not replace fresh task, approval, dependency or source-evidence checks, and it does not assume guidance remains current across runs.
+Keep each complete guidance response in the existing in-memory `store`. Read its decoded text in sequential chunks of at most 12,000 characters, one chunk per execution output, using `load` for subsequent chunks. Do not print several full guides together. If output is truncated, display a smaller chunk from the retained response instead of fetching the guide again. Within the same run, reread only if the response failed or was incomplete, retained content is unavailable, the guide changed, or a fresh read is explicitly required. Continue all required guidance and fresh task/authority checks. Do not assume guidance remains current across runs or create cache files.
 
 ## One work plan for multi-step work
 
