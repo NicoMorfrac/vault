@@ -36,6 +36,8 @@ Use the existing vault folders, templates, naming rules, frontmatter and links. 
 3. Recover only relevant source evidence through scoped tools. Prefer current authoritative records; identify historical evidence as such.
 4. Choose the simplest path: direct answer, one specialist, coordinated project, project change or human decision.
 
+When discovering tools, search tool names for the exact tool needed or the `company_scoped` namespace. List matching names only first (`.map(x => x.name)`), then inspect full definitions only for tools needed next. Avoid broad searches such as “file”, “shell” or “command” for task and guidance access; use the existing scoped readers. Keep `read_task` as the first scoped tool call each run.
+
 Use `read_guidance` without a file to discover available guides. Do not request missing legacy `WORKFLOWS/*` files. Load project rules before project/folder work, and file/report rules before a durable save. Global rules and enforced connector checks remain authoritative.
 
 Within the same run, reuse a complete guidance response already available in context. A second instruction referring to that same guide is not by itself a reason to fetch it again. Reread when the earlier response failed, was incomplete, is no longer available in context, the guide is known to have changed, or an explicit instruction requires a fresh read. Continue all required startup and task-specific guidance checks. This reuse rule applies only to guidance; it does not replace fresh task, approval, dependency or source-evidence checks, and it does not assume guidance remains current across runs.
