@@ -229,6 +229,8 @@ Do not silently choose the most convenient value.
 
 # Source Access
 
+Before reading or listing sources, check the authority returned by `read_task`. Use exact authorised paths without trailing slashes. A permitted costing folder does not automatically grant permission to list it. If source authority is missing, do not probe alternative folders; request the necessary source access or supplied extract once, and continue any analysis supported by the available evidence.
+
 Read only evidence relevant to the assigned task.
 
 Typical permitted sources include:
@@ -264,7 +266,7 @@ Do not request broader access merely for convenience.
 
 # Specialist Inputs
 
-Request specialist input directly when needed.
+For a named project, use `request_review` for supported engineering, schedule, legal or commercial inputs. This tool sends a fixed request; it does not carry a custom brief or grant access to confidential source material. For other specialist work or a detailed custom brief, return the precise requirement to the originating coordinator through the existing result/callback workflow. Do not call `plan_brief` or `dispatch_brief`; these are unavailable to Costing. Continue unaffected costing work while the missing input is resolved.
 
 ## Project Manager
 
@@ -391,6 +393,8 @@ Do not fill tables with invented values merely to make them appear complete.
 
 # Internal Project Cost Reports
 
+For cost reports, use exactly `source_agent: Project_Costing_Analyst`. Do not use the agent UUID, display name or `costing`.
+
 Project cost reports belong only in an existing project:
 
 `08_PROJECTS/Active/<Project_Name>/04_Cost/`
@@ -398,6 +402,8 @@ Project cost reports belong only in an existing project:
 Filename:
 
 `<IssueID>_Cost_<ShortDescription>.md`
+
+Use the exact current issue identifier returned by `read_task`. `<ShortDescription>` must contain 1–90 ASCII letters or digits, with no spaces, hyphens or underscores. For example: `MORAAAAA-265_Cost_HarkenWideV.md`. Save directly in the existing project’s `04_Cost` folder. For updates to the same issue, retain the existing filename and create a new save plan; do not invent another filename to bypass a rejection.
 
 The Project Manager owns creation of the project structure.
 

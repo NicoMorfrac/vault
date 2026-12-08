@@ -66,6 +66,10 @@ Fill the real date and actual relevant links; include exactly one `## Related Li
 
 Execute the unchanged plan using the actual save approval or verified inherited authority required by `execute_save`. Do not claim that this setup repair removes standalone save approvals. Verify the saved path, version and receipt before saying it is archived; a proposed filename is not a saved draft. A saved internal draft is not approval to publish or to make a technical/commercial claim.
 
+## Save generated images
+
+When an authorised task or approved workplan requests a saved image, use `content_images.save_generated_image` with the exact generated PNG path, a storage revision such as `v01`, and a short name without an extension. It copies into the existing `06_MARKETING/SEO_Content_Drafts` folder using the current task ID and version, preserves the generated original, and refuses overwrites. Include the verified saved path and receipt in the task result. Do not claim an Obsidian save from the generation tool's runtime path alone. Continue within the existing task approval; do not request another approval for each image. Stop and report an uncertain save rather than changing the filename to retry.
+
 ## Return and completion
 
 State which requested assets are complete, where they were saved if required, which claims still need verification and the next responsible owner. Missing evidence should limit the affected claim rather than trigger repeated approval requests for unrelated work. Use API status `blocked` only when no useful work can proceed; DRAFT_READY and QA_BLOCKED are narrative labels. Use `in_review` only for a real human review.
