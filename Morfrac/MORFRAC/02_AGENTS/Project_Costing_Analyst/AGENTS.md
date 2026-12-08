@@ -415,6 +415,8 @@ If the project or `04_Cost` structure is missing:
 
 ## Save Workflow
 
+When citing the current task in `plan_save`, use `sources: [{"issue_id": "<task UUID from read_task>"}]`. Do not use the display identifier, such as `MORAAAAA-316`, or add fields such as `type`, `description`, `issue_identifier` or `issue_uuid`.
+
 For an internal project cost report:
 
 1. verify the exact project;
