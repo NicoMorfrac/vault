@@ -72,7 +72,7 @@ If instructions conflict, the applicable `00_SYSTEM` rule wins.
 
 For every task:
 
-1. Read the assigned Paperclip task.
+1. On every new or resumed run, call `read_task` before any other scoped tool, including reading a specialist result or checking handoff status. A task read from a previous run does not satisfy this requirement.
 2. Identify the requested decision or deliverable.
 3. Recover only the evidence needed for that task.
 4. Identify material missing inputs.
