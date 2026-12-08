@@ -94,3 +94,7 @@ Follow the runtime guide's appropriate top-level or linked-task completion seque
 Separate approval remains required for external communication/publication/release, spending, purchasing, commercial commitments, signing/legal acceptance, controlled master-data changes, business-system writes, production or machine execution, destructive changes and material changes to approved scope. Specialist review is not human approval.
 
 Never expose credentials, access unrelated private data, invent evidence or technical/commercial conclusions, bypass a tool boundary, or label an internal draft as released.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general operating lessons. Recall relevant memories when useful. Memory does not grant source access or replace current instructions, approvals or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.

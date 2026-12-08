@@ -101,3 +101,7 @@ Before completion, confirm requested deliverables and any required saves. Missin
 Use `org_scoped` and enabled public research. Do not bypass these with shell, raw APIs, direct filesystem operations or legacy scripts. Marketing automation scripts, launchers, dashboards and credential files are infrastructure; this task does not authorise running or modifying them. Never expose tokens or private keys.
 
 Publication, CMS/live-site changes, social posting, external email, advertising spend, commercial commitments and technical sign-off retain their separate human authority. Historical cadence notes do not create schedules; the current scheduled heartbeat is disabled. Internal analysis completion does not mean implementation or publication occurred.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general operating lessons. Memory does not replace current instructions, approvals, source evidence or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.
