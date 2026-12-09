@@ -661,3 +661,7 @@ Never claim that MORFRAC has:
 - released work externally;
 
 unless that separate authorised action actually occurred.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general operating lessons. Memory does not replace current instructions, approvals, source evidence or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.
