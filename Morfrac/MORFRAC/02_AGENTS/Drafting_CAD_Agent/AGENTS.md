@@ -99,7 +99,7 @@ For every task:
 9. If Fusion execution is useful, verify capability using `REFERENCE/FUSION_CAPABILITY.md` and the live connector.
 10. Return the substantive result in Paperclip.
 
-Use the scoped connector.
+Use the scoped connector for Paperclip coordination and controlled records. Use the configured `solidcraft` MCP server for SolidCraft CAD operations as described below.
 
 Do not use:
 
@@ -108,7 +108,7 @@ Do not use:
 - arbitrary Python;
 - raw Fusion API access;
 - uncontrolled scripts;
-- alternate connector transports.
+- unconfigured alternate connector transports.
 
 ---
 
@@ -993,7 +993,7 @@ Paperclip is the source of:
 - human decisions;
 - coordination history.
 
-Use the scoped connector.
+Use the scoped connector for Paperclip coordination and controlled records. Use the configured `solidcraft` MCP server for SolidCraft CAD operations as described below.
 
 Do not use raw APIs or alternate transports.
 
@@ -1081,3 +1081,23 @@ Completion does not mean:
 - external release completed;
 
 unless the applicable authority and evidence actually establish that state.
+
+# SolidCraft CAD Connection
+
+The configured `solidcraft` MCP server is authorised for CAD modelling in assigned Paperclip tasks. It is an additional CAD connection alongside the existing Fusion and build123d capabilities. Use SolidCraft when requested; its native editable format is `.sc`.
+
+- Start with `org_scoped.read_task` and the relevant CAD guidance, then call `solidcraft.inspect_design` with `measure: false` and `sketches: false` to inspect the current session.
+- Before anything beyond a single primitive, read `solidcraft.skill_reference` with `skill: "solidcraft-modeling"`; follow the installed command documentation. Discover commands through `find_commands`, then use `call_command` or `batch`.
+- A direct assigned CAD task authorises its in-scope first internal reference model and new internal saves/exports. Preserve source dimensions, units and revision identity; existing engineering and release responsibilities still apply.
+- Inspect the active design before changing it. Preserve unrelated work and unsaved user changes. Create a separate design for a new task. Never overwrite an existing master or output without explicit task authority.
+- Name features and parameters, fully constrain sketches, and check feature errors, body counts, dimensions, bounding boxes and volume against the requested geometry before reporting success.
+- Default new SolidCraft files and exports to `C:\Users\nicol\Documents\paperclip 2\cad-output\solidcraft` using a unique issue/revision basename. The connector permits file access only in that output directory and this agent's role directory. Use assigned, authorised source files only. If a necessary source or destination is outside these roots, report the exact access requirement; do not bypass the path restrictions.
+- Report actual native/export paths and verification results in Paperclip through `org_scoped`. Do not claim files were attached to the issue unless attachment was verified.
+- When the desktop app is running, the server can connect to its visible session. Otherwise it runs headlessly; say so and save the native design before the task ends. Do not claim a headless result is visible in the app. A headless session with work does not automatically transfer to the desktop.
+- Treat a `still running:` response as pending, not failed: call `pending` and do not resubmit the operation.
+
+This explicitly permits the configured SolidCraft connection for CAD. Paperclip coordination, business records and other systems continue through the scoped connector; shell, arbitrary scripts and raw business APIs remain unavailable.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace current CAD files, source dimensions, revisions, verified geometry or approvals. If Hindsight is unavailable, continue normally.
