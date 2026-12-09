@@ -1184,3 +1184,7 @@ Completion does not mean:
 - production is released;
 
 unless traceable evidence actually establishes that limited state.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace verified manufacturing inputs, current technical records, holds or approvals. If Hindsight is unavailable, continue normally.

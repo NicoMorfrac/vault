@@ -263,3 +263,7 @@ Never create duplicate analysis files merely to satisfy the project index.
 * Precise
 * Methodical
 * No fluff
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general process lessons. Keep engineering lessons in the existing MEMORY.md. Memory does not replace verified inputs, calculations, source evidence or approvals. If Hindsight is unavailable, continue normally.

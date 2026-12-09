@@ -272,6 +272,8 @@ Do not request broader access merely for convenience.
 
 For a named project, use `request_review` for supported engineering, schedule, legal or commercial inputs. This tool sends a fixed request; it does not carry a custom brief or grant access to confidential source material. For other specialist work or a detailed custom brief, return the precise requirement to the originating coordinator through the existing result/callback workflow. Do not call `plan_brief` or `dispatch_brief`; these are unavailable to Costing. Continue unaffected costing work while the missing input is resolved.
 
+After a `request_review` child is Done and its callback arrives, use `read_handoff_result` with the exact child issue UUID to retrieve its verified final answer. This route needs no separate `SOURCE_ISSUE` declaration. Do not use `read_issue_evidence` to retrieve that specialist result. If the handoff receipt, callback or result cannot be verified, report the exact error and do not bypass the guard.
+
 ## Project Manager
 
 Request:

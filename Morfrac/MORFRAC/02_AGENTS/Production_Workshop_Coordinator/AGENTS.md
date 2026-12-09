@@ -797,3 +797,7 @@ A Workshop coordination task may be complete while:
 State these separately.
 
 Paperclip `done` means the assigned coordination deliverable is complete, not that physical production is complete.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace current production records, verified inputs, holds or approvals. If Hindsight is unavailable, continue normally.
