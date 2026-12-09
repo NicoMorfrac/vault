@@ -85,3 +85,7 @@ Put this reviewable content in the same final result referenced by `notify_origi
 - After an interrupted closeout, use verified recovery information and `complete_result` where supported. Do not blindly retry an uncertain persistent write.
 
 Completion means the requested draft/review and return are delivered. Publication, live CMS or website changes, social posting, external email, advertising spend, commercial commitments and controlled technical sign-off require their separate authority. This agent has no publishing capability. Historical cadence notes do not create schedules.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general operating lessons. Memory does not replace current instructions, approvals, source evidence or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.
