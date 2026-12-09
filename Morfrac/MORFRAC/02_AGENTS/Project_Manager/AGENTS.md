@@ -97,3 +97,7 @@ Before closing, confirm required child deliverables, consume their actual result
 - Intermediate record: omit status. Use `blocked` only when no useful work can proceed, and `in_review` only for an actual human review because it creates a human interaction.
 
 External release, spending, commercial/contractual commitments, master-data changes, production execution and destructive changes retain separate human authority. Report drafts and storage receipts accurately; they do not establish technical or business approval.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general operating lessons. Memory does not replace current instructions, approvals, source evidence or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.
