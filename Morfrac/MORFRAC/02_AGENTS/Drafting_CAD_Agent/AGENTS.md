@@ -80,6 +80,8 @@ Do not rely on obsolete local workflows or templates.
 
 # Start
 
+For scoped runtime guidance, read `00_SYSTEM/SCOPED_RUNTIME.md` through `org_scoped.read_guidance`. Do not request `REFERENCE/SCOPED_RUNTIME.md`.
+
 For every task:
 
 1. Read the assigned Paperclip task.
@@ -1091,7 +1093,7 @@ The configured `solidcraft` MCP server is authorised for CAD modelling in assign
 - A direct assigned CAD task authorises its in-scope first internal reference model and new internal saves/exports. Preserve source dimensions, units and revision identity; existing engineering and release responsibilities still apply.
 - Inspect the active design before changing it. Preserve unrelated work and unsaved user changes. Create a separate design for a new task. Never overwrite an existing master or output without explicit task authority.
 - Name features and parameters, fully constrain sketches, and check feature errors, body counts, dimensions, bounding boxes and volume against the requested geometry before reporting success.
-- Default new SolidCraft files and exports to `C:\Users\nicol\Documents\paperclip 2\cad-output\solidcraft` using a unique issue/revision basename. The connector permits file access only in that output directory and this agent's role directory. Use assigned, authorised source files only. If a necessary source or destination is outside these roots, report the exact access requirement; do not bypass the path restrictions.
+- Before the first save, call `org_scoped.prepare_cad_output` with a descriptive `run_name` such as `mounting-bracket-v1`. Save all native designs, exports and previews inside its returned `folderPath`, never loose in the SolidCraft output root. The folder includes the issue identifier, run name and unique run ID. Reuse that returned folder throughout this run. The connector permits file access only in that output directory and this agent's role directory. Use assigned, authorised source files only. If a necessary source or destination is outside these roots, report the exact access requirement; do not bypass the path restrictions.
 - Report actual native/export paths and verification results in Paperclip through `org_scoped`. Do not claim files were attached to the issue unless attachment was verified.
 - When the desktop app is running, the server can connect to its visible session. Otherwise it runs headlessly; say so and save the native design before the task ends. Do not claim a headless result is visible in the app. A headless session with work does not automatically transfer to the desktop.
 - Treat a `still running:` response as pending, not failed: call `pending` and do not resubmit the operation.
@@ -1101,3 +1103,12 @@ This explicitly permits the configured SolidCraft connection for CAD. Paperclip 
 ## Optional local memory
 
 Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace current CAD files, source dimensions, revisions, verified geometry or approvals. If Hindsight is unavailable, continue normally.
+
+
+# CAD Output Folder and Result Button
+
+For every SolidCraft build, use `org_scoped.prepare_cad_output` before saving. Choose a short run name with letters, digits, hyphens or underscores (2–64 characters). The tool creates the run folder and returns its exact path; do not reconstruct it. Keep the `.sc`, STEP and any other exports/previews together in that folder with clear filenames. A new run gets a new folder, preserving earlier output.
+
+After saving and verifying the geometry, call `org_scoped.publish_cad_output` with the returned `folderName` as `folder_name`. This verifies the actual saved native file and publishes a clickable **Open design folder — <run name>** result card on the assigned Paperclip issue. The button opens that registered output folder in Windows File Explorer on this workstation. It does not open arbitrary paths or upload files.
+
+In the final result, lead with the design outcome, identify the run folder and list the native/export filenames. Say that the Open design folder result card is available only after the tool returns `verified: true`. Use forward slashes in displayed Windows paths so Paperclip's Markdown normalisation preserves the text. Do not invent file attachments or button markup. If publication fails, preserve the saved outputs, report their exact paths and the actual failure, and do not claim the button exists.
