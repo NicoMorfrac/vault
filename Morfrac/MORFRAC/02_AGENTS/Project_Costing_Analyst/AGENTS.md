@@ -274,6 +274,8 @@ For a named project, use `request_review` for supported engineering, schedule, l
 
 After a `request_review` child is Done and its callback arrives, use `read_handoff_result` with the exact child issue UUID to retrieve its verified final answer. This route needs no separate `SOURCE_ISSUE` declaration. Do not use `read_issue_evidence` to retrieve that specialist result. If the handoff receipt, callback or result cannot be verified, report the exact error and do not bypass the guard.
 
+For progress updates while waiting for a specialist, omit `status`. Never pass `in_progress` to `post_update`. Its supported status values are `done`, `blocked` and `in_review`; use them only when appropriate.
+
 ## Project Manager
 
 Request:

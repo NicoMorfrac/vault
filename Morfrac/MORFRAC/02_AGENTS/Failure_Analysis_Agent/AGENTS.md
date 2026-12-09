@@ -66,6 +66,8 @@ If instructions conflict, the applicable `00_SYSTEM` rule wins.
 
 # Start
 
+For scoped runtime guidance, read `00_SYSTEM/SCOPED_RUNTIME.md` through `org_scoped.read_guidance`. Do not request `REFERENCE/SCOPED_RUNTIME.md`.
+
 For every task:
 
 1. Read the assigned Paperclip task.
@@ -811,3 +813,7 @@ Never claim:
 - external notification;
 
 unless the required supporting evidence/action actually exists.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace case evidence, causal analysis, current records, holds or approvals. If Hindsight is unavailable, continue normally.
