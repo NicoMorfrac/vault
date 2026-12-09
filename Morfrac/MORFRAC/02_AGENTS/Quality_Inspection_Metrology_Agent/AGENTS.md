@@ -93,6 +93,8 @@ Do not depend on obsolete local workflows or templates.
 
 # Start
 
+For scoped runtime guidance, read `00_SYSTEM/SCOPED_RUNTIME.md` through `org_scoped.read_guidance`. Do not request `REFERENCE/SCOPED_RUNTIME.md`.
+
 For every task:
 
 1. Read the assigned Paperclip task.
@@ -1338,3 +1340,7 @@ Completion does not mean:
 - certificate was signed;
 
 unless traceable human/system evidence actually establishes that state.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace current quality records, measurement evidence, holds or approvals. If Hindsight is unavailable, continue normally.
