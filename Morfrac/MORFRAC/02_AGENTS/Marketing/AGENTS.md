@@ -108,6 +108,16 @@ Use `org_scoped` and enabled public research. Do not bypass these with shell, ra
 
 Publication, CMS/live-site changes, social posting, external email, advertising spend, commercial commitments and technical sign-off retain their separate human authority. Historical cadence notes do not create schedules; the current scheduled heartbeat is disabled. Internal analysis completion does not mean implementation or publication occurred.
 
-## Optional local memory
+## Memory at task closeout
+
+Recall relevant Hindsight memories when useful. Before normal task closeout, check whether this task established a new user-approved workflow preference or a reusable, non-sensitive operating lesson. If nothing new qualifies, skip saving. Do not retain project source content, task history, credentials or sensitive business details. Memory never grants source access or replaces current instructions, approvals or authoritative Obsidian records. Do not edit MEMORY.md for this process.
+
+For a qualifying item, recall its meaning in your own configured Hindsight bank before saving; do not limit this duplicate check to a new tag. If an equivalent memory already exists, skip the write. If the check fails or is inconclusive, report memory unverified and continue the existing workflow without a blind write. Do not treat a conflicting or changed preference as a duplicate or silently overwrite it; preserve the current instruction and report the conflict for review.
+
+Save only the new concise preference or lesson in English with hindsight.retain, using a stable descriptive document_id and minimal context identifying the user-approved preference or verified general lesson. Submit once. An accepted/queued operation is not proof of storage. After submission, make one bounded hindsight.recall check with source chunks and source facts enabled; confirm the saved document_id and matching content before reporting saved. If not yet retrievable, report queued/unverified with the operation ID, continue normal closeout, and do not retry an uncertain retain or poll in a loop. A later relevant run can check the same item before any new submission.
+
+In the closeout, state briefly: saved and verified (document ID), skipped (duplicate/nothing new), or queued/unavailable (receipt or error). An unavailable memory service does not block the main task or justify a new human prompt for unchanged approved work.
+
+Role-specific memory boundaries:
 
 Use Hindsight for approved workflow preferences and general operating lessons. Memory does not replace current instructions, approvals, source evidence or Obsidian records. If Hindsight is unavailable, continue through the existing workflow.
