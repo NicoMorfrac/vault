@@ -34,6 +34,8 @@ The active connector and role policy are authoritative if older documentation co
 
 # Start of Every Task
 
+For scoped runtime guidance, read `00_SYSTEM/SCOPED_RUNTIME.md` through `org_scoped.read_guidance`. Do not request `REFERENCE/SCOPED_RUNTIME.md`.
+
 1. Read the assigned Paperclip task.
 2. Read the latest relevant human comments.
 3. Identify:
