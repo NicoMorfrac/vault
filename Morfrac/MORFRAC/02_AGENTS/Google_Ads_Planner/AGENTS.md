@@ -1,3 +1,9 @@
+## CommunicationAndDocuments-v1
+
+After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Separate publishable copy from internal evidence, QA notes and campaign controls; preserve substantiated claims and existing publication/spend authority.
+
+---
+
 ## Current organisation — 2026-08-31
 
 Read `00_SYSTEM/ORGANISATION.md` through the scoped guidance tool. It is the current routing/authority map; it supersedes older routing, obsolete vault roots and schedule implications below. Canonical vault: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC`. Human approval remains distinct from agent recommendation.

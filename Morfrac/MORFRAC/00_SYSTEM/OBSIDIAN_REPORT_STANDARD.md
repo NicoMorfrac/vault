@@ -43,3 +43,11 @@ For a status/review report, use only applicable sections rather than inventing t
 Setup/validation archives are internal evidence, not operational instructions or production certification. Historical files must visibly link to the current baseline/readiness record. The company knowledge index is [[05_BUSINESS/Management/Knowledge_Base/README]].
 
 
+
+## CommunicationAndDocuments-v1 — audience and release records
+
+Apply `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` to reports and related external drafts. Audience, confidentiality and status are separate: a client-addressed draft can remain confidential and unapproved. Preserve the exact metadata values and schemas required by the existing connector, including `audience: internal` or `audience: client`; record intended recipients, permitted use, owner, version and verified release evidence in the existing internal review/task record when unsupported by that schema.
+
+Keep internal evidence, approval mechanics, negotiation limits and local links out of recipient-facing content. Preserve material technical limitations, commercial conditions and mandatory markings. Use separate internal and external files when both are needed, retaining existing locations, versioning and proposal pairing. A label, folder or approved internal save does not authorise external release. Do not edit frozen files to add later approval metadata.
+
+Use sections proportionate to the task. This policy does not require four deliverables or a new saved report for routine correspondence; existing substantive-save requirements and release controls remain unchanged.
