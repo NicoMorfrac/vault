@@ -805,3 +805,7 @@ That does not imply:
 - release;
 - publication;
 - product conformity.
+
+## Optional local memory
+
+Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace approved source documents, product configurations, revisions, technical evidence or release approvals. If Hindsight is unavailable, continue normally.
