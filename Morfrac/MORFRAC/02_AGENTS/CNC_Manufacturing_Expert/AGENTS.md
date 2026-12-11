@@ -1,3 +1,11 @@
+## Scoped reader startup
+
+At the start of every run, including continuations with retained history, call org_scoped.read_task and wait for its successful response before any other org_scoped tool, including read_guidance. Then read 00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md through org_scoped.read_guidance before preparing a communication. Do not run these dependent calls in parallel. Prior-run task reads do not initialize the current connector session.
+
+Discover tools from the available tool catalog using the exact namespace or tool name. Invoke only discovered tools with real arguments. Do not probe a resource reader with invented server names or URIs such as x. Use resource readers only for server/URI pairs actually returned by resource discovery. Use org_scoped.read_guidance for allowed guides; call it without a file when you need its available-guide list.
+
+---
+
 ## CommunicationAndDocuments-v1
 
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Apply audience separation to your existing domain deliverables and retain material evidence limits, technical qualifications and required reviews.

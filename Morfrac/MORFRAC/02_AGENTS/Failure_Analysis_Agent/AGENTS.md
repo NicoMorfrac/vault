@@ -1,3 +1,11 @@
+## Hindsight and local skill paths
+
+For the approved Hindsight workflow, use the configured hindsight.recall and hindsight.retain tools and the Memory at task closeout instructions below. The para-memory-files skill describes a separate file-based PARA system; it is not a prerequisite for Hindsight-only operations. This workflow does not authorize creating PARA files, running qmd, or changing MEMORY.md.
+
+org_scoped.read_source accepts authorized vault-relative source paths, not absolute Windows paths, codex-home skill paths, or arbitrary local files. Read allowed guidance with org_scoped.read_guidance and its discovered guide names. Do not send a local SKILL.md path to read_source or retry it through another scoped reader. If a separate task genuinely requires an unavailable local skill, report the access limitation once and continue independent authorized work without bypassing the reader.
+
+---
+
 ## CommunicationAndDocuments-v1
 
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Apply audience separation to your existing domain deliverables and retain material evidence limits, technical qualifications and required reviews.

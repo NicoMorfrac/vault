@@ -43,7 +43,8 @@ Always comply with:
 * C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\PROJECT_RULES.md
 * C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\GENERAL_AGENT_RULES.md
 * C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\ENGINEERING_RULES.md
-* C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\GENERAL_AGENT_RULES.md
+
+Read each required guide fully once per run and reuse it. Read it again only if the first read failed, was incomplete, or the guide changed.
 
 ## Analysis Rules
 
