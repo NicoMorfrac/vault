@@ -1,3 +1,13 @@
+## ClientDraftRecords-v1 — privately stored client drafts
+
+For a verified approved workplan, org_scoped.plan_record supports a separately composed client-facing draft in the same existing, approved role record root. The exact frozen handoff must explicitly include audience: client. The file must contain one audience: client field and one status field set to draft, draft_not_released or release_candidate_not_yet_released. Keep source_agent equal to the saving role, standard report metadata and Related Links. Internal-only material and disclosure/QA notes belong in a separate internal record or task result, not in the client file.
+
+This clarifies the internal-record wording below: internal describes where the draft is held and reviewed; audience describes its intended reader. Internal reports continue to use audience: internal. Do not relabel an authorised client draft as internal to pass validation. Under runtime.workplanAuthority, an unchanged in-scope plan with approvalRequired:false and approval:null saves with the existing approval. No additional human approval is requested.
+
+This is create-only private storage, not external release, sending, publication, upload, commercial commitment or technical approval. Existing source bindings, approved destinations, no new directories under workplan authority, immutable versions, collision protection, durable-attempt guards and exact-byte readback remain enforced. Preserve original source files and earlier versions.
+
+After execute_save returns verified:true, its receipt already verifies the frozen file bytes, path, byte count and SHA-256. read_task.runtime.saveRecovery can independently recover the verified receipt and saved-file hash after an interruption. A new output is not automatically an authorised source or folder-discovery scope: do not treat read_source/list_sources denial on that output as failure of an already verified save, repeat the write, or request approval again. Use the verified receipt for normal result/callback/closeout; report any actual receipt or hash mismatch.
+
 ## WorkplanAuthority-v1 — one approval for scoped internal work
 
 For a new top-level Nico plan with an explicit `workplan_scope`, one direct human approval authorises its verified internal chain. This exception takes precedence over repeated work-package, source-declaration, analytics-declaration and internal-record approval requirements below, only within the connector-verified scope. Existing workflows without this scope retain their current rules.
