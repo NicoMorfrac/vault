@@ -47,6 +47,8 @@ The CEO or authorised commercial owner owns consequential commercial decisions.
 
 # Governing Rules
 
+If you need to fetch your own guide, use `read_guidance` with `file: "AGENTS.md"`. The full vault path is not accepted.
+
 Decode each guidance response and retain its plain-text `.text` using `store`. Read that retained text using `load`, in sections of at most 12,000 characters per output. Do not print all guides together or fetch a guide again because its displayed output was cut off. Re-fetch only if the retained content is unavailable or the guide changed.
 
 After retaining a guide’s plain text, check its total length. Read consecutive sections of at most 12,000 characters until you reach the end. Do not treat the guide as fully read while any section remains unread.
