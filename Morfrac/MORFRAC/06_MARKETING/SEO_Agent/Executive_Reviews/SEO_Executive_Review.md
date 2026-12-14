@@ -1,7 +1,7 @@
 ---
 type: seo_executive_review
 source_agent: SEO_Agent
-created: 2026-12-07
+created: 2026-12-14
 related_findings: []
 related_concepts:
   - HIGH_COMMERCIAL_LOW_AUTHORITY
@@ -18,7 +18,7 @@ related_reports: []
 
     ## Generated
 
-    2026-12-07
+    2026-12-14
 
     ---
 
@@ -37,25 +37,25 @@ related_reports: []
     | Metric | Value |
     |---|---:|
     | Total pages crawled | 500 |
-    | Indexable pages | 472 |
+    | Indexable pages | 471 |
     | High-priority commercial pages | 382 |
     | Pages with crawl issues | 0 |
-    | Average word count | 455 |
-    | Search Console impressions captured | 154 |
-    | Search Console clicks captured | 34 |
+    | Average word count | 457 |
+    | Search Console impressions captured | 288 |
+    | Search Console clicks captured | 31 |
     | Semantic clusters | 12 |
     | Semantic pages mapped | 248 |
-    | Cannibalization / overlap pairs | 219 |
+    | Cannibalization / overlap pairs | 224 |
     | Orphan topics | 0 |
-    | Content gaps | 9 |
-    | Authority gaps | 9 |
-    | Missing pillar-page gaps | 4 |
+    | Content gaps | 8 |
+    | Authority gaps | 8 |
+    | Missing pillar-page gaps | 5 |
     | Topics scored | 12 |
-    | Average topic authority score | 14.07 |
-    | High commercial / low authority topics | 10 |
+    | Average topic authority score | 14.23 |
+    | High commercial / low authority topics | 9 |
     | At-risk topics | 12 |
     | Core topic strengths | 0 |
-    | Contextual link recommendations | 759 |
+    | Contextual link recommendations | 752 |
     | Implementation-ready links | 100 |
 
     ---
@@ -79,15 +79,14 @@ related_reports: []
     | dominant_label | topic_authority_score | authority_tier | strategic_status | page_count | product_pages | landing_pages | authority_content_pages | total_impressions | gap_type |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | shackle | 47.6 | MODERATE | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 1 | 0 | 0 |  |
-| morfblock | 17.4 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 8 | 6 | 0 | 0 | 0 | Missing category support |
-| morfring | 17.35 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 13 | 12 | 1 | 0 | 0 | Missing technical authority content |
-| padeye | 14.0 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 9 | 8 | 1 | 0 | 0 | Missing category support |
-| dogbone | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 1 | 0 | 0 | Missing technical authority content |
-| powerfurl | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 22 | 21 | 1 | 0 | 0 | Missing technical authority content |
-| powerfurl | 6.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 40 | 1 | 0 | 0 | 0 | Missing category support |
-| powerfurl | 3.53 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 9 | 9 | 0 | 0 | 0 | Missing category support |
+| morfblock | 19.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 14 | 12 | 0 | 0 | 0 | Missing technical authority content |
+| morfring | 16.95 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 15 | 1 | 0 | 0 | Missing technical authority content |
+| morfblock | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 1 | 0 | 0 | Missing technical authority content |
+| dogbone | 3.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 24 | 24 | 0 | 0 | 0 | Missing technical authority content |
+| powerfurl | 2.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 35 | 0 | 0 | 0 | 0 | Missing technical authority content |
 | morfblock | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 20 | 20 | 0 | 0 | 0 | Missing technical authority content |
-| dogbone | 0.0 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 6 | 6 | 0 | 0 | 0 | Missing category support |
+| powerfurl | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 15 | 15 | 0 | 0 | 0 | Missing technical authority content |
+| powerfurl | 1.23 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 16 | 0 | 0 | 0 | Missing technical authority content |
 
     ---
 
@@ -97,17 +96,17 @@ related_reports: []
 
     | dominant_label | topic_authority_score | authority_tier | strategic_status | page_count | product_pages | category_pages | landing_pages | authority_content_pages | cluster_health | gap_type |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| dogbone | 0.0 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 6 | 6 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing category support |
+| powerfurl | 1.23 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 16 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing technical authority content |
 | morfblock | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 20 | 20 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing technical authority content |
-| powerfurl | 3.53 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 9 | 9 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing category support |
-| powerfurl | 6.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 40 | 1 | 38 | 0 | 0 | FRAGMENTED_TOPIC | Missing category support |
-| dogbone | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 0 | 1 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
-| powerfurl | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 22 | 21 | 0 | 1 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
-| custom_engineering | 13.44 | VERY_WEAK | TOPIC_AT_RISK | 19 | 0 | 0 | 0 | 3 | OK | Authority content lacks commercial target |
-| padeye | 14.0 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 9 | 8 | 0 | 1 | 0 | OK | Missing category support |
-| morfring | 17.35 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 13 | 12 | 0 | 1 | 0 | OK | Missing technical authority content |
-| morfblock | 17.4 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 8 | 6 | 2 | 0 | 0 | OK | Missing category support |
-| morfblock | 26.45 | WEAK | TOPIC_AT_RISK | 66 | 44 | 0 | 1 | 16 | FRAGMENTED_TOPIC | Missing category support |
+| powerfurl | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 15 | 15 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing technical authority content |
+| powerfurl | 2.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 35 | 0 | 35 | 0 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
+| dogbone | 3.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 24 | 24 | 0 | 0 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
+| other | 3.75 | VERY_WEAK | TOPIC_AT_RISK | 3 | 0 | 3 | 0 | 0 | OK | Missing category support |
+| morfblock | 10.45 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 0 | 1 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
+| morfring | 16.95 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 15 | 0 | 1 | 0 | OK | Missing technical authority content |
+| morfblock | 19.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 14 | 12 | 2 | 0 | 0 | OK | Missing technical authority content |
+| custom_engineering | 30.99 | WEAK | STABLE | 17 | 0 | 0 | 0 | 2 | OK |  |
+| other | 31.0 | WEAK | TOPIC_AT_RISK | 52 | 25 | 0 | 3 | 17 | FRAGMENTED_TOPIC | Missing category support |
 | shackle | 47.6 | MODERATE | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 2 | 1 | 0 | OK |  |
 
     ## Core Topic Strengths
@@ -120,15 +119,14 @@ related_reports: []
 
     | dominant_label | gap_type | gap_score | page_count | product_pages | category_pages | landing_pages | authority_content_pages | total_impressions | recommended_action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| powerfurl | Missing technical authority content | 155.0 | 16 | 16 | 0 | 0 | 0 | 0 | Create technical guide content supporting the powerfurl product family. |
+| powerfurl | Missing technical authority content | 155.0 | 15 | 15 | 0 | 0 | 0 | 0 | Create technical guide content supporting the powerfurl product family. |
 | morfblock | Missing technical authority content | 155.0 | 20 | 20 | 0 | 0 | 0 | 0 | Create technical guide content supporting the morfblock product family. |
-| powerfurl | Missing technical authority content | 115.0 | 22 | 21 | 0 | 1 | 0 | 0 | Create technical guide content supporting the powerfurl product family. |
-| dogbone | Missing technical authority content | 115.0 | 25 | 24 | 0 | 1 | 0 | 0 | Create technical guide content supporting the dogbone product family. |
-| morfring | Missing technical authority content | 91.0 | 13 | 12 | 0 | 1 | 0 | 0 | Create technical guide content supporting the morfring product family. |
-| morfblock | Missing category support | 80.0 | 66 | 44 | 0 | 1 | 16 | 0 | Create or improve category structure for morfblock pages. |
-| powerfurl | Missing category support | 77.0 | 9 | 9 | 0 | 0 | 0 | 0 | Create or improve category structure for powerfurl pages. |
-| dogbone | Missing category support | 68.0 | 6 | 6 | 0 | 0 | 0 | 0 | Create or improve category structure for dogbone pages. |
-| custom_engineering | Authority content lacks commercial target | 53.67 | 19 | 0 | 0 | 0 | 3 | 154 | Link existing authority content toward relevant custom_engineering product/category pages. |
-| padeye | Missing category support | 44.0 | 9 | 8 | 0 | 1 | 0 | 0 | Create or improve category structure for padeye pages. |
+| dogbone | Missing technical authority content | 145.0 | 24 | 24 | 0 | 0 | 0 | 0 | Create technical guide content supporting the dogbone product family. |
+| morfblock | Missing technical authority content | 115.0 | 25 | 24 | 0 | 1 | 0 | 0 | Create technical guide content supporting the morfblock product family. |
+| morfblock | Missing technical authority content | 101.0 | 14 | 12 | 2 | 0 | 0 | 0 | Create technical guide content supporting the morfblock product family. |
+| morfring | Missing technical authority content | 95.0 | 16 | 15 | 0 | 1 | 0 | 0 | Create technical guide content supporting the morfring product family. |
+| other | Missing category support | 80.0 | 52 | 25 | 0 | 3 | 17 | 0 | Create or improve category structure for other pages. |
 
     ---
 
@@ -141,21 +139,21 @@ related_reports: []
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-one-12 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-six-13 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-ten-14 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-one-12 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-three-15 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-four-11 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-eight-10 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-three-15 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-twelve-16 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-twelve-16 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-three-15 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-ten-14 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-six-13 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-one-12 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-ten-14 | category | powerfurl | 1.0 | possible_cannibalization |
 | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-six-13 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-one-12 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-three-15 | category | powerfurl | 1.0 | possible_cannibalization |
-| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-one-12 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-twelve-16 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-eight-10 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-four-11 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-three-15 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-twelve-16 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-one-12 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-four-11 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-six-13 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-four-11 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-eight-10 | category | powerfurl | 1.0 | possible_cannibalization |
+| https://www.morfrac.com/shop/category/powerfurl-continuous-line-powerfurl-eight-10 | category | powerfurl | https://www.morfrac.com/es/shop/category/powerfurl-almacenadores-sin-fin-powerfurl-six-13 | category | powerfurl | 1.0 | possible_cannibalization |
 
     ---
 
@@ -192,20 +190,20 @@ related_reports: []
 
     # Source Files
 
-    - Crawl: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-07_site_crawl.csv`
-    - Search Console Merge: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-07_search_console_merge.csv`
-    - Semantic Clusters: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-07_semantic_clusters.csv`
-    - Semantic Pages: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-07_semantic_cluster_pages.csv`
-    - Cannibalization: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-07_semantic_cannibalization.csv`
-    - Orphan Topics: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-07_semantic_orphan_topics.csv`
-    - Content Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-07_content_gap_analysis.csv`
-    - Authority Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-07_authority_gap_analysis.csv`
-    - Pillar Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-07_missing_pillar_pages.csv`
-    - Topic Authority Map: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-07_topic_authority_map.csv`
-    - High Commercial / Low Authority: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-07_high_commercial_low_authority.csv`
-    - Topic Risks: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-07_topic_risk_topics.csv`
-    - Core Strengths: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-07_core_topic_strengths.csv`
-    - Contextual Links: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Contextual_Links\2026-12-07_contextual_link_recommendations_filtered.csv`
+    - Crawl: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-14_site_crawl.csv`
+    - Search Console Merge: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-14_search_console_merge.csv`
+    - Semantic Clusters: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-14_semantic_clusters.csv`
+    - Semantic Pages: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-14_semantic_cluster_pages.csv`
+    - Cannibalization: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-14_semantic_cannibalization.csv`
+    - Orphan Topics: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-14_semantic_orphan_topics.csv`
+    - Content Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-14_content_gap_analysis.csv`
+    - Authority Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-14_authority_gap_analysis.csv`
+    - Pillar Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-14_missing_pillar_pages.csv`
+    - Topic Authority Map: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-14_topic_authority_map.csv`
+    - High Commercial / Low Authority: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-14_high_commercial_low_authority.csv`
+    - Topic Risks: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-14_topic_risk_topics.csv`
+    - Core Strengths: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-14_core_topic_strengths.csv`
+    - Contextual Links: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Contextual_Links\2026-12-14_contextual_link_recommendations_filtered.csv`
     - Implementation Plan: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Implementation_Plans\2026-05-16_seo_link_implementation_plan.csv`
 
     ---

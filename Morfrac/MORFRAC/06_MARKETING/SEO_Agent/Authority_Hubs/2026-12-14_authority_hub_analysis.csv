@@ -1,0 +1,4 @@
+authority_cluster,supporting_urls,total_impressions,total_clicks,avg_opportunity_score,page_types,intents,example_queries,example_pages,hub_strength
+dogbone,1,134.0,1.0,135.0,landing,commercial,dogbone,https://www.morfrac.com/es/dogbone,STRONG
+morfring,5,67.0,0.0,41.25,blog | product,product_code | unknown,70xl | adjustable carbon fiber bowsprits | aluminium vs stainless steel vs titanium | aluminium vs titanium | aluminum vs titanium vs stainless steel | bowsprit manufacturer carbon | bowthruster,https://www.morfrac.com/blog/engineering-10/bowsprit-20 | https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39 | https://www.morfrac.com/blog/manufacturing-9/bowthruster-9 | https://www.morfrac.com/es/blog/manufacturing-9/helice-de-proa-9 | https://www.morfrac.com/shop/morfring-70xl-ptfe-friction-ring-12484,MEDIUM
+morfblock,1,10.0,0.0,45.0,other,unknown,comprar mor-flock,https://www.morfrac.com/es/morfblock,WEAK

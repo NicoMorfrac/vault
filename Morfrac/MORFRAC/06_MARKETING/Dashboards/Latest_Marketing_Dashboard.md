@@ -1,17 +1,17 @@
 ---
 report_type: marketing_dashboard
 source_agent: Marketing
-date: 2026-12-07
-html_dashboard: 2026-12-07_Marketing_Dashboard.html
+date: 2026-12-14
+html_dashboard: 2026-12-14_Marketing_Dashboard.html
 strategic_source: 2026-05-10_OpenAI_Executive_Intelligence.md
 traffic_quality_source: 2026-05-10_Traffic_Quality_Data.csv
 ---
 
 # MORFRAC Marketing Intelligence Dashboard
 
-Generated: 2026-12-07
+Generated: 2026-12-14
 
-HTML version: [[2026-12-07_Marketing_Dashboard.html]]
+HTML version: [[2026-12-14_Marketing_Dashboard.html]]
 
 ## Executive Intelligence
 
@@ -19,8 +19,8 @@ HTML version: [[2026-12-07_Marketing_Dashboard.html]]
 | --- | ---: | --- | --- |
 | Commercial Traffic Quality | 32.1% | High relevance traffic | WEAK |
 | Low-Confidence Traffic | 49.7% | Low-tier traffic | WEAK |
-| Organic CTR | -0.20% | -0.2% change | STABLE |
-| Average Position | 2.76 | Change: 2.76 | WARNING |
+| Organic CTR | -12.20% | -12.2% change | WARNING |
+| Average Position | 3.98 | Change: 3.98 | WARNING |
 
 ## Performance Charts
 
@@ -207,6 +207,7 @@ Low priority
 | 2026-10-16 |               -19.4 |                  1.7 |           75.9 |                 1.1 |         74   |             -0.12 |        0 |               5 |           3 |                   75.9 |                 74   |                 -0.12 |             75.9 |          74   |          -0.12 |           1.7 |
 | 2026-12-03 |                45.1 |                208.4 |           72.1 |                14.8 |         49.9 |              1.33 |        0 |               8 |           4 |                   72.1 |                 49.9 |                  1.33 |             72.1 |          49.9 |           1.33 |         208.4 |
 | 2026-12-07 |                48.1 |                 86.5 |           16.7 |                16.9 |         -0.2 |              2.76 |        0 |               6 |           4 |                   16.7 |                 -0.2 |                  2.76 |             16.7 |          -0.2 |           2.76 |          86.5 |
+| 2026-12-14 |               -23.6 |                -11.3 |           -6.7 |                 6.4 |        -12.2 |              3.98 |        1 |               3 |           3 |                   -6.7 |                -12.2 |                  3.98 |             -6.7 |         -12.2 |           3.98 |         -11.3 |
 
 ## Sources
 
