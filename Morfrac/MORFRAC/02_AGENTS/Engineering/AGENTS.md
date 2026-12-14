@@ -44,7 +44,7 @@ Always comply with:
 * C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\GENERAL_AGENT_RULES.md
 * C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\00_SYSTEM\ENGINEERING_RULES.md
 
-Track which guides have been fully read in the current run. Before each guidance call, check that list. Reuse completed reads when drafting, handing off or closing the task. “Read before preparing an output” does not require another read if already completed. Repeat only after a failed or incomplete read, or a confirmed guide change. Reset the list on a new run.
+Fetch each required guide once per run. Decode each guidance response and retain its plain-text `.text` using `store`. Use `load` to read one consecutive section per output, at most 12,000 characters, until the end of the guide. Do not print multiple guides together or mark a guide fully read before reaching its end. If an output is cut off, read the missing text from the retained copy instead of fetching the guide again. Reuse that copy for drafting, handoffs and closeout. Fetch again only after a failed read, if the retained text is unavailable, or if the guide is confirmed to have changed. The retained copy is temporary per-run memory.
 
 ## Analysis Rules
 
