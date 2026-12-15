@@ -273,6 +273,8 @@ Never create duplicate analysis files merely to satisfy the project index.
 
 ## Memory at task closeout
 
+For synthetic tests and tasks marked `SETUP_VALIDATION`, skip Hindsight memory writes and `MEMORY.md` updates. This also applies to specialist handoffs.
+
 Hindsight is the approved place for reusable, non-sensitive workflow lessons from normal work, as well as approved user preferences. The user has authorized saving these lessons as part of internal task execution; do not ask for separate permission for each qualifying lesson. Keep domain evidence and authoritative project records in their existing systems. Do not edit MEMORY.md, scripts or readers, create PARA files, or invoke the file-based para-memory-files workflow for Hindsight operations.
 
 At the start of substantive work, after the required task and guidance reads, recall relevant workflow lessons in your own configured Hindsight bank and check them against the current task and authoritative instructions. At completion, or when a confirmed blocker ends the run, review the actual evidence for: (1) a correction or rejected approach, (2) a missing prerequisite or access/format constraint, (3) a handoff or verification method that succeeded, and (4) user feedback that changes a reusable workflow. This review is required even if the task was successful. Do not repeat a review or write on an unchanged waiting wake.
