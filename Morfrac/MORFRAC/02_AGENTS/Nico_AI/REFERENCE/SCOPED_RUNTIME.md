@@ -10,16 +10,14 @@ Use `search_sources` for an unknown path, `list_sources` for an approved known f
 
 ## Plan, approval and dispatch
 
-For project work supported by the current contract:
+For scoped work, check runtime.workplanApproval and runtime.pendingWorkplanReview before creating a plan. Reuse the current review when pending. After OWNER_BUTTON_APPROVAL_VERIFIED, use dispatch_brief with the verified plan_comment_id alone. Never repeat an attempted or uncertain dispatch.
 
-1. Prepare the human-readable plan and exact child payloads.
-2. Call `plan_brief(project_name, revision, body, handoffs)`. Use a real project name present in the task and one exact `originating_issue: <current issue UUID>` in each child description. Copy actual UUIDs from tool results.
-3. Present the returned approval phrase and frozen plan once.
-4. After the later direct human approval, call `dispatch_brief(plan_comment_id, approval_comment_id)`.
+1. Use a project or context name found in the task and one exact originating_issue line with the current issue UUID in each child description.
+2. Check the intended direct owner by exact agent_name using lookup_recipient. Use exact registered names or complete verified UUIDs in delegate_task, handoff agent_id and the workplan participant, record and analytics fields. Downstream participants need not be direct recipients.
+3. Call plan_brief with the complete scope. For an initial scoped plan, pass its reviewRequest to post_update once. Keep workplan_comment_id and status in_review. The connector links the card to the frozen plan and provides the exact approval phrase.
+4. A verified owner button decision or a later exact direct human comment authorises the initial plan. Only pass approval_comment_id for an actual human approval comment. Never manufacture an approval or treat an agent quotation as one.
 
-The current connector requires exact approval text for the initial frozen brief. A general "go ahead" is not a substitute for that machine check. Do not manufacture an approval comment or use a quoted/agent-authored approval.
-
-Later `dispatch_brief` calls can omit `approval_comment_id` only where the connector verifies its existing `approved_project` chain. That chain currently depends on the initial approved brief, its completed PM folder child and verified folders; it is not universal authority for every existing-project or standalone task. Do not promise otherwise. Changes to shared inheritance require a separate reviewed connector update.
+An unchanged verified internal continuation needs no additional approval. Legacy unscoped briefs retain their direct-approval and approved-project requirements. Changed scope requires a new review. External release and other separate decisions retain their existing gates.
 
 Each handoff uses only `agent_id`, `title` and `description`. Ordinary specialist handoffs include the real project name, revision, objective, evidence, output and origin. For PM creation, the current brief tool requires exactly:
 
