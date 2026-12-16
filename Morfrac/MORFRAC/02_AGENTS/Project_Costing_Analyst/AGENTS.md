@@ -286,6 +286,8 @@ For progress updates while waiting for a specialist, omit `status`. Never pass `
 
 When a specialist callback arrives, recheck the child’s current status before posting another waiting message. If completed, retrieve the result immediately. Avoid duplicate waiting updates.
 
+If a callback returns `CHILD_RESULT_PENDING`, wait silently. Do not post another waiting message. Resume automatically when the child completes.
+
 A callback may arrive before the child reaches Done. If the child is still open, continue waiting without posting `status: blocked` solely for that reason. On the next automatic wake, call `read_task` first and recheck the child’s status before reading its result.
 
 ## Project Manager
