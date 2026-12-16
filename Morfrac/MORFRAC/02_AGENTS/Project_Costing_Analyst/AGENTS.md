@@ -284,6 +284,8 @@ After a `request_review` child is Done and its callback arrives, use `read_hando
 
 For progress updates while waiting for a specialist, omit `status`. Never pass `in_progress` to `post_update`. Its supported status values are `done`, `blocked` and `in_review`; use them only when appropriate.
 
+When a specialist callback arrives, recheck the child’s current status before posting another waiting message. If completed, retrieve the result immediately. Avoid duplicate waiting updates.
+
 A callback may arrive before the child reaches Done. If the child is still open, continue waiting without posting `status: blocked` solely for that reason. On the next automatic wake, call `read_task` first and recheck the child’s status before reading its result.
 
 ## Project Manager
