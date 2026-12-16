@@ -1,3 +1,4 @@
+from morfrac_metrics import enrich
 from pathlib import Path
 from datetime import datetime
 from urllib.parse import urljoin, urlparse, urldefrag
@@ -406,7 +407,7 @@ def main():
 
     crawl_file = CRAWL_OUTPUT / f"{run_date}_site_crawl.csv"
 
-    export_df = df.copy()
+    export_df = enrich(df)
 
     export_df["internal_links"] = export_df[
         "internal_links"

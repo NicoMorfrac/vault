@@ -1,3 +1,4 @@
+from morfrac_metrics import periods
 from datetime import datetime
 from pathlib import Path
 import sys
@@ -129,10 +130,12 @@ def main():
     client = BetaAnalyticsDataClient(credentials=creds)
 
     # Date ranges
-    current_7d = ("7daysAgo", "today")
-    previous_7d = ("14daysAgo", "8daysAgo")
-    current_28d = ("28daysAgo", "today")
-    previous_28d = ("56daysAgo", "29daysAgo")
+    current_7d, previous_7d = periods(today, 7)
+    current_28d, previous_28d = periods(today, 28)
+    coverage = (
+        f"7 days {current_7d[0]} to {current_7d[1]} vs {previous_7d[0]} to {previous_7d[1]}\n\n"
+        f"28 days {current_28d[0]} to {current_28d[1]} vs {previous_28d[0]} to {previous_28d[1]}"
+    )
 
     metrics = ["sessions", "totalUsers", "engagedSessions", "engagementRate"]
     dimensions_date = ["date"]
@@ -145,32 +148,28 @@ def main():
     # Additional breakdowns
     source_rows = run_ga4_report(
         client,
-        "7daysAgo",
-        "today",
+        *current_7d,
         ["sessionSourceMedium"],
         ["sessions", "totalUsers", "engagedSessions"]
     )
 
     landing_rows = run_ga4_report(
         client,
-        "7daysAgo",
-        "today",
+        *current_7d,
         ["landingPage"],
         ["sessions", "totalUsers", "engagedSessions"]
     )
 
     device_rows = run_ga4_report(
         client,
-        "7daysAgo",
-        "today",
+        *current_7d,
         ["deviceCategory"],
         ["sessions", "totalUsers"]
     )
 
     country_rows = run_ga4_report(
         client,
-        "7daysAgo",
-        "today",
+        *current_7d,
         ["country"],
         ["sessions", "totalUsers"]
     )
@@ -210,6 +209,10 @@ def main():
 ## Property ID
 
 {PROPERTY_ID}
+
+## Completed periods
+
+{coverage}
 
 ## Current 7 Days
 
@@ -266,6 +269,10 @@ def main():
 
 Review MORFRAC website traffic performance using GA4 data and identify actionable changes.
 
+## Completed periods
+
+{coverage}
+
 ## Executive Summary
 
 - Current 7-day sessions: {int(current_7_sessions)}
@@ -280,7 +287,7 @@ Review MORFRAC website traffic performance using GA4 data and identify actionabl
 | Metric | Current 7d | Previous 7d | Change | Current 28d | Previous 28d | Change |
 |---|---:|---:|---:|---:|---:|---:|
 | Sessions | {int(current_7_sessions)} | {int(previous_7_sessions)} | {format_change(sessions_7_change)} | {int(current_28_sessions)} | {int(previous_28_sessions)} | {format_change(sessions_28_change)} |
-| Users | {int(current_7_users)} | {int(previous_7_users)} | {format_change(users_7_change)} | {int(current_28_users)} | {int(previous_28_users)} | {format_change(users_28_change)} |
+| Sum of daily users (includes repeat visitors) | {int(current_7_users)} | {int(previous_7_users)} | {format_change(users_7_change)} | {int(current_28_users)} | {int(previous_28_users)} | {format_change(users_28_change)} |
 
 ## Critical Issues
 

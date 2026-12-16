@@ -1,3 +1,4 @@
+from morfrac_metrics import enrich
 import re
 from pathlib import Path
 import sys
@@ -20,7 +21,7 @@ SOURCE_AGENT = "SEO_Agent"
 
 
 CRAWL_PATH = BASE_PATH / r"06_MARKETING\SEO_Agent\Crawls"
-SEARCH_CONSOLE_PATH = BASE_PATH / r"06_MARKETING\SEO\Query_Analysis"
+SEARCH_CONSOLE_PATH = BASE_PATH / r"06_MARKETING\Analytics\Raw_Data\SearchConsole"
 OUTPUT_PATH = BASE_PATH / r"06_MARKETING\SEO_Agent\Merged_Analysis"
 
 TODAY = datetime.today().strftime("%Y-%m-%d")
@@ -35,7 +36,7 @@ def latest_file(folder, pattern):
     if not files:
         return None
 
-    return max(files, key=lambda f: f.stat().st_mtime)
+    return max(files, key=lambda f: f.name)
 
 
 def clean_url(url):
@@ -58,47 +59,17 @@ def clean_url(url):
 def parse_search_console_md(md_file):
     text = md_file.read_text(encoding="utf-8", errors="ignore")
 
-    start_marker = "## Query Page Mapping"
-    start_index = text.find(start_marker)
-
-    if start_index == -1:
-        raise Exception("No '## Query Page Mapping' section found in Search Console report.")
-
-    section = text[start_index + len(start_marker):]
-
-    next_section = section.find("\n## ")
-
-    if next_section != -1:
-        section = section[:next_section]
-
-    pattern = re.compile(
-        r"\|\s*(?!-+)(.*?)\s*\|\s*(https?://[^\|]+)\s*\|\s*([0-9]+)\s*\|\s*([0-9]+)\s*\|\s*([0-9\.]+)%\s*\|\s*([0-9\.]+)\s*\|\s*(Branded|Non-branded)\s*\|"
-    )
-
+    # Use page-level data, never the truncated query-to-page sample.
+    section = text.partition("\n## Pages\n")[2].split("\n## ", 1)[0]
     rows = []
-
-    for match in pattern.findall(section):
-        query = match[0].strip()
-
-        if query.lower() == "query":
+    for line in section.splitlines():
+        if not line.startswith("| http"):
             continue
-
-        rows.append({
-            "query": query,
-            "page": match[1].strip(),
-            "clicks": float(match[2]),
-            "impressions": float(match[3]),
-            "ctr_percent": float(match[4]),
-            "position": float(match[5]),
-            "query_type": match[6].strip(),
-        })
-
-    df = pd.DataFrame(rows)
-
-    if df.empty:
-        raise Exception("No Search Console query-page rows parsed from markdown.")
-
-    return df
+        page, clicks, impressions, _, position = [cell.strip() for cell in line.strip("|").split("|")]
+        rows.append(dict(page=page, clicks=float(clicks), impressions=float(impressions), position=float(position)))
+    if not rows:
+        raise ValueError("No Search Console page rows found")
+    return pd.DataFrame(rows)
 
 
 def opportunity_type(row):
@@ -170,7 +141,7 @@ def main():
     if not crawl_file:
         raise FileNotFoundError("No *_site_crawl.csv crawl file found.")
 
-    crawl_df = pd.read_csv(crawl_file).fillna("")
+    crawl_df = enrich(pd.read_csv(crawl_file).fillna(""))
 
     print(f"Crawl file: {crawl_file}")
 
@@ -179,7 +150,7 @@ def main():
 
     print("\nLoading Search Console markdown data...")
 
-    sc_file = latest_file(SEARCH_CONSOLE_PATH, "*_SEO_Query_Analysis.md")
+    sc_file = latest_file(SEARCH_CONSOLE_PATH, crawl_file.name[:10] + "_SearchConsole_Raw_Data.md")
 
     if not sc_file:
         raise FileNotFoundError("No Search Console markdown report found.")
@@ -207,16 +178,12 @@ def main():
 
     print("\nAggregating Search Console data...")
 
-    sc_agg = (
-        sc_df
-        .groupby("url_clean", as_index=False)
-        .agg({
-            "clicks": "sum",
-            "impressions": "sum",
-            "ctr_percent": "mean",
-            "position": "mean",
-        })
-    )
+    sc_df["weighted"] = sc_df["position"] * sc_df["impressions"]
+    sc_agg = sc_df.groupby("url_clean", as_index=False)[["clicks", "impressions", "weighted"]].sum()
+    denominator = sc_agg["impressions"].replace(0, float("nan"))
+    sc_agg["position"] = sc_agg.pop("weighted") / denominator
+    sc_agg["ctr_percent"] = 100 * sc_agg["clicks"] / denominator
+    crawl_df = crawl_df.drop_duplicates("url_clean")
 
     # =========================================
     # MERGE
@@ -317,7 +284,7 @@ def main():
 
     # Notes
 
-    This report merges crawl quality, commercial priority, structural SEO issues, and Search Console page performance.
+    Only the exported top 100 pages are available. Opportunity totals cover a subset. This report merges crawl quality, commercial priority, structural SEO issues, and Search Console page performance.
 
     It reads the existing Search Console markdown report directly, so no Search Console CSV export is required.
     """

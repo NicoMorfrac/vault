@@ -1,3 +1,4 @@
+from morfrac_metrics import periods
 from pathlib import Path
 import sys
 from datetime import datetime, timedelta
@@ -163,11 +164,7 @@ def classify_query(query):
 def main():
     run_date = today()
 
-    current_start = date_days_ago(28)
-    current_end = today()
-
-    previous_start = date_days_ago(56)
-    previous_end = date_days_ago(29)
+    (current_start, current_end), (previous_start, previous_end) = periods(run_date, 28)
 
     RAW_OUTPUT_PATH.mkdir(parents=True, exist_ok=True)
     SEO_OUTPUT_PATH.mkdir(parents=True, exist_ok=True)
@@ -434,6 +431,10 @@ def main():
 Analyze Search Console performance and identify SEO opportunities for MORFRAC.
 
 ## Executive Summary
+
+Requested {current_start} to {current_end} vs {previous_start} to {previous_end}.
+These figures cover up to 250 returned queries per period. Search Console may lag.
+Device and page totals cover different sets of results.
 
 - Current 28-day clicks: {int(current_clicks)}
 - Previous 28-day clicks: {int(previous_clicks)}

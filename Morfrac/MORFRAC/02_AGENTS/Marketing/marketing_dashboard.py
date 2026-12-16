@@ -281,15 +281,29 @@ def main():
         "organic_click_change": "click_change",
         "organic_ctr_change": "ctr_change",
         "avg_position_change": "position_change",
-        "organic_clicks": "click_change",
-        "organic_ctr": "ctr_change",
-        "avg_position": "position_change",
-        "sessions_28": "sessions_28_change",
     }
 
     for target, source in column_aliases.items():
         if target not in df.columns and source in df.columns:
             df[target] = df[source]
+
+    # Load levels from the matching dated export. Never alias percentage changes to levels.
+    df = df.sort_values("date")
+    for idx, day in df["date"].items():
+        if not re.fullmatch(r"20\d\d-\d\d-\d\d", day):
+            raise ValueError("Invalid trend date")
+        query = read_text(BASE_PATH / "06_MARKETING/SEO/Query_Analysis" / f"{day}_SEO_Query_Analysis.md")
+        for key, label in [("organic_clicks", "Current 28-day clicks"), ("organic_ctr", "Current CTR"),
+                           ("avg_position", "Current average position")]:
+            match = re.search(rf"^- {label}: (\d+(?:\.\d+)?)%?$", query, re.M)
+            df.loc[idx, key] = float(match[1]) if match else float("nan")
+        raw = read_text(BASE_PATH / "06_MARKETING/Analytics/Raw_Data/GA4" / f"{day}_GA4_Raw_Data.md")
+        window = raw.partition("## Current 28 Days")[2].split("\n## ", 1)[0]
+        end = pd.Timestamp(day)
+        rows = [(d, int(n)) for d, n in re.findall(r"^\| (\d{8}) \| (\d+) \|", window, re.M)
+                if end - pd.Timedelta(days=28) <= pd.Timestamp(d) < end]
+        complete = len(rows) == len(dict(rows)) == 28
+        df.loc[idx, "sessions_28"] = sum(dict(rows).values()) if complete else float("nan")
 
     latest = df.iloc[-1]
 
@@ -751,6 +765,9 @@ def main():
 
     <p class="note">
     Generated: {run_date}
+    <p>Trend date {latest['date']}. Search metrics cover returned queries. Historical exports may include the pull day.
+    Commentary source {strategic_file.name if strategic_file else 'unavailable'}.
+    Traffic quality source {traffic_quality_csv.name if traffic_quality_csv else 'unavailable'}.</p>
     </p>
 
     <h2>Executive Intelligence</h2>
@@ -898,6 +915,10 @@ traffic_quality_source: {traffic_quality_csv.name if traffic_quality_csv else ""
 # MORFRAC Marketing Intelligence Dashboard
 
 Generated: {run_date}
+
+Trend date {latest['date']}. Search metrics cover returned queries. Historical exports may include the pull day.
+Commentary source {strategic_file.name if strategic_file else 'unavailable'}.
+Traffic quality source {traffic_quality_csv.name if traffic_quality_csv else 'unavailable'}.
 
 HTML version: [[{dashboard_file.name}]]
 

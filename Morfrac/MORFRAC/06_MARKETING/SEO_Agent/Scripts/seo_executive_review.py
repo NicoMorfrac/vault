@@ -1,3 +1,4 @@
+from morfrac_metrics import enrich
 # ============================================================
 # MORFRAC SEO EXECUTIVE REVIEW
 # Deterministic executive intelligence synthesis
@@ -55,7 +56,7 @@ def latest_file(folder, pattern):
 
     candidates = dated if dated else files
 
-    return max(candidates, key=lambda f: f.stat().st_mtime)
+    return max(candidates, key=lambda f: f.name)
 
 
 def safe_read_csv(path):
@@ -268,6 +269,7 @@ def main():
 
     print("Calculating executive metrics...")
 
+    crawl_df = enrich(crawl_df)
     total_pages = len(crawl_df)
 
     indexable_pages = int(
@@ -280,11 +282,8 @@ def main():
         ]
     ) if "business_priority" in crawl_df.columns else 0
 
-    pages_with_issues = len(
-        crawl_df[
-            to_numeric(crawl_df, "issue_count") > 0
-        ]
-    ) if "issue_count" in crawl_df.columns else 0
+    pages_with_issues = int((crawl_df["issue_count"] > 0).sum())
+    failed_pages = int(crawl_df["crawl_failure"].sum())
 
     avg_word_count = int(
         avg_col(crawl_df, "word_count")
@@ -361,7 +360,7 @@ def main():
 
     if pages_with_issues > total_pages * 0.5:
         observations.append(
-            "More than half of crawled pages still contain SEO issues. Fixes should be prioritized by commercial value, not page count."
+            "More than half of crawled pages have review flags or failed requests. Fixes should be prioritized by commercial value, not page count."
         )
 
     if high_commercial_low_authority_topics > 0:
@@ -443,12 +442,12 @@ def main():
 
     priority_pages = pd.DataFrame()
 
-    if "commercial_seo_score" in crawl_df.columns:
+    if "business_priority" in crawl_df.columns:
         priority_pages = (
             crawl_df[
                 crawl_df["business_priority"].astype(str).str.lower() == "high"
             ]
-            .sort_values("commercial_seo_score", ascending=False)
+            .sort_values("issue_count", ascending=False)
             .head(20)
         )
 
@@ -519,10 +518,12 @@ def main():
     | Total pages crawled | {total_pages} |
     | Indexable pages | {indexable_pages} |
     | High-priority commercial pages | {high_priority_pages} |
-    | Pages with crawl issues | {pages_with_issues} |
+    | Unique pages with failures or review flags | {pages_with_issues} |
+    | HTTP or fetch failures | {failed_pages} |
+    | Indexable pages with review flags | {pages_with_issues - failed_pages} |
     | Average word count | {avg_word_count} |
-    | Search Console impressions captured | {total_impressions} |
-    | Search Console clicks captured | {total_clicks} |
+    | Search Console impressions on matched opportunity pages only | {total_impressions} |
+    | Search Console clicks on matched opportunity pages only | {total_clicks} |
     | Semantic clusters | {semantic_cluster_count} |
     | Semantic pages mapped | {semantic_page_count} |
     | Cannibalization / overlap pairs | {cannibalization_pair_count} |
@@ -660,6 +661,10 @@ def main():
     # Structural SEO Risks
 
     ## Top Crawl Issues
+
+    Counts overlap. Review flags are heuristics, including short copy (under 300 words),
+    fewer than three internal links and missing or empty image alt text. Check decorative
+    images before making changes. HTTP failures are counted separately.
 
     {table(
         issue_df,

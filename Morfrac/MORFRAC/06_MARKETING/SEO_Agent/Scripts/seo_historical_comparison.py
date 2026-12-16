@@ -1,3 +1,4 @@
+from morfrac_metrics import enrich
 # ============================================================
 # MORFRAC SEO HISTORICAL COMPARISON
 # Compares latest crawl against previous crawl
@@ -113,10 +114,9 @@ def metric_summary(df):
         1
     )
 
-    summary["avg_commercial_seo_score"] = round(
-        safe_numeric(df, "commercial_seo_score").mean(),
-        1
-    )
+    summary["failed_pages"] = int(df["crawl_failure"].sum())
+    summary["missing_h1_pages"] = int(df["issues"].str.contains("Missing H1", regex=False).sum())
+    summary["pages_missing_alt"] = int(df["issues"].str.contains("Images missing alt text", regex=False).sum())
 
     summary["missing_meta_pages"] = int(
         safe_text(df, "issues").str.contains("Missing meta description", regex=False).sum()
@@ -163,7 +163,7 @@ def delta_row(metric, previous, latest):
 def classify_delta(metric, delta):
     # Positive/negative interpretation depends on metric type.
     bad_when_up = {
-        "pages_with_issues",
+        "pages_with_issues", "failed_pages", "missing_h1_pages", "pages_missing_alt",
         "ignored_pages",
         "missing_meta_pages",
         "short_title_pages",
@@ -218,8 +218,8 @@ def main():
     print("Using latest crawl:")
     print(latest_file)
 
-    previous_df = pd.read_csv(previous_file).fillna("")
-    latest_df = pd.read_csv(latest_file).fillna("")
+    previous_df = enrich(pd.read_csv(previous_file).fillna(""))
+    latest_df = enrich(pd.read_csv(latest_file).fillna(""))
 
     # ============================================================
     # SUMMARY COMPARISON
@@ -270,8 +270,8 @@ def main():
         prev_issues = str(prev.get("issues", ""))
         curr_issues = str(curr.get("issues", ""))
 
-        prev_score = pd.to_numeric(prev.get("commercial_seo_score", 0), errors="coerce")
-        curr_score = pd.to_numeric(curr.get("commercial_seo_score", 0), errors="coerce")
+        prev_score = pd.to_numeric(prev.get("commercial_seo_score"), errors="coerce")
+        curr_score = pd.to_numeric(curr.get("commercial_seo_score"), errors="coerce")
 
         prev_words = pd.to_numeric(prev.get("word_count", 0), errors="coerce")
         curr_words = pd.to_numeric(curr.get("word_count", 0), errors="coerce")
@@ -422,6 +422,9 @@ def main():
     ---
 
     # Metric Comparison
+
+    The same checks apply to both crawls. Flagged pages include failed fetches and indexable
+    pages with one or more review flags. Individual warning categories overlap.
 
     {comparison_table}
 
