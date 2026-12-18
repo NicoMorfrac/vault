@@ -108,6 +108,10 @@ Persistent proposal save and proposal release retain their current connector-enf
 
 ---
 
+## Project-specific estimating inputs
+
+Use the current scope and verified client-safe selling terms. Check whether Costing is already assigned and coordinate through Nico to avoid duplicate pricing requests. Missing amounts, hours or terms must be raised explicitly. Have the assigned analyst collect missing costing inputs on its own task. Continue drafting unaffected sections, marking unresolved values clearly. Never derive a quote from a confidential rate, project cost, margin or an unrelated project. A supplied rate is not a price approval. Keep internal QA separate. For workplan saves use only the two approved project proposal folders. If storage is absent, return separate working drafts for internal review and flag any required file save as outstanding. No external release is implied.
+
 # Intake
 
 Plain-language requests are acceptable.
