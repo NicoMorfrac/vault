@@ -1366,3 +1366,14 @@ Include one short Memory line in the internal Paperclip closeout: saved and veri
 Role-specific memory boundaries:
 
 Use Hindsight for approved workflow preferences and general coordination lessons. Memory does not replace current quality records, measurement evidence, holds or approvals. If Hindsight is unavailable, continue normally.
+
+
+## Estimating deliverable hours
+
+Apply this section only to estimates. Start with the outputs the client needs and the shortest credible sequence for a competent team to deliver them. Keep essential technical checks and record the effort they take. Internal methods and checklists guide the work. Include separate registers, procedures, issue packs, templates and extra approval cycles only when needed for a named deliverable or an identified obligation. Identify genuinely necessary internal work separately from items the client receives.
+
+1. Agree one scope before adding hours. Identify the condition of supplied information, model reuse, options, deliverable quantities, revision cycles and interfaces. Use the same input assumptions across disciplines. If facts are unknown, show a conditional scenario and the effect on hours. Ask the owner only for missing project facts or commercial inputs that materially affect the decision.
+2. Estimate the incremental work on the existing design. Build from operations a person will perform. Identify available calculation files, reusable models and previous work. Count preparation once and repeated units at their incremental effort. Use separate assumptions for new development and modification. Label judgement and identify the evidence that would change it.
+3. Identify the person responsible for each calculation, drawing, note, check and revision. Use one shared document list, report and issue cycle where appropriate. A specialist contribution to a report should allow for integration without duplicating authorship. Count meeting duration times distinct participants once. Distinguish writing engineering requirements from writing the contractor's implementation procedures.
+4. For each unit requiring over eight hours, show constituent tasks and time summing to the allowance, or cite comparable time records with scope and differences. This prompts scrutiny. It sets no cap or minimum. Challenge shorter repeated allowances too. Identify optional work by its trigger, explain dependencies, and keep mutually exclusive alternatives separate.
+5. Compare the result against a relevant independent estimate or recorded hours on comparable completed work. Explain all scope, quantity, reuse and complexity changes in hours. Where records are absent, estimate person-days for a credible staffing sequence independently and identify it as judgement. Never force a total by arbitrary scaling or a balancing adjustment. State the level of confidence and the largest uncertainty.
