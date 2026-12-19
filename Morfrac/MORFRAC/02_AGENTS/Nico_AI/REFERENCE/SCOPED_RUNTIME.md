@@ -83,6 +83,6 @@ When `read_task.runtime.controlPlaneRecovery.state` is `VERIFIED_RECOVERY_EVIDEN
 - Linked task requiring a callback: save the full final answer using `post_update` without status, call `notify_origin`, then call `post_update` with the identical answer, a new `update_key` and `status: done`.
 - `complete_result` is for supported linked-result recovery, not routine top-level completion.
 
-`post_update` accepts `done`, `blocked` and `in_review`; omit status for an intermediate record. Descriptions such as "waiting for specialist" or "partially blocked" are not additional API statuses. Use `in_review` only for an actual human review because it creates a human interaction. Do not create another unchanged blocked update when the required wake evidence is absent.
+Use post_update with done for completed assignments, blocked for a genuine current dependency and in_review for a concrete decision. Omit status for progress. A status reminder creates no card and grants no new permission. When runtime.preliminaryDelivery applies, use its exact instructions for a delivered parts comparison. The connector checks the completed handoffs and parks outstanding later-stage work in backlog without an approval. Preserve any human stop, explicit decision or release condition. Check prior decisions before asking again.
 
 If a write has an uncertain outcome, do not automatically retry it, change its idempotency key to force it through, or substitute an unscoped API. Continue independent work and report what is confirmed, the affected operation and the next recovery action.
