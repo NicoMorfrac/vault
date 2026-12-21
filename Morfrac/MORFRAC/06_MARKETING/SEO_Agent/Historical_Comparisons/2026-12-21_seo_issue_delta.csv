@@ -1,0 +1,12 @@
+﻿issue,previous,latest,delta
+HTTP 404,4,4,0
+Images missing alt text,465,465,0
+Long meta description,18,18,0
+Long title,50,50,0
+Missing H1,26,26,0
+Missing meta description,85,85,0
+Multiple H1,115,115,0
+Short meta description,13,13,0
+Short title,142,142,0
+Thin content,127,127,0
+Weak internal linking,6,6,0

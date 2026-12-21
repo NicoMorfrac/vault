@@ -1,0 +1,19 @@
+Loading crawl data...
+Crawl file: C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-21_site_crawl.csv
+
+Loading Search Console markdown data...
+Search Console file: C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\Analytics\Raw_Data\SearchConsole\2026-12-21_SearchConsole_Raw_Data.md
+Parsed Search Console rows: 100
+Parsed debug CSV: C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-21_parsed_search_console_rows.csv
+
+Aggregating Search Console data...
+
+Merging datasets...
+
+================================================
+SEARCH CONSOLE MERGE COMPLETE
+================================================
+Opportunity pages: 17
+CSV: C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-21_search_console_merge.csv
+Markdown: C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-21_search_console_merge.md
+================================================

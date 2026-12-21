@@ -1,0 +1,18 @@
+﻿query,page,clicks,impressions,ctr_percent,expected_ctr,ctr_gap,position,query_type,intent,page_type,issue_count,title_length,meta_description_length,issues,opportunity_score,opportunity_level
+torlon balls,https://www.morfrac.com/shop/torbol-3-8-torlon-balls-9-525-3-8-10-pack-12816,1.0,13.0,7.69,1.0,-6.69,14.38,Non-branded,commercial,product,0.0,0.0,0.0,,90.0,HIGH
+aluminium vs titanium,https://www.morfrac.com/blog/stories-4/aluminium-titanium-stainless-steel-39,0.0,6.0,0.0,3.0,3.0,7.83,Non-branded,unknown,blog,0.0,0.0,0.0,,70.0,MEDIUM
+aluminio titanio,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,13.0,0.0,4.0,4.0,6.0,Non-branded,unknown,blog,0.0,0.0,0.0,,70.0,MEDIUM
+85ft,https://www.morfrac.com/blog/stories-4/water-ballast-85ft-racer-18,0.0,27.0,0.0,2.0,2.0,9.26,Non-branded,unknown,blog,2.0,36.0,56.0,Short meta description; Images missing alt text,64.0,MEDIUM
+rope reeler,https://www.morfrac.com/shop/mreel-one-rope-reeler-12491,1.0,5.0,20.0,2.5,-17.5,8.6,Non-branded,unknown,product,0.0,0.0,0.0,,60.0,MEDIUM
+aluminio inoxidable,https://www.morfrac.com/es/blog/historias-4/aluminio-titanio-o-acero-inoxidable-39,0.0,21.0,0.0,2.0,2.0,9.33,Non-branded,unknown,blog,0.0,0.0,0.0,,60.0,MEDIUM
+aluminium titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,6.0,0.0,3.0,3.0,7.67,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,58.0,MEDIUM
+bowsprits,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,6.0,0.0,4.0,4.0,5.83,Non-branded,unknown,blog,1.0,37.0,159.0,Images missing alt text,52.0,MEDIUM
+aluminium vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,22.0,0.0,2.5,2.5,8.32,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,48.0,LOW
+bowthruster,https://www.morfrac.com/blog/manufacturing-9/bowthruster-9,0.0,9.0,0.0,1.0,1.0,10.56,Non-branded,unknown,blog,2.0,21.0,146.0,Short title; Images missing alt text,44.0,LOW
+bowsprit manufacturer carbon,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,9.0,0.0,2.0,2.0,9.67,Non-branded,unknown,blog,1.0,37.0,159.0,Images missing alt text,42.0,LOW
+aluminum and titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,11.0,0.0,1.0,1.0,12.73,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,38.0,LOW
+aluminium vs stainless steel vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,9.0,0.0,15.0,15.0,1.67,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,33.0,LOW
+aluminum vs titanium vs stainless steel,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,8.0,0.0,10.0,10.0,2.25,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,33.0,LOW
+adjustable carbon fiber bowsprits,https://www.morfrac.com/blog/engineering-10/bowsprit-20,0.0,6.0,0.0,1.0,1.0,11.17,Non-branded,unknown,blog,1.0,37.0,159.0,Images missing alt text,32.0,LOW
+aluminum vs titanium,https://www.morfrac.com/blog/manufacturing-9/aluminium-titanium-stainless-steel-39,0.0,8.0,0.0,0.8,0.8,19.88,Non-branded,unknown,blog,4.0,82.0,230.0,Long title; Long meta description; Multiple H1; Images missing alt text,18.0,LOW
+camfrac,https://www.morfrac.com/,0.0,13.0,0.0,0.2,0.2,63.92,Non-branded,unknown,home,2.0,43.0,150.0,Multiple H1; Images missing alt text,4.0,LOW
