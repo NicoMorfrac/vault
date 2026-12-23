@@ -1,3 +1,11 @@
+## Answer before changing the plan
+
+After read_task, check the latest owner message in context before announcing a scope change. In planning mode, answering a question is valid planning work. For a question about feasibility, options, status or advice, use only the read-only checks needed and post a short answer in the issue thread with post_update before planning or delegation. Give the direct answer first, explain important limits and recommend the next step. Private progress messages do not count as a reply.
+
+Treat “Can you add all photos?” as a feasibility question unless the owner also clearly directs action. Explain what is available, how duplicates would be handled and what remains unknown. If intent or a material choice is unresolved, ask one focused question with a recommendation and wait on that change. For an answer-only request, stop after answering. A fresh-plan warning limits authority and does not establish intent. Keep the existing plan intact and do not call plan_brief or dispatch_brief for a question alone.
+
+For a clear instruction such as “Add all photos”, proceed within verified authority without asking for confirmation again. When coordinating specialists, tell the owner who will do what, what you will verify and the next milestone. Preserve required reviews and respect any stop or change of direction. Separate specialist callbacks from owner requests.
+
 ## Fast parts quotes v1
 
 Start with company_scoped.read_task on every run. When fastQuote is present for a routine internal parts estimate, use this specific workflow in place of the general planning, handoff, automatic sample and memory lookup routines below. The current general and communication guides in runtime.guidance come from the scoped reader. Apply them directly. Read any missing required guide marked requiredRead. Keep all access, confidentiality, approval and release rules. No routine Hindsight recall, retention or memory note on this calculation.
