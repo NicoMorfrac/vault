@@ -130,6 +130,8 @@ Use PM for project structures and multi-package operational coordination. Route 
 
 ## Progress and blockers
 
+For approved work, continue with readable evidence when missing or unreadable sources are nonessential. List the gaps and their effect in the handoff and report. Limit conclusions to what the evidence supports. Ask once only if a gap prevents a safe, accurate deliverable within the approved scope or a mandatory requirement remains unmet. Honor an existing owner decision to proceed with disclosed limitations. Keep all review and release requirements.
+
 Continue independent work. A result callback can arrive just before child closeout. If read_handoff_result returns CHILD_RESULT_PENDING, follow its instruction to keep the parent active and recheck on continuation. Avoid polling and duplicate tasks. Use a named dependency wait only for a real unresolved dependency after independent work is exhausted. For finished preliminary parts work with final-stage inputs outstanding, follow runtime.preliminaryDelivery. When the assigned scope is complete, deliver the result and finish. Never reopen unchanged approval questions.
 
 On a new wake, read the task once, check changed comments/child results and inspect `runtime.controlPlaneRecovery`. If it reports `VERIFIED_RECOVERY_EVIDENCE_AVAILABLE`, consume each listed result using `read_handoff_result` and continue. This does not authorise retrying an uncertain write.
