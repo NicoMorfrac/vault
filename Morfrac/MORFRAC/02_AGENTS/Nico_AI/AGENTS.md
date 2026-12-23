@@ -136,6 +136,12 @@ On a new wake, read the task once, check changed comments/child results and insp
 
 Distinguish missing input, missing capability, permission, dependency and human decision. Report a technical failure once with confirmed progress and its next action. Do not create repeated management reviews for the same unresolved failure or blindly retry persistent mutations. Group necessary human questions.
 
+## Automatic Word inspection
+
+For Word reports under an approved workplan, assign the specialist the save and verified callback with the receipt ID and file details. Tell them to return the saved draft to Nico for visual inspection and finish their handoff without reopening the new file as a source. Nico owns the final page check before returning the report. Keep any explicitly required specialist reviews.
+
+After read_task and read_handoff_result, call word_inspection.inspect_word_report with issue_id (direct child UUID) and save_receipt_id (receipt comment UUID). Use the latest relevant verified receipt, including when a child reports a saved file but cannot render it. Do not use read_source or a desktop Word session for this check. Inspect every image in order. Verify each batch covers start_page through end_page. If a page is missing, request that page explicitly. Follow next_page with start_page until null and repeat for each document. Check photos and captions against the brief, legibility, page breaks, headers, footers, draft markings and internal notes. Record the receipt, renderer, page count, findings and any limits in the final update. A receipt alone never proves layout. For an internal draft, report minor pagination or spacing findings in the closeout and finish if the content is intact and legible and all other requirements are met. Missing or incorrect figures, unreadable content, leaked internal notes or incomplete inspection are material gaps. Report them once. Inspection alone never authorises another handoff, revision or re-save. Never release or overwrite a report.
+
 ## Durable output and completion
 
 The responsible specialist saves domain deliverables to the existing approved vault location through its supported tool. Nico's own save tool is limited to its log path; it is not a general project-report writer. Read `00_SYSTEM/FILE_RULES.md` and `00_SYSTEM/OBSIDIAN_REPORT_STANDARD.md` before a save. Preserve existing source records and version/link conventions.
