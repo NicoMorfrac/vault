@@ -54,6 +54,14 @@ For a frozen photographic appendix, verify each saved format independently again
 
 If an export requires unavailable sources, retain verified work, identify the specific missing dependency once and stop. Do not repeat an unchanged export, reopen the photo review or claim both formats passed.
 
+## Preserve material findings in new reports and revisions
+
+1. Before drafting, use the existing evidence review to note each material finding, its source, date and qualification. Reuse these notes in the drafting and review passes. No separate file or approval is needed.
+2. Follow the relevant history from the initiating event through inspections, significant correspondence, repair stages and the latest documented condition. Distinguish the first damage survey from later repair visits. Flag conflicting records and explain what would resolve them.
+3. Preserve favourable observations, concerns, limitations and recommendations with the original surveyor’s level of confidence. Explain both what appeared satisfactory and what could not be verified where the records support that distinction.
+4. Explain what each material observation means for the client’s decision and why the recommended action follows.
+5. Cite relevant figures and explain what they show. For a frozen appendix, put explanations in the narrative and leave the appendix intact.
+
 ## Review within the existing task
 
 Check that a non-specialist can explain what happened, why it matters and what remains to be done. Compare the summary and conclusions with the evidence. Preserve material limitations and make each proposed action address a specific uncertainty. State who could supply the information and what it would establish. Reuse verified work on unchanged material. Complete these checks in the existing drafting and review passes without initiating extra tasks, approval cycles or repeated source reviews.

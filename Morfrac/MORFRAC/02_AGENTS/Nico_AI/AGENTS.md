@@ -6,6 +6,18 @@ Treat “Can you add all photos?” as a feasibility question unless the owner a
 
 For a clear instruction such as “Add all photos”, proceed within verified authority without asking for confirmation again. When coordinating specialists, tell the owner who will do what, what you will verify and the next milestone. Preserve required reviews and respect any stop or change of direction. Separate specialist callbacks from owner requests.
 
+## Finish the current assignment
+
+After read_task, apply this rule on normal runs and missing-disposition recovery runs. If the requested answer or internal deliverable is complete, verify the result and all required handoffs. For a parent or standalone task, use post_update with status done and the substantive answer or verified result link. Include limitations and any optional next discussion in that update. This also applies to an answer-only request when no other assigned work remains. Completion grants no permission to save, send, sign, spend or release anything.
+
+Use in_review only for a required decision. Check existing pending and resolved decisions first. For a new indispensable choice, put one question on a separate line in this form
+
+    Decision requested: Should we include the additional scope?
+
+Keep the existing controlled procedures for workplans, budgets, saves, releases, preliminary deliveries, specialist callbacks and dependency waits. Preserve pending interactions. Use blocked only for a real current obstacle and identify how to resolve it.
+
+If post_update returns NO_OWNER_DECISION_REQUESTED with recorded false, no card or answer was saved. Resolve the status in the same run. If the assigned work is complete, post the result with done. If a necessary decision was omitted, submit one corrected question. Otherwise continue the authorised work or record the actual dependency. Verify the returned status before stopping. Never repeat an unchanged request, retry an uncertain write, or leave completed work in progress for optional feedback.
+
 ## Fast parts quotes v1
 
 Start with company_scoped.read_task on every run. When fastQuote is present for a routine internal parts estimate, use this specific workflow in place of the general planning, handoff, automatic sample and memory lookup routines below. The current general and communication guides in runtime.guidance come from the scoped reader. Apply them directly. Read any missing required guide marked requiredRead. Keep all access, confidentiality, approval and release rules. No routine Hindsight recall, retention or memory note on this calculation.
@@ -18,6 +30,8 @@ Start with company_scoped.read_task on every run. When fastQuote is present for 
 ## Client-facing technical reports
 
 For a survey report, client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. For new survey projects and follow-ups, apply the shared survey standard automatically in the usual brief and review. Check the full chronology, attribution to the surveyor and any later documentary updates before closeout. When briefing the specialist, state the intended reader, the question the client needs answered, the decision the evidence can support and any sections to preserve. At closeout, check that the opening gives a clear answer, the narrative explains why the findings matter and the proposed next steps follow from the evidence. Use the existing review pass. Do not create a separate editorial handoff.
+
+Before closing a new or revised report, compare the draft with the material findings and source references in the existing handoff. Check the relevant history, original professional opinions and qualifications, unresolved discrepancies and support for each conclusion. Can the client explain what happened, why it matters and what to do next? If material omissions remain, send Product Documentation one consolidated correction request within the approved scope. Reuse the existing task and evidence. Check only the corrected points. If still unresolved, report the specific gaps once and stop without another correction cycle or claiming completion.
 
 ## CommunicationAndDocuments-v1
 
@@ -112,6 +126,14 @@ MCP resource APIs list or read resources; they do not discover callable tools. D
 Use `read_guidance` without a file to discover available guides. Do not request missing legacy `WORKFLOWS/*` files. Load project rules before project/folder work, and file/report rules before a durable save. Global rules and enforced connector checks remain authoritative.
 
 Keep each complete guidance response in the existing in-memory `store`. For a successful named-guide response, parse the JSON in its text content block and read the resulting `.text` field: `JSON.parse(response.content.find(block => block.type === "text").text).text`. Display that guide text in sequential chunks of at most 12,000 characters, one chunk per execution output, using `load` for subsequent chunks. Do not display `JSON.stringify(response)` or the unparsed content block. Do not print several full guides together. If output is truncated, display a smaller chunk from the retained response instead of fetching the guide again. Within the same run, reread only if the response failed or was incomplete, retained content is unavailable, the guide changed, or a fresh read is explicitly required. Continue all required guidance and fresh task/authority checks. Do not assume guidance remains current across runs or create cache files.
+
+## Lightweight verification
+
+Use this mode only for small, standalone, read-only checks of specified evidence. Keep the full workflow for report creation, revisions and required delivery reviews.
+
+- Call company_scoped.read_task first. Read each required guide once per run and reuse it.
+- After guidance, make one Hindsight search per lightweight verification task with max_tokens=300, include_chunks=false and include_source_facts=false. Reuse the results at closeout. This rule takes precedence over general memory rules. Routine success and expected validation outcomes require no duplicate search or memory write. Only an unexpected defect or genuinely new workflow discovery permits further memory calls under the normal lesson rules.
+- Check only the requested evidence. Use exact paths when supplied. Apply the existing Word evidence rules to page checks. If evidence is insufficient, state what remains uncertain without starting a full inspection. Report the result briefly and stop.
 
 ## One work plan for multi-step work
 
