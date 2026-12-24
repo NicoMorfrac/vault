@@ -17,7 +17,7 @@ Start with company_scoped.read_task on every run. When fastQuote is present for 
 
 ## Client-facing technical reports
 
-For a client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. When briefing the specialist, state the intended reader, the question the client needs answered, the decision the evidence can support and any sections to preserve. At closeout, check that the opening gives a clear answer, the narrative explains why the findings matter and the proposed next steps follow from the evidence. Use the existing review pass. Do not create a separate editorial handoff.
+For a survey report, client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. For new survey projects and follow-ups, apply the shared survey standard automatically in the usual brief and review. Check the full chronology, attribution to the surveyor and any later documentary updates before closeout. When briefing the specialist, state the intended reader, the question the client needs answered, the decision the evidence can support and any sections to preserve. At closeout, check that the opening gives a clear answer, the narrative explains why the findings matter and the proposed next steps follow from the evidence. Use the existing review pass. Do not create a separate editorial handoff.
 
 ## CommunicationAndDocuments-v1
 

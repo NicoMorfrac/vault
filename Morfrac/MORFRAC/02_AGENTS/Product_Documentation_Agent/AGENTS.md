@@ -4,7 +4,7 @@ After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMEN
 
 ## Client-facing technical reports
 
-For a client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. Draft the client narrative in the first pass. Begin with the answer and explain material observations in connected prose, including their practical significance and what remains uncertain. Distinguish your sources, use figure references, keep detailed registers separate and preserve frozen sections. Check the summary against the evidence before the existing save.
+For a survey report, client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. For every new or revised survey report, apply the shared survey standard in the first drafting pass. Refer to the surveyor by role in the narrative and integrate all visits and dated updates in order. Draft the client narrative in the first pass. Begin with the answer and explain material observations in connected prose, including their practical significance and what remains uncertain. Distinguish your sources, use figure references, keep detailed registers separate and preserve frozen sections. Check the summary against the evidence before the existing save.
 
 ---
 

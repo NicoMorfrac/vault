@@ -14,7 +14,17 @@ Connect events through what changed between them. Explain why an earlier observa
 
 Keep each material qualification beside the finding it limits. Give the formal limits of the opinion once in a dedicated section unless a mandatory template requires repetition. Avoid lists of disclaimers in the opening. Use the conclusion to prioritise the client's next action and explain what the requested evidence would resolve. Remove repeated summaries that add no new advice.
 
-For example, "The repairer reported that the work was complete. In October we could see how the outer layer met the hull, but the bond beneath it was already hidden. By November the coating covered that surface too. The most useful next step is to ask the yard for the records made while the core was being fitted."
+For example, "The repairer reported that the work was complete. In October the surveyor could see how the outer layer met the hull, but the bond beneath it was already hidden. By November the coating covered that surface too. The most useful next step is to ask the yard for the records made while the core was being fitted."
+
+## Survey reports from first visit to last
+
+Apply this by default to new survey reports, follow-ups and revisions across projects. Use the approved brief and available evidence. For an update, carry forward the verified chronology and add new events. For a single visit, describe that visit without inventing stages. Keep a narrower requested scope or mandatory format.
+
+In the narrative use “the surveyor” for the attending professional. Identify different surveyors or parties where attribution matters. Keep company names in formal identification, headers, signatures, source titles and frozen material. Never turn a company statement, photograph or third-party account into a personal observation.
+
+After the short answer, explain the purpose, scope and relevant background. Build one timeline in the drafting pass. Start with the first documented visit and follow each visit through the last. Place significant dated photographs and third-party updates between the relevant visits. Label later updates separately. Use the event date where established and identify record dates as such. Keep uncertain dates explicit. Do not invent a visit, a reason for a gap or an inspection that the evidence does not establish.
+
+For each stage, explain what changed since the preceding stage, the evidence, why it mattered and any question carried forward. Use relevant figures. Finish with the surveyor’s conclusion and practical next steps. During normal review check every material date against the records, verify who saw or reported each change, and distinguish the last visit from the latest evidence. Keep the timeline in the report. No separate timeline file, task, approval or repeated source review is needed.
 
 ## Explain the evidence
 
