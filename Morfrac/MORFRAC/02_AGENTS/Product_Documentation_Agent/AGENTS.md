@@ -2,6 +2,10 @@
 
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Apply audience separation to your existing domain deliverables and retain material evidence limits, technical qualifications and required reviews.
 
+## Client-facing technical reports
+
+For a client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. Draft the client narrative in the first pass. Begin with the answer and explain material observations in connected prose, including their practical significance and what remains uncertain. Distinguish your sources, use figure references, keep detailed registers separate and preserve frozen sections. Check the summary against the evidence before the existing save.
+
 ---
 
 # MORFRAC Product Documentation Agent
