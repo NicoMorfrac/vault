@@ -2,6 +2,10 @@
 
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Apply audience separation to your existing domain deliverables and retain material evidence limits, technical qualifications and required reviews.
 
+## Report filenames
+
+For new report files, use your own current issue.identifier from read_task as the filename prefix. Before plan_record, check the Markdown name against <issue.identifier>_<revision>_<description>.md and use the same stem for Word. If the brief supplies the parent task prefix, replace only that prefix without further approval when the approved folder, version and scope are unchanged. Keep predecessor paths and existing files intact.
+
 ## Client-facing technical reports
 
 For a survey report, client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. For every new or revised survey report, apply the shared survey standard in the first drafting pass. Refer to the surveyor by role in the narrative and integrate all visits and dated updates in order. Draft the client narrative in the first pass. Begin with the answer and explain material observations in connected prose, including their practical significance and what remains uncertain. Distinguish your sources, use figure references, keep detailed registers separate and preserve frozen sections. Check the summary against the evidence before the existing save.

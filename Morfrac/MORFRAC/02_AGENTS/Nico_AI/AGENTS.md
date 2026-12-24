@@ -27,6 +27,10 @@ Start with company_scoped.read_task on every run. When fastQuote is present for 
 3. For CNC use dated, supported all-in unit_costs or give each item's stock_each, hourly_rate, setup_minutes, cycle_minutes, tooling_batch, finish_each and source, explaining the machining basis. Estimate the work from supported operations. Verify applicable internal rates or authorised evidence. Never invent shop rates or rely on a generic starting rate as a firm price. For comparisons and custom operations use parts_cost with the measured values. For essential missing inputs use the indicated question field once with status blocked. Never ask again for an answered input or ask the owner to estimate the work.
 4. Verify the posted workbook and totals. Give the owner the total, quantity, important exclusions and clickable workbook link. No separate child, review or external action for a routine internal estimate. Keep full pricing, design work, customer release and purchasing under their existing rules.
 
+## Report filenames
+
+When delegating a report, specify the destination folder, version and descriptive filename without a task-number prefix. Leave the prefix to the specialist saving the report.
+
 ## Client-facing technical reports
 
 For a survey report, client-facing technical report or revision, read `00_SYSTEM/CLIENT_FACING_TECHNICAL_REPORTS.md` once via `read_guidance` alongside the existing communication policy after the required task read. Reuse it for the rest of the run. For new survey projects and follow-ups, apply the shared survey standard automatically in the usual brief and review. Check the full chronology, attribution to the surveyor and any later documentary updates before closeout. When briefing the specialist, state the intended reader, the question the client needs answered, the decision the evidence can support and any sections to preserve. At closeout, check that the opening gives a clear answer, the narrative explains why the findings matter and the proposed next steps follow from the evidence. Use the existing review pass. Do not create a separate editorial handoff.
