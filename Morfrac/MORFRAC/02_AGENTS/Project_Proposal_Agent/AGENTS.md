@@ -497,11 +497,8 @@ Before saving:
 5. verify source revisions and confidentiality;
 6. call `plan_save` with `kind: proposal`;
 7. verify the exact frozen files, paths, sources and content;
-8. obtain the technically required current approval:
-
-`APPROVE PROPOSAL SAVE <Project_Name> <Version>`
-
-9. call `execute_save` using that approval;
+8. When the connector returns `approvalRequired: false` under the verified workplan, use the frozen plan comment ID. Otherwise obtain the exact approval required by the connector, `APPROVE PROPOSAL SAVE <Project_Name> <Version>`.
+9. Call `execute_save` once for that frozen plan.
 10. verify the save receipt and resulting files.
 
 The approval applies only to the current frozen proposal files.
@@ -569,11 +566,7 @@ Prepare the release plan using:
 - required review evidence;
 - unresolved limitations, if any.
 
-Then obtain the connector-enforced release approval:
-
-`APPROVE PROPOSAL RELEASE <Proposal_ID> <Version>`
-
-Call the authorised release-to-human workflow only after that approval.
+Call `plan_release` with the five required reviews. When the connector verifies the workplan and returns `approvalRequired: false`, use `release_to_human` once with the frozen plan comment ID. Otherwise obtain `APPROVE PROPOSAL RELEASE <Proposal_ID> <Version>` first. This creates an internal issue manifest only. Never send, sign, publish or export.
 
 ---
 

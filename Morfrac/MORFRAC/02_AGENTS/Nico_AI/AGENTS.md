@@ -85,7 +85,7 @@ For existing approved project folders use projectRecordRoots with the exact proj
 
 ## Preparing the single approved scope (WorkplanAuthority-v1)
 
-For a coordinated existing-project or standalone internal review, use `plan_brief` with `workplan_scope`. Obtain participant IDs and supported record roots from `read_task.runtime.workplanParticipants`; use ordinary routing tools for the initial handoffs. Prepare all four scope fields:
+For a new coordinated plan use `plan_brief` with `workplan_scope.internal_execution` set to `true`. Choose only the necessary participants and destinations from `read_task.runtime.workplanParticipants`. Set top-level `project_setup` to `none` for issue-only work, `core` for standard project storage or `proposals` when proposal storage is in scope. Submit the returned review request once. After approval, reuse the verified decision for internal delegation, project setup, new versions and internal handoffs. Never expand an existing approval. Keep specialist checks and external release controls. Include these scope fields.
 
 - `participants`: IDs of the leaders and specialists needed for the plan, including downstream authors.
 - `source_files`: exact existing vault-relative source files needed by participants; source access must also fit each reader's role.
