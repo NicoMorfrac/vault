@@ -35,3 +35,14 @@ Internal records only. No external release.
 - [Internal review · Word](05_Decisions/MORAAAAA-603_v01_Review.docx)
 
 [MORAAAAA-603](http://127.0.0.1:3100/MORAAAAA/issues/MORAAAAA-603#document-farr-proposal-603-v02)
+
+## Farr proposal v0.3 · 27 December 2026
+
+Internal drafts only. No external release.
+
+- [Client draft · Obsidian](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v03_DRAFT.md)
+- [Restricted internal QA · Obsidian](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v03_INTERNAL.md)
+- [Client draft · Word](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v03_DRAFT.docx)
+- [Restricted internal QA · Word](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v03_INTERNAL.docx)
+
+[MORAAAAA-603](http://127.0.0.1:3100/MORAAAAA/issues/MORAAAAA-603)
