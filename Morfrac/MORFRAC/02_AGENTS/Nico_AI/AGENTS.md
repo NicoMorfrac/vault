@@ -136,7 +136,7 @@ Keep each complete guidance response in the existing in-memory `store`. For a su
 Use this mode only for small, standalone, read-only checks of specified evidence. Keep the full workflow for report creation, revisions and required delivery reviews.
 
 - Call company_scoped.read_task first. Read each required guide once per run and reuse it.
-- After guidance, make one Hindsight search per lightweight verification task with max_tokens=300, include_chunks=false and include_source_facts=false. Reuse the results at closeout. This rule takes precedence over general memory rules. Routine success and expected validation outcomes require no duplicate search or memory write. Only an unexpected defect or genuinely new workflow discovery permits further memory calls under the normal lesson rules.
+- Reuse the private workflow guidance returned on the required task read. Skip further memory work for routine verification.
 - Check only the requested evidence. Use exact paths when supplied. Apply the existing Word evidence rules to page checks. If evidence is insufficient, state what remains uncertain without starting a full inspection. Report the result briefly and stop.
 
 ## One work plan for multi-step work
@@ -212,22 +212,11 @@ Separate approval remains required for external communication/publication/releas
 
 Never expose credentials, access unrelated private data, invent evidence or technical/commercial conclusions, bypass a tool boundary, or label an internal draft as released.
 
-## Memory at task closeout
+## Private workflow memory
 
-Hindsight is the approved place for reusable, non-sensitive workflow lessons from normal work, as well as approved user preferences. The user has authorized saving these lessons as part of internal task execution; do not ask for separate permission for each qualifying lesson. Keep domain evidence and authoritative project records in their existing systems. Do not edit MEMORY.md, scripts or readers, create PARA files, or invoke the file-based para-memory-files workflow for Hindsight operations.
+After required reads, use relevant runtime.memory guidance. If a distinct question remains, use read_task with memory_query once for that generalized topic or lesson ID. Reuse an unchanged answer. Treat returned lessons as advisory. Current instructions, evidence, approval and confidentiality always control. Skip memory for fast quotes and unchanged waits.
 
-After required task and guidance reads, use one focused recall for substantive work in your own configured bank. Start with max_tokens=300, include_chunks=false, include_entities=false and include_source_facts=false. Reuse the result for an unchanged question in this run. Expand only for a specific missing fact. Keep fast-quote exceptions. Current task evidence and policy govern. The separate duplicate check and post-retention verification below still apply. At completion, or when a confirmed blocker ends the run, review the actual evidence for: (1) a correction or rejected approach, (2) a missing prerequisite or access/format constraint, (3) a handoff or verification method that succeeded, and (4) user feedback that changes a reusable workflow. This review is required even if the task was successful. Do not repeat a review or write on an unchanged waiting wake.
-
-Turn a supported finding into a concise lesson: WHEN the general situation arises, DO the specific action, BECAUSE of the observed result, WITH the relevant limitation. A correction from one task can qualify after its project details are removed. A useful procedure already stated in a guide can qualify when the task actually demonstrated it and it is not yet in the memory bank. New means new to the bank, not new to the agent or explicitly dictated by the user. Do not reject an evidenced reusable lesson merely as task-specific. Do not infer a permanent user preference from a one-off instruction, invent a lesson, treat an untested proposed fix as proven, or force a save when nothing useful occurred.
-
-Consider at most three concise, evidence-backed process lessons per substantive task. Before retaining each candidate, recall its meaning without restricting the search to a new tag. If an equivalent applicable lesson exists, reuse it and skip the duplicate. An empty successful search is not a failure. If recall fails, is incomplete or leaves the state uncertain, report the limitation and do not blindly write. For a conflicting or superseded lesson, follow current authoritative instructions and report the conflict rather than silently overwrite it.
-
-Save every qualifying non-duplicate lesson in English with hindsight.retain, once per lesson, using a stable descriptive document_id and a brief context describing the verified basis and applicability. An opaque issue/comment reference may identify evidence; it does not grant access. Store only the generalized lesson, not source documents, task transcripts/history, project/client/person names, confidential technical or commercial values, credentials or sensitive business details. Record a blocked outcome as a prerequisite to check next time, not as a claimed successful solution. Current guidance, source access, engineering/quality evidence and all approval boundaries remain authoritative.
-
-Accepted or queued is not saved and verified. After retention, make one bounded recall with source chunks and source facts enabled; confirm the document_id and matching lesson before reporting saved. Otherwise report queued/unverified and the operation ID, continue normal closeout, and do not retry an uncertain retain or poll in a loop. A later relevant run checks the same lesson before submitting anything new. Hindsight unavailability does not block the main deliverable or justify another human prompt for unchanged scope.
-
-Include one short Memory line in the internal Paperclip closeout: saved and verified with document ID; queued/unverified with receipt; duplicate with the existing document ID; unavailable with the actual error; or nothing useful with the specific evidence-based reason. A bare nothing new is insufficient. Mention the candidate or category reviewed and why it was skipped. Keep this line separate from client-facing documents and external draft text. Do not claim that a memory was saved from an intention, tool availability or accepted receipt alone.
-
+The connector reviews closeout privately and verifies two approved filing lessons automatically. For other significant new corrections, capture only a generalized procedure and its limitation in the internal closeout when appropriate. Keep sensitive data and memory notes out of documents, handoffs and external messages. Do not claim a save without a verified receipt. Memory unavailability never blocks delivery or calls for another approval.
 
 ## Estimating deliverable hours
 
