@@ -70,3 +70,13 @@ Operator save receipt 19529abc-14a6-41b8-aa6a-157b0aa7b662
 Operator save receipt 530235a0-69b5-4c32-8e6e-af98d03b8daa
 
 For future MORFRAC letterhead revisions, use the [A4 Word template](../../../99_TEMPLATES/MORFRAC_A4_v1.dotx) or the checked operator renderer in tools/morfrac-operations/word. Keep internal reviews separate. Do not retry the standard writer for bespoke stationery.
+
+### v0.6 · Current copy with MORFRAC letterhead
+
+Current v0.6 discussion draft for owner review. The original unbranded files remain available. No external release.
+
+- [Word with MORFRAC letterhead](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v06_MORFRAC_DRAFT.docx)
+- [Obsidian Markdown](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v06_MORFRAC_DRAFT.md)
+- [Delivery record and file paths](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v06_MORFRAC_DELIVERY.md)
+
+Operator save receipt 3849e9c2-a09c-4da5-9a2c-5684d3a6240f
