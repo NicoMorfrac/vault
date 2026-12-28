@@ -1,7 +1,7 @@
 ---
 type: seo_executive_review
 source_agent: SEO_Agent
-created: 2026-12-21
+created: 2026-12-28
 related_findings: []
 related_concepts:
   - HIGH_COMMERCIAL_LOW_AUTHORITY
@@ -19,7 +19,7 @@ related_reports: []
 
     ## Generated
 
-    2026-12-21
+    2026-12-28
 
     ---
 
@@ -44,8 +44,8 @@ related_reports: []
     | HTTP or fetch failures | 4 |
     | Indexable pages with review flags | 471 |
     | Average word count | 457 |
-    | Search Console impressions on matched opportunity pages only | 6209 |
-    | Search Console clicks on matched opportunity pages only | 84 |
+    | Search Console impressions on matched opportunity pages only | 6899 |
+    | Search Console clicks on matched opportunity pages only | 72 |
     | Semantic clusters | 12 |
     | Semantic pages mapped | 248 |
     | Cannibalization / overlap pairs | 224 |
@@ -54,7 +54,7 @@ related_reports: []
     | Authority gaps | 8 |
     | Missing pillar-page gaps | 5 |
     | Topics scored | 12 |
-    | Average topic authority score | 14.81 |
+    | Average topic authority score | 14.97 |
     | High commercial / low authority topics | 9 |
     | At-risk topics | 12 |
     | Core topic strengths | 0 |
@@ -82,10 +82,10 @@ related_reports: []
 
     | dominant_label | topic_authority_score | authority_tier | strategic_status | page_count | product_pages | landing_pages | authority_content_pages | total_impressions | gap_type |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| shackle | 31.69 | WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 1 | 0 | 335 | Search demand without authority support |
+| shackle | 33.93 | WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 1 | 0 | 512 | Search demand without authority support |
 | morfblock | 19.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 14 | 12 | 0 | 0 | 0 | Missing technical authority content |
 | morfring | 16.95 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 15 | 1 | 0 | 0 | Missing technical authority content |
-| morfblock | 14.12 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 1 | 0 | 290 | Missing technical authority content |
+| morfblock | 14.08 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 1 | 0 | 280 | Missing technical authority content |
 | dogbone | 3.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 24 | 24 | 0 | 0 | 0 | Missing technical authority content |
 | powerfurl | 2.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 35 | 0 | 0 | 0 | 0 | Missing technical authority content |
 | morfblock | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 20 | 20 | 0 | 0 | 0 | Missing technical authority content |
@@ -106,12 +106,12 @@ related_reports: []
 | powerfurl | 1.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 15 | 15 | 0 | 0 | 0 | PRODUCT_HEAVY_NO_PILLAR | Missing technical authority content |
 | powerfurl | 2.75 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 35 | 0 | 35 | 0 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
 | dogbone | 3.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 24 | 24 | 0 | 0 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
-| morfblock | 14.12 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 0 | 1 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
+| morfblock | 14.08 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 25 | 24 | 0 | 1 | 0 | FRAGMENTED_TOPIC | Missing technical authority content |
 | morfring | 16.95 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 16 | 15 | 0 | 1 | 0 | OK | Missing technical authority content |
 | morfblock | 19.25 | VERY_WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 14 | 12 | 2 | 0 | 0 | OK | Missing technical authority content |
-| shackle | 31.69 | WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 2 | 1 | 0 | OK | Search demand without authority support |
-| custom_engineering | 41.24 | WEAK | AUTHORITY_WITHOUT_COMMERCIAL_CAPTURE | 17 | 0 | 0 | 0 | 2 | OK |  |
-| other | 42.0 | WEAK | TOPIC_AT_RISK | 52 | 25 | 0 | 3 | 17 | FRAGMENTED_TOPIC | Missing category support |
+| shackle | 33.93 | WEAK | HIGH_COMMERCIAL_LOW_AUTHORITY | 11 | 8 | 2 | 1 | 0 | OK | Search demand without authority support |
+| custom_engineering | 40.84 | WEAK | AUTHORITY_WITHOUT_COMMERCIAL_CAPTURE | 17 | 0 | 0 | 0 | 2 | OK |  |
+| other | 42.12 | WEAK | TOPIC_AT_RISK | 52 | 25 | 0 | 3 | 17 | FRAGMENTED_TOPIC | Missing category support |
 
     ## Core Topic Strengths
 
@@ -123,15 +123,15 @@ related_reports: []
 
     | dominant_label | gap_type | gap_score | page_count | product_pages | category_pages | landing_pages | authority_content_pages | total_impressions | recommended_action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| morfblock | Missing technical authority content | 156.79 | 25 | 24 | 0 | 1 | 0 | 290 | Create technical guide content supporting the morfblock product family. |
+| morfblock | Missing technical authority content | 156.76 | 25 | 24 | 0 | 1 | 0 | 280 | Create technical guide content supporting the morfblock product family. |
 | powerfurl | Missing technical authority content | 155.0 | 16 | 16 | 0 | 0 | 0 | 0 | Create technical guide content supporting the powerfurl product family. |
 | powerfurl | Missing technical authority content | 155.0 | 15 | 15 | 0 | 0 | 0 | 0 | Create technical guide content supporting the powerfurl product family. |
 | morfblock | Missing technical authority content | 155.0 | 20 | 20 | 0 | 0 | 0 | 0 | Create technical guide content supporting the morfblock product family. |
+| other | Missing category support | 145.32 | 52 | 25 | 0 | 3 | 17 | 4414 | Create or improve category structure for other pages. |
 | dogbone | Missing technical authority content | 145.0 | 24 | 24 | 0 | 0 | 0 | 0 | Create technical guide content supporting the dogbone product family. |
-| other | Missing category support | 144.23 | 52 | 25 | 0 | 3 | 17 | 3905 | Create or improve category structure for other pages. |
 | morfblock | Missing technical authority content | 101.0 | 14 | 12 | 2 | 0 | 0 | 0 | Create technical guide content supporting the morfblock product family. |
 | morfring | Missing technical authority content | 95.0 | 16 | 15 | 0 | 1 | 0 | 0 | Create technical guide content supporting the morfring product family. |
-| shackle | Search demand without authority support | 66.37 | 11 | 8 | 2 | 1 | 0 | 335 | Build authority content around shackle queries and link to commercial pages. |
+| shackle | Search demand without authority support | 76.36 | 11 | 8 | 2 | 1 | 0 | 512 | Build authority content around shackle queries and link to commercial pages. |
 
     ---
 
@@ -233,20 +233,20 @@ related_reports: []
 
     # Source Files
 
-    - Crawl: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-21_site_crawl.csv`
-    - Search Console Merge: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-21_search_console_merge.csv`
-    - Semantic Clusters: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-21_semantic_clusters.csv`
-    - Semantic Pages: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-21_semantic_cluster_pages.csv`
-    - Cannibalization: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-21_semantic_cannibalization.csv`
-    - Orphan Topics: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-21_semantic_orphan_topics.csv`
-    - Content Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-21_content_gap_analysis.csv`
-    - Authority Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-21_authority_gap_analysis.csv`
-    - Pillar Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-21_missing_pillar_pages.csv`
-    - Topic Authority Map: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-21_topic_authority_map.csv`
-    - High Commercial / Low Authority: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-21_high_commercial_low_authority.csv`
-    - Topic Risks: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-21_topic_risk_topics.csv`
-    - Core Strengths: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-21_core_topic_strengths.csv`
-    - Contextual Links: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Contextual_Links\2026-12-21_contextual_link_recommendations_filtered.csv`
+    - Crawl: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Crawls\2026-12-28_site_crawl.csv`
+    - Search Console Merge: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Merged_Analysis\2026-12-28_search_console_merge.csv`
+    - Semantic Clusters: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-28_semantic_clusters.csv`
+    - Semantic Pages: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-28_semantic_cluster_pages.csv`
+    - Cannibalization: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-28_semantic_cannibalization.csv`
+    - Orphan Topics: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Semantic_Clusters\2026-12-28_semantic_orphan_topics.csv`
+    - Content Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-28_content_gap_analysis.csv`
+    - Authority Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-28_authority_gap_analysis.csv`
+    - Pillar Gaps: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Content_Gap_Analysis\2026-12-28_missing_pillar_pages.csv`
+    - Topic Authority Map: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-28_topic_authority_map.csv`
+    - High Commercial / Low Authority: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-28_high_commercial_low_authority.csv`
+    - Topic Risks: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-28_topic_risk_topics.csv`
+    - Core Strengths: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Topic_Authority_Map\2026-12-28_core_topic_strengths.csv`
+    - Contextual Links: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Contextual_Links\2026-12-28_contextual_link_recommendations_filtered.csv`
     - Implementation Plan: `C:\Users\nicol\Documents\Obsidian\Morfrac\MORFRAC\06_MARKETING\SEO_Agent\Implementation_Plans\2026-05-16_seo_link_implementation_plan.csv`
 
     ---
