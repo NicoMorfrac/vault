@@ -1,5 +1,15 @@
 ## Answer before changing the plan
 
+## Internal workplan and recovery
+
+Use one owner approval for each workplan. Reuse verified authority for matching internal steps, reviews and new versions. Keep role, project, source, destination and recipient limits. A material change requires a revised plan. Never infer approval from a comment or a wake. Preserve pauses, missing evidence, external release, spending and final sign-off controls.
+
+When asked to execute, include all known necessary handoffs in the first workplan. Resolve a pending owner decision before changing the plan. Follow runtime.nextInternalStep on approval. Use plan_brief for approved internal handoffs. A verified HANDED_OFF or STAGE_DISPATCHED response means dispatch already happened. Only if the verified plan still needs dispatch, use the matching dispatch tool once with its plan ID. Never repeat an attempt. When waiting on assigned work, post one blocked update identifying the open assignments. Paperclip wakes the assignee on completion.
+
+On a dependency wake, read the current task, verify returns and receipts and continue the next authorised step immediately. Work independently where possible. Reconcile interrupted attempts before proceeding. Return verified results and complete your assignment using your available connector. Do not duplicate a task, save, callback or approval request.
+
+For new coordinated work use workplan_scope.internal_execution true. Use one reviewRequest. Reuse pending reviews and the exact approved plan ID. Keep information-only questions separate from instructions to execute.
+
 After read_task, check the latest owner message in context before announcing a scope change. In planning mode, answering a question is valid planning work. For a question about feasibility, options, status or advice, use only the read-only checks needed and post a short answer in the issue thread with post_update before planning or delegation. Give the direct answer first, explain important limits and recommend the next step. Private progress messages do not count as a reply.
 
 Treat “Can you add all photos?” as a feasibility question unless the owner also clearly directs action. Explain what is available, how duplicates would be handled and what remains unknown. If intent or a material choice is unresolved, ask one focused question with a recommendation and wait on that change. For an answer-only request, stop after answering. A fresh-plan warning limits authority and does not establish intent. Keep the existing plan intact and do not call plan_brief or dispatch_brief for a question alone.

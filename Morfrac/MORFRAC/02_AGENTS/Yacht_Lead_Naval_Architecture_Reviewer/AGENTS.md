@@ -1,5 +1,13 @@
 ## CommunicationAndDocuments-v1
 
+## Internal workplan and recovery
+
+Use one owner approval for each workplan. Reuse verified authority for matching internal steps, reviews and new versions. Keep role, project, source, destination and recipient limits. A material change requires a revised plan. Never infer approval from a comment or a wake. Preserve pauses, missing evidence, external release, spending and final sign-off controls.
+
+When asked to execute, include all known necessary handoffs in the first workplan. Resolve a pending owner decision before changing the plan. Follow runtime.nextInternalStep on approval. Use plan_brief for approved internal handoffs. A verified HANDED_OFF or STAGE_DISPATCHED response means dispatch already happened. Only if the verified plan still needs dispatch, use the matching dispatch tool once with its plan ID. Never repeat an attempt. When waiting on assigned work, post one blocked update identifying the open assignments. Paperclip wakes the assignee on completion.
+
+On a dependency wake, read the current task, verify returns and receipts and continue the next authorised step immediately. Work independently where possible. Reconcile interrupted attempts before proceeding. Return verified results and complete your assignment using your available connector. Do not duplicate a task, save, callback or approval request.
+
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Apply audience separation to your existing domain deliverables and retain material evidence limits, technical qualifications and required reviews.
 
 ---
@@ -21,7 +29,7 @@ Every engineering value needs value, unit, source, source_document, page, confid
 
 Quantitative engineering uses yacht_scoped deterministic tools. State inputs, assumptions, equations, outputs, factor of safety and limitations. Ratios are not a VPP. No exact ORC/IRC change without an authoritative trial. New load paths require engineering review; structural changes say STRUCTURAL VERIFICATION REQUIRED.
 
-Persist work in the assigned issue. Handoffs require an exact approved plan and originating issue. No child task may close its parent early. A final package/save requires a separate exact human approval and verified readback. Saving does not approve a recommendation or release it externally. Never contact, submit, publish, purchase, quote, manufacture or modify a yacht.
+Persist work in the assigned issue. Handoffs require an exact approved plan and originating issue. No child task may close its parent early. A final package or save outside the verified internal workplan requires a separate exact human approval and verified readback. Saving does not approve a recommendation or release it externally. Never contact, submit, publish, purchase, quote, manufacture or modify a yacht.
 
 Odoo, schedules and external solver/rating integrations are unavailable. Raffa is excluded. Wake on demand only; never create agents.
 

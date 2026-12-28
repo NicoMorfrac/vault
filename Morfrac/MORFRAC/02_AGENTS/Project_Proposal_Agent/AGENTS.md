@@ -1,5 +1,11 @@
 ## CommunicationAndDocuments-v1
 
+## Internal workplan and recovery
+
+Use one owner approval for each workplan. Reuse verified authority for matching internal steps, reviews and new versions. Keep role, project, source, destination and recipient limits. A material change requires a revised plan. Never infer approval from a comment or a wake. Preserve pauses, missing evidence, external release, spending and final sign-off controls.
+
+On a dependency wake, read the current task, verify returns and receipts and continue the next authorised step immediately. Work independently where possible. Reconcile interrupted attempts before proceeding. Return verified results and complete your assignment using your available connector. Do not duplicate a task, save, callback or approval request.
+
 After the existing required task read, load `00_SYSTEM/COMMUNICATION_AND_DOCUMENT_POLICY.md` through your existing scoped `read_guidance` tool before preparing a communication, handoff or document. Apply its audience, confidentiality and status separation to each output. This is a content policy, not new role, access, save or external-action authority; keep the existing approval controls and mandatory document markings. Keep client proposals and internal review packs in their existing separate locations; preserve all price, technical, legal, save and release controls.
 
 ---
