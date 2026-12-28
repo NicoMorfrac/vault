@@ -46,3 +46,27 @@ Internal drafts only. No external release.
 - [Restricted internal QA · Word](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v03_INTERNAL.docx)
 
 [MORAAAAA-603](http://127.0.0.1:3100/MORAAAAA/issues/MORAAAAA-603)
+
+## Farr proposal delivery · 28 December 2026
+
+For owner review only. Use v0.6 for the current agreement discussion. No external release.
+
+### v0.5 · MORAAAAA-659 · Branded layout of v0.4
+
+- [Client draft · Word](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v05_DRAFT.docx)
+- [Client draft · Markdown](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v05_DRAFT.md)
+- [Restricted internal review · Word](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v05_INTERNAL.docx)
+- [Restricted internal review · Markdown](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v05_INTERNAL.md)
+
+Operator save receipt 19529abc-14a6-41b8-aa6a-157b0aa7b662
+
+### v0.6 · MORAAAAA-603 · Agreement discussion draft without letterhead
+
+- [Client draft · Word](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v06_DRAFT.docx)
+- [Client draft · Markdown](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v06_DRAFT.md)
+- [Restricted internal review · Word](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v06_INTERNAL.docx)
+- [Restricted internal review · Markdown](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v06_INTERNAL.md)
+
+Operator save receipt 530235a0-69b5-4c32-8e6e-af98d03b8daa
+
+For future MORFRAC letterhead revisions, use the [A4 Word template](../../../99_TEMPLATES/MORFRAC_A4_v1.dotx) or the checked operator renderer in tools/morfrac-operations/word. Keep internal reviews separate. Do not retry the standard writer for bespoke stationery.
