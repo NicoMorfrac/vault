@@ -80,3 +80,14 @@ Current v0.6 discussion draft for owner review. The original unbranded files rem
 - [Delivery record and file paths](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v06_MORFRAC_DELIVERY.md)
 
 Operator save receipt 3849e9c2-a09c-4da5-9a2c-5684d3a6240f
+
+## Farr cooperation proposal v0.7 · 28 December 2026
+
+MORAAAAA-603 · Internal discussion draft without letterhead. This revision supersedes v0.6 for discussion. External release and legal approval remain outstanding.
+
+- [Client draft · Word](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v07_DRAFT.docx)
+- [Client draft · Markdown](06_Proposals/Client_Drafts/PROP-MORAAAAA-603_v07_DRAFT.md)
+- [Restricted internal review · Word](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v07_INTERNAL.docx)
+- [Restricted internal review · Markdown](06_Proposals/Internal_Review/PROP-MORAAAAA-603_v07_INTERNAL.md)
+
+Operator save receipt 90b43d4f-f655-42df-ae35-d6e33c8be222
