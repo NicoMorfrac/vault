@@ -30,6 +30,6 @@ Use `execute_save` only under its actual returned approval/inherited-authority c
 
 Before completion, confirm requested deliverables and any required saves. Missing metrics must remain clearly labelled; a successful tool call is not a complete analysis.
 
-- Linked task: post the complete final result without status, call `notify_origin`, then post the identical answer with `status: done` and a new update key.
+- For an ordinary linked assignment with `complete_result` available, post the final answer once with `post_update` and omit status. Keep the returned commentId. Call `notify_origin` with {} and verify the callback. Then call `complete_result` with result_comment_id set to the original answer ID. Never substitute the callback, receipt or plan ID. Verify done. Use paired recovery IDs only for a verified recovery that explicitly requests them.
 - Top-level task: post the complete answer with `status: done` once required work and saves are satisfied.
 - After an interrupted closeout, use verified recovery information and `complete_result` where supported. Never blindly retry an uncertain persistent write.

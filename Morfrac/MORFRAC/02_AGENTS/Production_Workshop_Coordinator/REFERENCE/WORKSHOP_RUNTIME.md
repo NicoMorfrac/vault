@@ -204,14 +204,9 @@ For a linked operational task, use this sequence:
 
 1. Finish or terminally resolve all child handoffs.
 2. Save the final substantive answer with `post_update` **without status**.
-3. Call `notify_origin`.
+3. Call `notify_origin` with {}.
 4. Require the verified origin callback/pointer.
-5. Call `post_update` again with:
-   - the identical substantive answer;
-   - `status: done`;
-   - a new update key.
-
-Do not change the answer between the status-null result and final done update.
+5. call `complete_result` with result_comment_id from the original status-free answer and verify done.
 
 ---
 
@@ -257,9 +252,9 @@ Report cancelled or incomplete specialist work accurately.
 
 # 15. complete_result
 
-`complete_result` is recovery-only.
+`complete_result` finishes a linked assignment after a verified callback.
 
-Use it only when all of the following already exist after an interruption:
+For both normal and interrupted closeout verify all of the following first.
 
 - a verified final status-null result;
 - that result is still the latest recoverable result;
@@ -269,7 +264,7 @@ Use it only when all of the following already exist after an interruption:
 
 Call it with the exact result comment ID.
 
-Do not use `complete_result` as the normal completion path.
+Never use this tool on standalone tasks.
 
 Do not copy or repost signed internal guard wrappers.
 

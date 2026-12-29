@@ -63,11 +63,11 @@ For a linked/delegated task:
 
 1. ensure child handoffs are terminal;
 2. post the final substantive result without status;
-3. call `notify_origin`;
+3. call `notify_origin` with {} using no result ID.
 4. verify callback;
-5. post the identical answer with `status: done` and a new update key.
+5. call `complete_result` with result_comment_id from the original status-free answer and verify done.
 
-Use `complete_result` only for verified interrupted-closeout recovery.
+After interruption verify the existing result and callback before completing. Never resend a verified notification or repeat an uncertain write.
 
 Do not automatically retry uncertain persistent mutations.
 

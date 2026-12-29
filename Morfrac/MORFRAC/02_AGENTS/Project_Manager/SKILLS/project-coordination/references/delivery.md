@@ -59,7 +59,7 @@ For material changes to approved scope, obtain the necessary human decision afte
 
 Before closing, confirm required child deliverables, consume their actual results and verify any requested report save. A cancelled child is not a successful output. Folder tasks must also satisfy the actual filesystem checks.
 
-- Linked task: `post_update` with the complete final answer and no status; `notify_origin`; then `post_update` with the identical answer, a new update key and `status: done`.
+- For an ordinary linked assignment with `complete_result` available, post the final answer once with `post_update` and omit status. Keep the returned commentId. Call `notify_origin` with {} and verify the callback. Then call `complete_result` with result_comment_id set to the original answer ID. Never substitute the callback, receipt or plan ID. Verify done. Use paired recovery IDs only for a verified recovery that explicitly requests them.
 - Top-level task: use one `post_update` containing the complete final answer and `status: done` after dependencies and saves are satisfied.
 - Intermediate record: omit status. Use `blocked` only when no useful work can proceed, and `in_review` only for an actual human review because it creates a human interaction.
 

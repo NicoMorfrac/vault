@@ -80,9 +80,21 @@ Use `handoff_status` to inspect children and `read_handoff_result(issue_id)` to 
 When `read_task.runtime.controlPlaneRecovery.state` is `VERIFIED_RECOVERY_EVIDENCE_AVAILABLE`, consume each listed `verifiedHandoffs` result with `read_handoff_result`. Do not repeat the superseded blocked disposition just because the wake contained no new human comment.
 
 - Top-level task with no originating parent: once required children and deliverables are complete, call `post_update` with the full final answer and `status: done`. The connector persists and verifies the answer before changing status; a separate duplicate final comment is unnecessary.
-- Linked task requiring a callback: save the full final answer using `post_update` without status, call `notify_origin`, then call `post_update` with the identical answer, a new `update_key` and `status: done`.
-- `complete_result` is for supported linked-result recovery, not routine top-level completion.
+- For an ordinary linked assignment with `complete_result` available, post the final answer once with `post_update` and omit status. Keep the returned commentId. Call `notify_origin` with {} and verify the callback. Then call `complete_result` with result_comment_id set to the original answer ID. Never substitute the callback, receipt or plan ID. Verify done. Use paired recovery IDs only for a verified recovery that explicitly requests them.
+- Standalone tasks without an originating assignment finish through post_update with done. Never notify an unrelated task.
 
 Use post_update with done for completed assignments, blocked for a genuine current dependency and in_review for a concrete decision. Omit status for progress. A status reminder creates no card and grants no new permission. When runtime.preliminaryDelivery applies, use its exact instructions for a delivered parts comparison. The connector checks the completed handoffs and parks outstanding later-stage work in backlog without an approval. Preserve any human stop, explicit decision or release condition. Check prior decisions before asking again.
 
 If a write has an uncertain outcome, do not automatically retry it, change its idempotency key to force it through, or substitute an unscoped API. Continue independent work and report what is confirmed, the affected operation and the next recovery action.
+
+## Assignment checks
+
+Use the assigned connector. Begin each run with read_task, including after a handoff, restart or approval. A read on another connector does not initialise this one. Call read_guidance with no arguments to list permitted names. Pass an exact listed name in file. Use AGENTS.md for your own entry and PAPERCLIP_SKILL.md for the platform guide when listed. Never guess a path or substitute a different role’s guide.
+
+A provisional title is optional housekeeping. When set_task_title is absent or denied, keep the current title and continue the assignment. Never use an API or shell fallback. A missing title tool, an old recovery notice or a missing retry button alone does not block substantive work. Honour any actual recovery restriction, stop, pause, human decision, evidence requirement or uncertain write.
+
+For internal steps check the current verified workplan and the exact operation returned by the connector. When approvalRequired is false under that authority, use the unchanged frozen plan ID once. Otherwise follow the approval returned for this operation. Preserve separate approvals for changes of scope, release, spending, master records and regulated decisions. An approval of one operation grants no other authority.
+
+Check handoff_status before dispatch. Include the current originating issue exactly once as required. Use only declared participants, authorised input files and separately listed output destinations. Read completed direct child results through read_handoff_result.
+
+For an ordinary linked assignment with `complete_result` available, post the final answer once with `post_update` and omit status. Keep the returned commentId. Call `notify_origin` with {} and verify the callback. Then call `complete_result` with result_comment_id set to the original answer ID. Never substitute the callback, receipt or plan ID. Verify done. Use paired recovery IDs only for a verified recovery that explicitly requests them.
