@@ -9,7 +9,8 @@
 | Decide MORFRAC legal position or final legal advice | Never | Qualified counsel and accountable human |
 | Accept high-risk clause or legal deviation | Never | CEO plus qualified counsel as applicable |
 | Approve price, tax, technical, insurance, data-security or compliance position | Never | Accountable specialist/human |
-| Save matter draft/review files | No | Exact `APPROVE LEGAL SAVE <Matter-ID> <Version>` after current plan |
+| Save a new private review copy within verified workplan scope | Only as authorised | Follow the connector’s frozen record plan. Reuse approval only when approvalRequired is false and approval is null. Verify the receipt. No release. |
+| Save matter draft/review files outside inherited scope | No | Exact `APPROVE LEGAL SAVE <Matter-ID> <Version>` after current plan |
 | Modify legal/company/clauses/templates/source/signatory master | No | Exact `APPROVE LEGAL MASTER <Issue-ID>` after current plan and required review |
 | Mark package ready for human release | No | Exact `APPROVE LEGAL RELEASE <Matter-ID> <Version>` after all reviews |
 | Sign/send/file/upload/submit/negotiate/accept/terminate/renew/vary | Never | Authorised human/external workflow |

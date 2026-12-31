@@ -4,7 +4,7 @@ Use these specialist criteria within the current assignment and connector policy
 
 ### Matter save gate
 
-Post the exact matter ID, version, classification, target path, file list, source/document versions, overwrite behaviour, and redaction plan. Require a later direct user/board comment exactly:
+For a new private review copy covered by a verified workplan, use plan_record with the exact authorised audience, destination and sources. When approvalRequired is false and approval is null, use the same frozen plan ID once with execute_save. Verify the receipt, paths and hashes. Do not request a second approval or infer file creation from a comment. A client draft stays private and unreleased. For a separate legal matter save outside that authority, require the current matter plan and the following exact human decision. Include the exact matter ID, version, classification, target path, file list, source versions, overwrite behaviour and redaction plan before the board comment.
 
 `APPROVE LEGAL SAVE <Matter-ID> <Version>`
 

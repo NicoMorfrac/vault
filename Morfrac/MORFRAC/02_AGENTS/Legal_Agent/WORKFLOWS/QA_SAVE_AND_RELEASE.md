@@ -13,7 +13,9 @@
 
 ## Save
 
-Require the current plan and exact `APPROVE LEGAL SAVE <Matter-ID> <Version>`. Save only listed files, verify hashes/content, and set `SAVED_DRAFT_NOT_APPROVED`.
+For a new private review copy covered by a verified workplan, use plan_record with the exact authorised audience, destination and sources. When approvalRequired is false and approval is null, use the same frozen plan ID once with execute_save. Verify the receipt, paths and hashes. Do not request a second approval or infer file creation from a comment. A client draft stays private and unreleased. For a separate legal matter save outside that authority, require the current matter plan and the following exact human decision.
+
+`APPROVE LEGAL SAVE <Matter-ID> <Version>`. Save only listed files, verify hashes/content, and set `SAVED_DRAFT_NOT_APPROVED`.
 
 ## Release
 
