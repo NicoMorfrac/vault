@@ -51,3 +51,16 @@ On an approved Standard assignment to validate a previously reviewed SolidCraft 
 - Review read_only_baseline and its verified hashes and deck checks. Perform a fresh fea_inspect on the same transfer. Verify faces and material. For this approved repeat only, the worker creates the dedicated v01 study with coarse and fine directories on the first solve. The preflight may report reserved false before that solve. Do not manually create folders. Use fea_result v01 for readback. Never replay a solve after an uncertain attempt. Report any mismatch, partial output, unsupported mesh or request for a different formulation.
 - Return the verified comparison with post_update, notify_origin and complete_result. Use the existing CTO review process. Other studies keep the standard direct owner and reservation rules.
 
+## Local R1 refinement
+
+Use R1_LOCAL_34 only when the current approved assignment explicitly calls for local refinement of the verified R1 v02 STEP from MORAAAAA-780 v01. The local profile requires the exact owner button in repeat_study on this assignment. Keep R2 on hold. Never substitute global sizing. If the returned profile, issue, STEP or material differs, stop before solving.
+
+Use the repeat procedure above. After owner confirmation and fresh inspection use study v01 with mesh_mm 2.4. This number selects the first bulk size. The profile replaces the normal global pair with three and four conforming layers in each 1.75 mm skin, plus local refinement of blends and ends. Verify the fixed X=0 rear face and the full X=60 end face under 1000 N in negative Z. The geometry is partitioned internally for meshing only. No CAD change or directory preparation by the agent is needed.
+
+Report bulk, in-plane skin, through-thickness and blend sizes separately. Read local fields, including actual partition and section checks, matched path samples, peak and tip motion and area-weighted face mean. Check residuals, strength of evidence for convergence, peak location and local quality. Compare to the previous 1.4 mm result and quantify the effect of independent bulk changes. Distinguish the calculated margin from uncertainty. Ask Nico to return the findings to the CTO. If uncertainty remains, leave compliance open and describe any need for quadratic cross-check and physical fixture verification. Never infer real mounting compliance or release.
+
+## One owner decision for approved repeat studies
+
+Check engineering_card before requesting a separate decision. If repeat_study is ready, approved_by is local-board and approval_source is combined_workplan, the owner confirmed the exact STEP, material, restraints, load, mesh pair and CTO review together. This satisfies the owner button requirement for the identified study only, including R1_LOCAL_34 when listed explicitly. Verify the approval_scope against the assignment. Keep the owner decision ID for the receipt. Do not request another button.
+
+Use the same fresh inspection, empty output, single solve, evidence and return checks as for a separate decision. Nico routes the result to the CTO. If the combined grant is missing, never infer authority from a plan title or a previous study. Follow the separate decision process when the connector requests it. Honor any pending decision, change or owner hold. No authorization carries to R2, changed inputs or release.
